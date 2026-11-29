@@ -1,10 +1,10 @@
 {
- "updatedAt": "2026-11-28T09:28:55+01:00",
+ "updatedAt": "2026-11-29T09:15:27+01:00",
  "situation": [
   {
    "region": "Norway",
    "level": "elevated",
-   "text": "Norway signed for 70 CV90 infantry fighting vehicles worth just over NOK 20 bn in Stockholm on 27 November, as part of a five-nation order, with large orders promised to Norwegian subcontractors. Ukraine's former commander-in-chief Syrskyi toured the Russian border with Norway's defence chief this week to help strengthen air defences against drones and missiles. A sanctioned Russian ship that has carried weapons for Russia's defence ministry is docked in Svalbard.",
+   "text": "Norway signed for 70 CV90 infantry fighting vehicles worth just over NOK 20 bn on 27 November, with large orders promised to Norwegian subcontractors. Ukraine's former commander-in-chief Syrskyi has toured the Russian border with Norway's defence chief to help plan air defence against drones and missiles. A sanctioned Russian ship with a record of carrying weapons is docked in Svalbard.",
    "sources": [
     {
      "label": "Forsvarsmateriell",
@@ -23,11 +23,15 @@
   {
    "region": "The Nordics",
    "level": "elevated",
-   "text": "Sweden, Finland, Norway, Lithuania and the Netherlands signed the SEK 60 bn CV90 order on 27 November, the largest in BAE Systems Hägglunds' history, and it includes counter-drone systems shaped by Ukraine. Estonia closes its land border with Russia on 1 December, citing sabotage. Finnish police are investigating suspected drone spying on Nammo's powder plant.",
+   "text": "Saab will deliver Giraffe 1X radars to Ukraine in 2027 under a EUR 450 m contract, and the five-nation CV90 order is spreading work across Nordic subcontractors. Estonia closes its land border with Russia on 1 December, citing sabotage. Denmark has direct-awarded a sights order to Sweden's Aimpoint, citing the Russian threat.",
    "sources": [
     {
+     "label": "Defence Industry Europe",
+     "url": "https://defence-industry.eu/saab-says-it-will-deliver-giraffe-1x-radars-to-ukraine-in-2027-under-e450-million-contract/"
+    },
+    {
      "label": "NordicDefenceWatch",
-     "url": "https://nordicdefencewatch.com/news/policy/article19872472.ece"
+     "url": "https://nordicdefencewatch.com/news/production/article19876259.ece"
     },
     {
      "label": "Militarnyi",
@@ -38,34 +42,38 @@
   {
    "region": "Ukraine",
    "level": "war",
-   "text": "Russia launched 162 drones overnight on 28 November and struck Kharkiv with missiles, after an attack on Nizhyn that killed seven. Ukraine hit the Novoshakhtinsk refinery and a Samara oil pumping station for the second time this week. Cheap interceptor drones are now a main tool against Shaheds: one maker says its Bullet downed 1,200 in a month.",
+   "text": "Russian strikes on Kyiv overnight into 29 November killed one person and injured five, and Dnipropetrovsk and Odesa regions were also hit. Ukraine struck the Nurlino oil pumping station near Ufa, more than 1,200 km from the border, and petrochemical sites in Tolyatti and Nizhnekamsk. A private air defence team has downed a jet-powered Shahed with a Ukrainian laser, but Brave1 says lasers are still experimental.",
    "sources": [
     {
      "label": "Ukrinform",
-     "url": "https://www.ukrinform.net/rubric-ato/4189482-air-defenses-down-141-of-162-russian-drones-launched-against-ukraine-overnight.html"
+     "url": "https://www.ukrinform.net/rubric-ato/4189640-death-toll-in-kyiv-attack-rises-to-one-with-five-injured.html"
     },
     {
      "label": "Militarnyi",
-     "url": "https://militarnyi.com/en/news/drone-strikes-spark-fires-at-novoshakhtinsk-oil-refinery-and-samara-oil-station-in-russia/"
+     "url": "https://militarnyi.com/en/news/ukraine-strikes-nurlino-oil-pumping-station-near-ufa/"
     },
     {
      "label": "Militarnyi",
-     "url": "https://militarnyi.com/en/news/over-past-month-1200-shaheds-shot-down-over-ukraine-bullet-interceptor/"
+     "url": "https://militarnyi.com/en/news/private-air-defense-shoots-down-jet-powered-geran-drone-using-ukrainian-laser/"
     }
    ]
   },
   {
    "region": "Europe",
    "level": "elevated",
-   "text": "The EU is preparing tens of billions of euros in loans and grants, from the second half of 2027, to cut Europe's reliance on the US for intelligence, air defence and logistics. Poland has asked NATO to consider shooting down Russian missiles over Ukraine that head for allied territory. The UK is moving money from Storm Shadow to cheap mass-produced munitions.",
+   "text": "The Financial Times reports that US forces repelled six drones at RAF Lakenheath in Britain on 13 November, with a suspected Iran link. Poland signed a USD 300 m deal for Palantir's Maven AI system for military planning. The EU is preparing tens of billions of euros in loans from 2027 to cut reliance on the US for intelligence, air defence and logistics.",
    "sources": [
     {
-     "label": "Militarnyi",
-     "url": "https://militarnyi.com/en/news/eu-prepares-new-defense-loans-for-european-countries-to-reduce-reliance-on-u-s/"
+     "label": "Defence Industry Europe",
+     "url": "https://defence-industry.eu/u-s-forces-reportedly-repelled-six-drones-at-britains-raf-lakenheath-with-a-possible-link-to-iran/"
     },
     {
      "label": "Militarnyi",
-     "url": "https://militarnyi.com/en/news/poland-calls-on-nato-to-shoot-down-russian-missiles-over-ukraine-alliance-seeks-to-avoid-crossing-this-line/"
+     "url": "https://militarnyi.com/en/news/poland-orders-palantir-ai-system-for-military-operations-planning/"
+    },
+    {
+     "label": "Militarnyi",
+     "url": "https://militarnyi.com/en/news/eu-prepares-new-defense-loans-for-european-countries-to-reduce-reliance-on-u-s/"
     }
    ]
   }
@@ -155,6 +163,16 @@
   {
    "pri": 2,
    "region": "Sweden",
+   "date": "2026-11-28",
+   "title": "Saab wins EUR 450 m order for Giraffe 1X radars for Ukraine",
+   "summary": "Saab has signed a EUR 450 m contract with Ukraine's defence ministry for the compact Giraffe 1X air surveillance radar, with deliveries in 2027. The 3D radar gives 360-degree coverage and can detect, track and classify aircraft, drones, missiles, rockets and artillery shells.",
+   "source": "Defence Industry Europe",
+   "url": "https://defence-industry.eu/saab-says-it-will-deliver-giraffe-1x-radars-to-ukraine-in-2027-under-e450-million-contract/",
+   "added": "2026-11-29"
+  },
+  {
+   "pri": 2,
+   "region": "Sweden",
    "date": "2026-11-27",
    "title": "Clavister to supply cyber protection for the new CV90s",
    "summary": "Swedish cybersecurity company Clavister will supply its CyberArmour for the vehicles in the five-nation CV90 deal, with deliveries from 2028. Hägglunds says the order will spread work across scores of subcontractors and includes counter-drone systems shaped by the war in Ukraine.",
@@ -181,6 +199,16 @@
    "source": "NordicDefenceWatch",
    "url": "https://nordicdefencewatch.com/news/production/article19865999.ece",
    "added": "2026-11-28"
+  },
+  {
+   "pri": 2,
+   "region": "Denmark",
+   "date": "2026-11-27",
+   "title": "Denmark direct-awards 7,000 weapon sights to Aimpoint",
+   "summary": "Denmark's defence procurement agency gave Swedish optics maker Aimpoint a DKK 39.7 m order without competition. It cites the heightened threat from Russia as the reason for the direct award.",
+   "source": "NordicDefenceWatch",
+   "url": "https://nordicdefencewatch.com/news/production/article19869318.ece",
+   "added": "2026-11-29"
   },
   {
    "pri": 2,
@@ -213,26 +241,6 @@
    "added": "2026-11-27"
   },
   {
-   "pri": 2,
-   "region": "Nordics",
-   "date": "2026-11-26",
-   "title": "Estonia to close its last rail crossing with Russia over sabotage",
-   "summary": "Estonia plans to close the Narva railway crossing, its last rail link to Russia. The prime minister cites continued hostile activity and numerous incidents on Estonian territory.",
-   "source": "Militarnyi",
-   "url": "https://militarnyi.com/en/news/estonia-seeks-to-close-railway-border-with-russia-over-sabotage-by-russian-intelligence-services/",
-   "added": "2026-11-27"
-  },
-  {
-   "pri": 2,
-   "region": "Finland",
-   "date": "2026-11-25",
-   "title": "Finland investigates suspected drone spying on Nammo powder plant",
-   "summary": "Finland's National Bureau of Investigation is looking into drone flights over Nammo's Vihtavuori gunpowder factory in Laukaa between 1 and 5 September. There are no suspects. The plant makes powder for small-arms and artillery ammunition and got EUR 10 m from the EU in 2024 to grow capacity.",
-   "source": "Militarnyi",
-   "url": "https://militarnyi.com/en/news/finland-investigates-suspected-drone-espionage-at-nammo-vihtavuori-gunpowder-plant/",
-   "added": "2026-11-26"
-  },
-  {
    "pri": 3,
    "region": "Ukraine",
    "date": "2026-11-28",
@@ -241,6 +249,36 @@
    "source": "Militarnyi",
    "url": "https://militarnyi.com/en/news/drone-strikes-spark-fires-at-novoshakhtinsk-oil-refinery-and-samara-oil-station-in-russia/",
    "added": "2026-11-28"
+  },
+  {
+   "pri": 3,
+   "region": "Ukraine",
+   "date": "2026-11-28",
+   "title": "Ukraine strikes Nurlino oil pumping station near Ufa",
+   "summary": "Ukraine's security service says it hit the Nurlino oil pumping station near Ufa, more than 1,200 km from the border. The station is a hub in Russia's main pipeline network from Western Siberia. Drones also struck the Tolyattikauchuk petrochemical plant in Samara region and an industrial area in Nizhnekamsk overnight into 29 November.",
+   "source": "Militarnyi",
+   "url": "https://militarnyi.com/en/news/ukraine-strikes-nurlino-oil-pumping-station-near-ufa/",
+   "added": "2026-11-29"
+  },
+  {
+   "pri": 3,
+   "region": "Ukraine",
+   "date": "2026-11-28",
+   "title": "Private air defence team downs jet-powered Shahed with a laser",
+   "summary": "A laser built by a Brave1 grant recipient shot down a jet-powered Shahed-type drone, operated by a private air defence team under Air Force command. Brave1 says a shot costs less than a machine-gun round and at least seven Ukrainian teams work on lasers. It also warns that lasers remain experimental; interceptor drones and automated machine-gun turrets are still the main tools.",
+   "source": "Militarnyi",
+   "url": "https://militarnyi.com/en/news/private-air-defense-shoots-down-jet-powered-geran-drone-using-ukrainian-laser/",
+   "added": "2026-11-29"
+  },
+  {
+   "pri": 3,
+   "region": "Ukraine",
+   "date": "2026-11-28",
+   "title": "German company to help build a new seeker for Ukraine's Neptune missile",
+   "summary": "Welt reports, citing German defence ministry documents, that an unnamed German defence company and a Ukrainian maker will jointly develop a guidance system for the Neptune cruise missile. The documents also mention plans to integrate a Ukrainian interceptor missile into German air defence, and Germany wants Flamingo cruise missiles for testing.",
+   "source": "Militarnyi",
+   "url": "https://militarnyi.com/en/news/german-defense-giant-to-help-develop-new-seeker-head-for-neptune-missile/",
+   "added": "2026-11-29"
   },
   {
    "pri": 3,
@@ -276,16 +314,6 @@
    "pri": 3,
    "region": "Ukraine",
    "date": "2026-11-26",
-   "title": "Zelensky warns Russia is preparing a new large-scale attack",
-   "summary": "President Zelensky told Ukrainians to watch missile alerts in the coming days. He says Ukraine is working with partners in Europe and beyond on extra arms packages to protect infrastructure, especially against drones.",
-   "source": "Ukrinform",
-   "url": "https://www.ukrinform.net/rubric-ato/4189052-zelensky-warns-russia-is-preparing-new-largescale-attack.html",
-   "added": "2026-11-27"
-  },
-  {
-   "pri": 3,
-   "region": "Ukraine",
-   "date": "2026-11-26",
    "title": "Ukraine opens DELTA to Norway and Germany, AI test lab to UK and Denmark",
    "summary": "At NATO Edge 26, Ukraine said Germany and Norway have agreements on access to its DELTA battle management system. The UK and Denmark are the first foreign partners in Avengers Labs, where companies train and test AI models on more than five million annotated combat frames without taking the data out. Brave1 also showed Brave1 Market, a catalogue of over 5,000 technologies units can buy from directly.",
    "source": "Defence Industry Europe",
@@ -293,24 +321,14 @@
    "added": "2026-11-27"
   },
   {
-   "pri": 3,
-   "region": "Ukraine",
-   "date": "2026-11-26",
-   "title": "Tryzub-3000 laser enters combat use",
-   "summary": "The first Ukrainian unit has begun training on and deploying the 3 kW Tryzub-3000 laser from Celebra Tech, cleared for combat use in September. It uses AI-based guidance linked to radars and can run automatically or semi-autonomously against FPV drones and munitions.",
-   "source": "Militarnyi",
-   "url": "https://militarnyi.com/en/news/ukraine-combat-deployment-of-tryzub-laser/",
-   "added": "2026-11-27"
-  },
-  {
-   "pri": 3,
-   "region": "Ukraine",
-   "date": "2026-11-25",
-   "title": "Ballistic missiles hit Kyiv industrial area and a shopping mall",
-   "summary": "Russia attacked Kyiv with ballistic missiles on the evening of 25 November. Buildings in an industrial area of the Desnianskyi district and a shopping mall were hit, and at least one person was hospitalised.",
-   "source": "Ukrinform",
-   "url": "https://www.ukrinform.net/rubric-ato/4188681-kyiv-under-ballistic-missile-attack-strikes-reported-in-industrial-area.html",
-   "added": "2026-11-26"
+   "pri": 4,
+   "region": "Europe",
+   "date": "2026-11-28",
+   "title": "US forces repelled six drones at RAF Lakenheath, FT reports",
+   "summary": "The Financial Times reports that US forces used counter-drone technology against six drones at RAF Lakenheath in Britain on 13 November, and that Iran is suspected of a link. The drones were not recovered. Britain's defence ministry says the base quickly returned to normal security.",
+   "source": "Defence Industry Europe",
+   "url": "https://defence-industry.eu/u-s-forces-reportedly-repelled-six-drones-at-britains-raf-lakenheath-with-a-possible-link-to-iran/",
+   "added": "2026-11-29"
   },
   {
    "pri": 4,
@@ -331,6 +349,16 @@
    "source": "NordicDefenceWatch",
    "url": "https://nordicdefencewatch.com/news/policy/article19866848.ece",
    "added": "2026-11-27"
+  },
+  {
+   "pri": 4,
+   "region": "Europe",
+   "date": "2026-11-27",
+   "title": "Poland buys Palantir's Maven AI for USD 300 m",
+   "summary": "Poland signed a five-year contract worth about USD 300 m for Palantir's Maven Smart System under its Saturn programme. It will fuse data from drones, satellites and radars into one battlefield picture and suggest options to commanders. Poland says the system runs on closed military networks and Palantir gets no access to data or keys.",
+   "source": "Militarnyi",
+   "url": "https://militarnyi.com/en/news/poland-orders-palantir-ai-system-for-military-operations-planning/",
+   "added": "2026-11-29"
   },
   {
    "pri": 4,
@@ -370,26 +398,6 @@
    "summary": "Internal documents reported by POLITICO show the Bundeswehr's first drone regiment will have reconnaissance drones, jamming systems, interceptor drones and long-range strike systems, much of it Ukrainian-made. Forming starts in 2027 with about 350 troops, growing to about 600 by 2029.",
    "source": "Militarnyi",
    "url": "https://militarnyi.com/en/news/germany-to-establish-its-first-drone-regiment-equipped-with-ukrainian-made-drones-and-missiles/",
-   "added": "2026-11-26"
-  },
-  {
-   "pri": 4,
-   "region": "Europe",
-   "date": "2026-11-25",
-   "title": "ARX's ground robot joins British Army targeting network",
-   "summary": "German ARX Robotics says its GEREON was the first ground robot connected to the British Army's ASGARD targeting network, during an exercise in Kenya. The Army says the time from detecting a target to acting fell to a tenth. 4 Brigade deploys to NATO's eastern flank in April 2027.",
-   "source": "Defence Industry Europe",
-   "url": "https://defence-industry.eu/arx-robotics-says-gereon-is-first-ground-robot-to-join-british-army-targeting-network/",
-   "added": "2026-11-26"
-  },
-  {
-   "pri": 4,
-   "region": "Europe",
-   "date": "2026-11-24",
-   "title": "STARK and Helsing loitering munitions pass German live-fire trials",
-   "summary": "Germany's defence ministry says STARK's VIRTUS and Helsing's HX-2 passed live-fire trials in November, meeting a key requirement for training. Full qualification is still under way. First deliveries to the Bundeswehr are expected by the end of 2026.",
-   "source": "Defence Industry Europe",
-   "url": "https://defence-industry.eu/germany-says-virtus-and-hx-2-loitering-munitions-pass-live-fire-trials-with-first-deliveries-due-by-end-of-2026/",
    "added": "2026-11-26"
   }
  ],
@@ -473,6 +481,19 @@
    "added": "2026-11-22"
   },
   {
+   "id": "fors-noble-ai-pax-six",
+   "org": "Forsvaret",
+   "date": "2026-11-20",
+   "type": "Nyhet",
+   "titleNo": "USA hentet norsk KI-hjelp til øvelse i Stillehavet",
+   "title": "The US brought in Norwegian AI help for a Pacific exercise",
+   "summary": "A team from the Cyber Defence Force and NOBLE (Norwegian Battle Lab & Experimentation) at the joint headquarters took a Norwegian AI solution to the PAX-SIX intelligence-sharing activity in Hawaii in October. The US organisers had seen it at the multinational exercise Bold Quest in September. The solution combines language models, tools, databases and a user interface on dedicated hardware, giving AI on closed networks. One Norwegian team supported participants with AI and the other developed the database for sharing ISR data. The US National Geospatial-Intelligence Agency, which led the activity, called the Norwegian work crucial.",
+   "startup": "Forsvaret builds and fields AI on closed networks itself through NOBLE and the Cyber Defence Force. Inference: AI and data startups should approach NOBLE as a test partner, and show their tools can run offline on dedicated hardware.",
+   "tldr": "Forsvaret wants offline AI on closed networks; NOBLE is the door.",
+   "url": "https://www.forsvaret.no/aktuelt-og-presse/aktuelt/norsk-ki-hjelp-stotter-usa",
+   "added": "2026-11-29"
+  },
+  {
    "id": "fors-army-total-defence",
    "org": "Forsvaret",
    "date": "2026-11-19",
@@ -535,19 +556,6 @@
    "startup": "Expect stricter documentation on deliveries, invoice timing and inventory traceability when you sell to FMA or Forsvaret. There may be demand for inventory, traceability and financial-control tools.",
    "url": "https://www.regjeringen.no/no/aktuelt/ber-etatane-utarbeida-tiltak/id3192243/",
    "tldr": "Expect stricter paperwork when you deliver to FMA and Forsvaret."
-  },
-  {
-   "id": "fors-nodnett-terminals",
-   "org": "Forsvaret",
-   "date": "2026-11-06",
-   "type": "Nyhet",
-   "titleNo": "Forsvaret moderniserer Nødnett-terminalene",
-   "title": "Forsvaret modernises its emergency-network radios",
-   "summary": "Forsvaret will buy 1,320 new terminals for Nødnett, the radio network shared with police, fire and health services. About 650 replace first-generation equipment; the Army gets 280 and the Home Guard 290. The new handheld Motorola MXP600 replaces the MT P850S, delivered through TC Connect and funded through the Defence Staff's ICT portfolio. Forsvaret says it needs several ways to communicate, including robust ground systems alongside satellite and broadband, and that the upgrade also eases cooperation with Nordic emergency services.",
-   "startup": "The contract is already placed, so there is nothing to bid on. It shows Forsvaret values redundant communications and civil-military interoperability in total defence, a theme comms and C2 startups can pitch to (inference).",
-   "tldr": "No tender, but Forsvaret wants redundant comms that work with civilian services.",
-   "url": "https://www.forsvaret.no/aktuelt-og-presse/aktuelt/forsvaret-moderniserer-nodnett-terminalene",
-   "added": "2026-11-16"
   }
  ],
  "toolkit": [
@@ -1398,6 +1406,18 @@
    "tldr": "Self-service digital reception and visitor control, open to other defence agencies. Fits security software firms.",
    "url": "https://www.doffin.no/notices/2026-118042",
    "added": "2026-11-22"
+  },
+  {
+   "id": "fb-it-equipment",
+   "title": "IT equipment for Forsvarsbygg (network, servers, fibre, PCs)",
+   "buyer": "Forsvarsbygg",
+   "value": "Not stated",
+   "published": "2026-11-26",
+   "deadline": "2027-01-05",
+   "kind": "Competition",
+   "tldr": "Four lots incl. Cisco industrial Ethernet and HPE servers. For IT resellers and integrators.",
+   "url": "https://www.doffin.no/notices/2026-118321",
+   "added": "2026-11-29"
   }
  ],
  "rounds": [
