@@ -1,10 +1,10 @@
 {
- "updatedAt": "2026-11-29T09:15:27+01:00",
+ "updatedAt": "2026-11-30T08:42:49+01:00",
  "situation": [
   {
    "region": "Norway",
    "level": "elevated",
-   "text": "Norway signed for 70 CV90 infantry fighting vehicles worth just over NOK 20 bn on 27 November, with large orders promised to Norwegian subcontractors. Ukraine's former commander-in-chief Syrskyi has toured the Russian border with Norway's defence chief to help plan air defence against drones and missiles. A sanctioned Russian ship with a record of carrying weapons is docked in Svalbard.",
+   "text": "Norway has signed for 70 CV90 infantry fighting vehicles worth just over NOK 20 bn, with large orders promised to Norwegian subcontractors. Ukraine's former commander-in-chief Syrskyi has toured the Russian border with Norway's defence chief to help plan round-the-clock air defence against drones and missiles. A sanctioned Russian ship with a record of carrying weapons is docked in Svalbard.",
    "sources": [
     {
      "label": "Forsvarsmateriell",
@@ -23,57 +23,57 @@
   {
    "region": "The Nordics",
    "level": "elevated",
-   "text": "Saab will deliver Giraffe 1X radars to Ukraine in 2027 under a EUR 450 m contract, and the five-nation CV90 order is spreading work across Nordic subcontractors. Estonia closes its land border with Russia on 1 December, citing sabotage. Denmark has direct-awarded a sights order to Sweden's Aimpoint, citing the Russian threat.",
+   "text": "Saab will deliver Giraffe 1X radars to Ukraine in 2027 under a EUR 450 m contract, and the five-nation CV90 order is spreading work across Nordic subcontractors. Estonia closes its land border with Russia on 1 December, citing sabotage. Putin has visited Severodvinsk on the White Sea to hand over a new Yasen-M nuclear submarine to the Russian Navy.",
    "sources": [
     {
      "label": "Defence Industry Europe",
      "url": "https://defence-industry.eu/saab-says-it-will-deliver-giraffe-1x-radars-to-ukraine-in-2027-under-e450-million-contract/"
     },
     {
-     "label": "NordicDefenceWatch",
-     "url": "https://nordicdefencewatch.com/news/production/article19876259.ece"
-    },
-    {
      "label": "Militarnyi",
      "url": "https://militarnyi.com/en/news/estonia-seeks-to-close-railway-border-with-russia-over-sabotage-by-russian-intelligence-services/"
+    },
+    {
+     "label": "The Barents Observer",
+     "url": "https://www.thebarentsobserver.com/security/putin-attends-flagraising-ceremony-for-nuclearpowered-submarine-perm-in-severodvinsk/462908"
     }
    ]
   },
   {
    "region": "Ukraine",
    "level": "war",
-   "text": "Russian strikes on Kyiv overnight into 29 November killed one person and injured five, and Dnipropetrovsk and Odesa regions were also hit. Ukraine struck the Nurlino oil pumping station near Ufa, more than 1,200 km from the border, and petrochemical sites in Tolyatti and Nizhnekamsk. A private air defence team has downed a jet-powered Shahed with a Ukrainian laser, but Brave1 says lasers are still experimental.",
+   "text": "Russia launched 139 drones overnight into 30 November, 109 of them jet-powered Shaheds, and Ukraine downed 104. Ukraine's General Staff says jet-powered Shaheds are now six in ten Russian attack drones and are harder to stop, with 77% downed against 91% for slower types. Ukraine keeps striking Russian oil and petrochemical sites deep inside Russia.",
    "sources": [
     {
      "label": "Ukrinform",
-     "url": "https://www.ukrinform.net/rubric-ato/4189640-death-toll-in-kyiv-attack-rises-to-one-with-five-injured.html"
+     "url": "https://www.ukrinform.net/rubric-ato/4189909-air-defense-forces-down-104-drones-launched-by-russia-agaist-ukraine-overnight.html"
+    },
+    {
+     "label": "Ukrinform",
+     "url": "https://www.ukrinform.net/rubric-ato/4189900-ukrainian-forces-neutralize-1600-russian-drones-in-one-week-including-871-jetpowered-ones.html"
     },
     {
      "label": "Militarnyi",
      "url": "https://militarnyi.com/en/news/ukraine-strikes-nurlino-oil-pumping-station-near-ufa/"
-    },
-    {
-     "label": "Militarnyi",
-     "url": "https://militarnyi.com/en/news/private-air-defense-shoots-down-jet-powered-geran-drone-using-ukrainian-laser/"
     }
    ]
   },
   {
    "region": "Europe",
    "level": "elevated",
-   "text": "The Financial Times reports that US forces repelled six drones at RAF Lakenheath in Britain on 13 November, with a suspected Iran link. Poland signed a USD 300 m deal for Palantir's Maven AI system for military planning. The EU is preparing tens of billions of euros in loans from 2027 to cut reliance on the US for intelligence, air defence and logistics.",
+   "text": "Britain's Chief of Defence Intelligence says the security picture is deteriorating and his greatest fear is a Russian miscalculation. The Financial Times reports that US forces repelled six drones at RAF Lakenheath on 13 November, with a suspected Iran link. France's Harmattan AI delivered a counter-drone system less than two months after the order, and Poland bought Palantir's Maven AI for about USD 300 m.",
    "sources": [
+    {
+     "label": "Defence Industry Europe",
+     "url": "https://defence-industry.eu/britains-chief-of-defence-intelligence-says-threat-from-russia-is-real-and-growing/"
+    },
     {
      "label": "Defence Industry Europe",
      "url": "https://defence-industry.eu/u-s-forces-reportedly-repelled-six-drones-at-britains-raf-lakenheath-with-a-possible-link-to-iran/"
     },
     {
-     "label": "Militarnyi",
-     "url": "https://militarnyi.com/en/news/poland-orders-palantir-ai-system-for-military-operations-planning/"
-    },
-    {
-     "label": "Militarnyi",
-     "url": "https://militarnyi.com/en/news/eu-prepares-new-defense-loans-for-european-countries-to-reduce-reliance-on-u-s/"
+     "label": "Defence Industry Europe",
+     "url": "https://defence-industry.eu/harmattan-ai-delivers-gobi-counter-drone-system-to-french-armed-forces-less-than-two-months-after-first-order/"
     }
    ]
   }
@@ -87,8 +87,7 @@
    "summary": "FMA signed the contract in Stockholm for 70 CV9035 MkIV Nordic Edition vehicles, with an option for four more, as part of the five-nation order led by Sweden. Deliveries are planned for 2030–2034 to Brigade Nord and Finnmark Brigade. The value of just over NOK 20 bn includes spares, ammunition and training material, plus rebuilding some older CV90s and buying 120 mm mortars. BAE Systems Hägglunds will place large orders with Norwegian subcontractors, and the vehicles get protection against drones and an active protection system.",
    "source": "Forsvarsmateriell",
    "url": "https://www.fma.no/aktuelt-og-media/2026/norge-kjoper-nye-kampvogner-til-haeren",
-   "added": "2026-11-28",
-   "breaking": true
+   "added": "2026-11-28"
   },
   {
    "pri": 1,
@@ -243,6 +242,16 @@
   {
    "pri": 3,
    "region": "Ukraine",
+   "date": "2026-11-30",
+   "title": "Jet-powered Shaheds now make up six in ten Russian drones",
+   "summary": "Ukraine's General Staff says Russia launched more than 1,900 attack and decoy drones from 22 to 28 November, about 273 a day, and Ukraine shot down or suppressed about 83%. Of 1,126 jet-powered Shaheds, 871 were downed, or 77%, against 91% for slower drones. Overnight into 30 November Russia launched 139 drones, 109 of them jet-powered.",
+   "source": "Ukrinform",
+   "url": "https://www.ukrinform.net/rubric-ato/4189900-ukrainian-forces-neutralize-1600-russian-drones-in-one-week-including-871-jetpowered-ones.html",
+   "added": "2026-11-30"
+  },
+  {
+   "pri": 3,
+   "region": "Ukraine",
    "date": "2026-11-28",
    "title": "Ukraine hits Novoshakhtinsk refinery and Samara oil station again",
    "summary": "Ukrainian drones struck the Novoshakhtinsk oil refinery in Rostov region and an oil pumping station in Samara region overnight, starting fires at both. It was the second strike on these sites this week.",
@@ -311,14 +320,14 @@
    "added": "2026-11-27"
   },
   {
-   "pri": 3,
-   "region": "Ukraine",
-   "date": "2026-11-26",
-   "title": "Ukraine opens DELTA to Norway and Germany, AI test lab to UK and Denmark",
-   "summary": "At NATO Edge 26, Ukraine said Germany and Norway have agreements on access to its DELTA battle management system. The UK and Denmark are the first foreign partners in Avengers Labs, where companies train and test AI models on more than five million annotated combat frames without taking the data out. Brave1 also showed Brave1 Market, a catalogue of over 5,000 technologies units can buy from directly.",
+   "pri": 4,
+   "region": "Europe",
+   "date": "2026-11-29",
+   "title": "Harmattan AI delivers counter-drone system to France in under two months",
+   "summary": "French startup Harmattan AI says it delivered its Gobi counter-drone system to the French armed forces for immediate deployment less than two months after the first order in September. France's procurement agency can buy more under the same contract. Gobi combines detection, tracking and a 2.5 kg impact interceptor against small drones, with a human operator deciding to engage.",
    "source": "Defence Industry Europe",
-   "url": "https://defence-industry.eu/ukraine-highlights-four-european-partnerships-on-delta-and-battlefield-ai-at-nato-edge-26/",
-   "added": "2026-11-27"
+   "url": "https://defence-industry.eu/harmattan-ai-delivers-gobi-counter-drone-system-to-french-armed-forces-less-than-two-months-after-first-order/",
+   "added": "2026-11-30"
   },
   {
    "pri": 4,
@@ -388,16 +397,6 @@
    "summary": "Poland raised the idea at a meeting of NATO ambassadors in Brussels, for missiles heading towards NATO countries. Some allies supported it, but talks were preliminary and any decision needs unanimity. NATO will deploy an AWACS aircraft to monitor Polish airspace.",
    "source": "Militarnyi",
    "url": "https://militarnyi.com/en/news/poland-calls-on-nato-to-shoot-down-russian-missiles-over-ukraine-alliance-seeks-to-avoid-crossing-this-line/",
-   "added": "2026-11-26"
-  },
-  {
-   "pri": 4,
-   "region": "Europe",
-   "date": "2026-11-25",
-   "title": "Germany to form its first drone regiment",
-   "summary": "Internal documents reported by POLITICO show the Bundeswehr's first drone regiment will have reconnaissance drones, jamming systems, interceptor drones and long-range strike systems, much of it Ukrainian-made. Forming starts in 2027 with about 350 troops, growing to about 600 by 2029.",
-   "source": "Militarnyi",
-   "url": "https://militarnyi.com/en/news/germany-to-establish-its-first-drone-regiment-equipped-with-ukrainian-made-drones-and-missiles/",
    "added": "2026-11-26"
   }
  ],
@@ -1166,7 +1165,7 @@
    "deadline": "2026-12-01",
    "amount": "Project support",
    "who": "Public-sector buyers apply; startups join as the supplier side",
-   "tldr": "Closes Monday 1 December at 13:00. Last chance to join a public buyer, Forsvaret included, as the supplier.",
+   "tldr": "Closes tomorrow, Tuesday 1 December, at 13:00. Last chance to join a public buyer, Forsvaret included, as the supplier.",
    "url": "https://www.forskningsradet.no/utlysninger/2026/innovative-offentlige-anskaffelser/"
   },
   {
@@ -2386,7 +2385,7 @@
    "region": "Europe",
    "segment": "Counter-drone & air defence",
    "type": "Scale-up",
-   "what": "AI-guided low-cost interceptors.",
+   "what": "AI-guided low-cost interceptors; delivered its Gobi counter-drone system to the French armed forces in under two months.",
    "url": "https://www.harmattan.ai/"
   },
   {
