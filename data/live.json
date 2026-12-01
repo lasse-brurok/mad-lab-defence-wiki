@@ -1,18 +1,18 @@
 {
- "updatedAt": "2026-11-30T08:42:49+01:00",
+ "updatedAt": "2026-12-01T08:07:54+01:00",
  "situation": [
   {
    "region": "Norway",
    "level": "elevated",
-   "text": "Norway has signed for 70 CV90 infantry fighting vehicles worth just over NOK 20 bn, with large orders promised to Norwegian subcontractors. Ukraine's former commander-in-chief Syrskyi has toured the Russian border with Norway's defence chief to help plan round-the-clock air defence against drones and missiles. A sanctioned Russian ship with a record of carrying weapons is docked in Svalbard.",
+   "text": "Norway will join the EU's EUR 115 m AGILE programme, so Norwegian startups and SMEs can apply from 2027 for up to NOK 50 m with full cost coverage. Norwegian firms such as Ritek and CHSnor are positioning for work under the NOK 20 bn CV90 deal, and Andøya is central to Isar Aerospace's launch plans. A sanctioned Russian ship with a record of carrying weapons docked in Svalbard last week.",
    "sources": [
     {
-     "label": "Forsvarsmateriell",
-     "url": "https://www.fma.no/aktuelt-og-media/2026/norge-kjoper-nye-kampvogner-til-haeren"
+     "label": "Forsvarsdepartementet",
+     "url": "https://www.regjeringen.no/no/aktuelt/norske-sma-og-mellomstore-bedrifter-vil-kunne-fa-opp-mot-50-millioner-til-ny-forsvarsteknologi/id3195117/"
     },
     {
-     "label": "The Barents Observer",
-     "url": "https://www.thebarentsobserver.com/security/ukraines-former-commanderinchief-helps-norway-improve-air-defences-along-the-border-with-russia/462650"
+     "label": "Nordic Defence Watch",
+     "url": "https://nordicdefencewatch.com/news/production/article19876246.ece"
     },
     {
      "label": "The Barents Observer",
@@ -23,62 +23,93 @@
   {
    "region": "The Nordics",
    "level": "elevated",
-   "text": "Saab will deliver Giraffe 1X radars to Ukraine in 2027 under a EUR 450 m contract, and the five-nation CV90 order is spreading work across Nordic subcontractors. Estonia closes its land border with Russia on 1 December, citing sabotage. Putin has visited Severodvinsk on the White Sea to hand over a new Yasen-M nuclear submarine to the Russian Navy.",
+   "text": "Denmark's Army has taken Stark's Virtus attack drone into service, and Airbus will deliver operation centres in Denmark's DKK 58 bn ground-based air defence package. Saab will deliver Giraffe 1X radars to Ukraine under a EUR 450 m contract. Estonia closes its land border with Russia on 1 December, citing sabotage.",
    "sources": [
     {
-     "label": "Defence Industry Europe",
-     "url": "https://defence-industry.eu/saab-says-it-will-deliver-giraffe-1x-radars-to-ukraine-in-2027-under-e450-million-contract/"
+     "label": "Nordic Defence Watch",
+     "url": "https://nordicdefencewatch.com/news/drones/article19879848.ece"
+    },
+    {
+     "label": "Nordic Defence Watch",
+     "url": "https://nordicdefencewatch.com/news/production/article19874562.ece"
     },
     {
      "label": "Militarnyi",
      "url": "https://militarnyi.com/en/news/estonia-seeks-to-close-railway-border-with-russia-over-sabotage-by-russian-intelligence-services/"
-    },
-    {
-     "label": "The Barents Observer",
-     "url": "https://www.thebarentsobserver.com/security/putin-attends-flagraising-ceremony-for-nuclearpowered-submarine-perm-in-severodvinsk/462908"
     }
    ]
   },
   {
    "region": "Ukraine",
    "level": "war",
-   "text": "Russia launched 139 drones overnight into 30 November, 109 of them jet-powered Shaheds, and Ukraine downed 104. Ukraine's General Staff says jet-powered Shaheds are now six in ten Russian attack drones and are harder to stop, with 77% downed against 91% for slower types. Ukraine keeps striking Russian oil and petrochemical sites deep inside Russia.",
+   "text": "Russian strikes left consumers in nine Ukrainian regions without power on the morning of 1 December, after 79 targeted attacks on the energy sector in the week to 29 November. Ukraine says it has hit Russia's 20 largest oil refineries this year, causing fuel shortages, and its drone forces hit more than 20,000 Russian troops in November. Zelensky says talks with the US and EU on security guarantees are becoming more concrete.",
    "sources": [
     {
      "label": "Ukrinform",
-     "url": "https://www.ukrinform.net/rubric-ato/4189909-air-defense-forces-down-104-drones-launched-by-russia-agaist-ukraine-overnight.html"
+     "url": "https://www.ukrinform.net/rubric-ato/4190021-russian-attacks-cause-power-outages-in-nine-regions-emergency-cuts-in-six.html"
     },
     {
      "label": "Ukrinform",
-     "url": "https://www.ukrinform.net/rubric-ato/4189900-ukrainian-forces-neutralize-1600-russian-drones-in-one-week-including-871-jetpowered-ones.html"
+     "url": "https://www.ukrinform.net/rubric-ato/4190173-ukrainian-forces-strike-20-largest-russian-oil-refineries-since-start-of-year-zelensky.html"
     },
     {
-     "label": "Militarnyi",
-     "url": "https://militarnyi.com/en/news/ukraine-strikes-nurlino-oil-pumping-station-near-ufa/"
+     "label": "Ukrinform",
+     "url": "https://www.ukrinform.net/rubric-ato/4190255-zelensky-ukraine-and-us-preparing-for-highlevel-meeting-on-security-guarantees-and-peace.html"
     }
    ]
   },
   {
    "region": "Europe",
    "level": "elevated",
-   "text": "Britain's Chief of Defence Intelligence says the security picture is deteriorating and his greatest fear is a Russian miscalculation. The Financial Times reports that US forces repelled six drones at RAF Lakenheath on 13 November, with a suspected Iran link. France's Harmattan AI delivered a counter-drone system less than two months after the order, and Poland bought Palantir's Maven AI for about USD 300 m.",
+   "text": "Nine nations, including Canada, Belgium, Türkiye and Ukraine, signed the charter for a new Defence, Security and Resilience Bank that will lend for defence and guarantee loans to smaller firms. France has launched an industry pact to speed up counter-drone capability, and Poland is buying Palantir's Maven AI. Britain's defence intelligence chief warns that the threat from Russia is real and growing.",
    "sources": [
+    {
+     "label": "Defense News",
+     "url": "https://www.defensenews.com/global/europe/2026/11/30/global-defense-bank-launched-as-other-nations-given-extra-time-to-join/"
+    },
+    {
+     "label": "Defense News",
+     "url": "https://www.defensenews.com/global/europe/2026/11/27/france-kicks-off-defense-industry-pact-to-build-up-counter-drone-efforts/"
+    },
     {
      "label": "Defence Industry Europe",
      "url": "https://defence-industry.eu/britains-chief-of-defence-intelligence-says-threat-from-russia-is-real-and-growing/"
-    },
-    {
-     "label": "Defence Industry Europe",
-     "url": "https://defence-industry.eu/u-s-forces-reportedly-repelled-six-drones-at-britains-raf-lakenheath-with-a-possible-link-to-iran/"
-    },
-    {
-     "label": "Defence Industry Europe",
-     "url": "https://defence-industry.eu/harmattan-ai-delivers-gobi-counter-drone-system-to-french-armed-forces-less-than-two-months-after-first-order/"
     }
    ]
   }
  ],
  "news": [
+  {
+   "pri": 1,
+   "region": "Norway",
+   "date": "2026-11-30",
+   "breaking": true,
+   "title": "Norwegian startups can get up to NOK 50 m from EU's AGILE programme",
+   "summary": "The government has decided that Norway will join the EU's AGILE programme for agile and rapid defence innovation and will put it to the Storting in spring 2027. The EU plans the first call early in 2027 with a budget of EUR 115 m, funding 20–30 projects of EUR 1–5 m each with up to 100% of costs. Awards should take about four months and the technology should reach users within one to three years. SMEs can apply alone, and Norway's share of about NOK 30 m comes from the state budget and the Nansen programme.",
+   "source": "Forsvarsdepartementet",
+   "url": "https://www.regjeringen.no/no/aktuelt/norske-sma-og-mellomstore-bedrifter-vil-kunne-fa-opp-mot-50-millioner-til-ny-forsvarsteknologi/id3195117/",
+   "added": "2026-12-01"
+  },
+  {
+   "pri": 1,
+   "region": "Norway",
+   "date": "2026-11-30",
+   "title": "Ritek and CHSnor eye key roles in the CV90 deal",
+   "summary": "Norwegian workshops Ritek and CHSnor hope to take key roles in BAE Systems Hägglunds' five-nation CV90 contract. They have not signed contracts yet. Ritek, which already assembles Norway's new Leopard tanks in Levanger, says a role would give it much more security.",
+   "source": "Nordic Defence Watch",
+   "url": "https://nordicdefencewatch.com/news/production/article19876246.ece",
+   "added": "2026-12-01"
+  },
+  {
+   "pri": 1,
+   "region": "Norway",
+   "date": "2026-11-30",
+   "title": "Andøya central to Isar Aerospace's plans as series production opens",
+   "summary": "German rocket maker Isar Aerospace opened series production at its factory near Munich, with Norway's trade minister Cecilie Myrseth at the opening. Andøya Spaceport is at the centre of the company's launch plans. Isar also unveiled a reusable heavy launcher designed to carry 50 tonnes to low Earth orbit.",
+   "source": "Nordic Defence Watch",
+   "url": "https://nordicdefencewatch.com/news/space/article19881556.ece",
+   "added": "2026-12-01"
+  },
   {
    "pri": 1,
    "region": "Norway",
@@ -130,34 +161,54 @@
    "added": "2026-11-28"
   },
   {
-   "pri": 1,
-   "region": "Norway",
-   "date": "2026-11-25",
-   "title": "Ukraine: Norway sets aside USD 7 bn in military aid for 2027",
-   "summary": "Ukraine's defence ministry says Norway will give USD 7 bn in military aid in 2027, the same as in 2026, and is the largest contributor to NATO's PURL scheme that buys Patriot missiles. Kyiv wants most of the 2027 money to go to drones, with air defence, aviation and electronic warfare as other priorities. Norway also supplies automated turrets against jet-powered Shaheds and is developing interceptors with Ukraine.",
+   "pri": 2,
+   "region": "Sweden",
+   "date": "2026-12-01",
+   "title": "Gripen software firm Avioniq develops a counter-drone effector",
+   "summary": "Stockholm-based Avioniq, which makes fighter jet software and is led by a former Gripen pilot, is developing a counter-drone effector. It has five to seven people on the project and has started wind tunnel tests.",
+   "source": "Nordic Defence Watch",
+   "url": "https://nordicdefencewatch.com/news/drones/article19866384.ece",
+   "added": "2026-12-01"
+  },
+  {
+   "pri": 2,
+   "region": "Denmark",
+   "date": "2026-11-30",
+   "title": "Stark's Virtus attack drone enters Danish Army service",
+   "summary": "Soldiers from the Intelligence Regiment in Varde are the first in Denmark trained on Stark's Virtus attack drone. The drone can strike armour more than 100 km away and attack in swarms. The news follows reports that Stark's Danish production is delayed.",
+   "source": "Nordic Defence Watch",
+   "url": "https://nordicdefencewatch.com/news/drones/article19879848.ece",
+   "added": "2026-12-01"
+  },
+  {
+   "pri": 2,
+   "region": "Denmark",
+   "date": "2026-11-30",
+   "title": "Airbus wins part of Denmark's DKK 58 bn air defence package",
+   "summary": "Airbus will supply two operation centres in Denmark's ground-based air defence package. The Danish procurement agency says they will be the first in NATO to coordinate four different types of ground-based air defence systems.",
+   "source": "Nordic Defence Watch",
+   "url": "https://nordicdefencewatch.com/news/production/article19874562.ece",
+   "added": "2026-12-01"
+  },
+  {
+   "pri": 2,
+   "region": "Denmark",
+   "date": "2026-11-30",
+   "title": "Denmark's first commercial maritime drone test centre opens in Odense",
+   "summary": "Force Technology and Odense Port are setting up a test centre at Lindø where companies can test maritime drones and autonomous vessels in wind, waves and shipping traffic. It starts with a mobile test lab that tracks drones and collects data, on the surface and underwater.",
+   "source": "Nordic Defence Watch",
+   "url": "https://nordicdefencewatch.com/news/drones/article19870692.ece",
+   "added": "2026-12-01"
+  },
+  {
+   "pri": 2,
+   "region": "Sweden",
+   "date": "2026-11-30",
+   "title": "SWEBAL to supply TNT to drone munitions maker ABX Dynamics",
+   "summary": "SWEBAL signed a long-term deal to supply TNT to ABX Dynamics, a Swedish maker of drone munitions. SWEBAL is building a plant in Nora to restart large-scale TNT production in Sweden, aiming for more than 4,000 tonnes a year from 2028. Value and volumes were not disclosed.",
    "source": "Defence Industry Europe",
-   "url": "https://defence-industry.eu/ukraine-says-norway-backs-its-air-defence-with-patriot-funding-and-f-16-support/",
-   "added": "2026-11-27"
-  },
-  {
-   "pri": 1,
-   "region": "Norway",
-   "date": "2026-11-25",
-   "title": "Maritime Robotics targets fivefold growth by 2030",
-   "summary": "The Norwegian uncrewed vessel maker had revenue of NOK 258.8 m in 2025 and aims for five times that in 2030. The CEO says selling to Norway's own armed forces remains a big challenge.",
-   "source": "NordicDefenceWatch",
-   "url": "https://nordicdefencewatch.com/news/production/article19858316.ece",
-   "added": "2026-11-26"
-  },
-  {
-   "pri": 1,
-   "region": "Norway",
-   "date": "2026-11-25",
-   "title": "FMA seeks NOK 500 m deal to keep Bell 412 helicopters flying",
-   "summary": "FMA has opened a competition for engine maintenance, spare parts and support for the Bell 412's PT6T engines, valued at NOK 500 m. With options the contract could run for 17 years. Replacement helicopters are not due to be bought before 2030. Qualification deadline is 6 January 2027.",
-   "source": "Doffin",
-   "url": "https://www.doffin.no/notices/2026-118219",
-   "added": "2026-11-26"
+   "url": "https://defence-industry.eu/swebal-signs-tnt-supply-deal-with-abx-dynamics-ahead-of-planned-swedish-production-restart/",
+   "added": "2026-12-01"
   },
   {
    "pri": 2,
@@ -171,36 +222,6 @@
   },
   {
    "pri": 2,
-   "region": "Sweden",
-   "date": "2026-11-27",
-   "title": "Clavister to supply cyber protection for the new CV90s",
-   "summary": "Swedish cybersecurity company Clavister will supply its CyberArmour for the vehicles in the five-nation CV90 deal, with deliveries from 2028. Hägglunds says the order will spread work across scores of subcontractors and includes counter-drone systems shaped by the war in Ukraine.",
-   "source": "NordicDefenceWatch",
-   "url": "https://nordicdefencewatch.com/news/production/article19875922.ece",
-   "added": "2026-11-28"
-  },
-  {
-   "pri": 2,
-   "region": "Sweden",
-   "date": "2026-11-27",
-   "title": "FMV orders twelve more Gavia underwater drones",
-   "summary": "Sweden's procurement agency FMV has taken over last year's Teledyne Gavia autonomous underwater vehicles and ordered twelve more for delivery in 2027 and 2028.",
-   "source": "NordicDefenceWatch",
-   "url": "https://nordicdefencewatch.com/news/production/article19869686.ece",
-   "added": "2026-11-28"
-  },
-  {
-   "pri": 2,
-   "region": "Denmark",
-   "date": "2026-11-27",
-   "title": "STARK's sea drone production in Denmark is delayed",
-   "summary": "STARK and Seasight Solutions planned to start building Vanta uncrewed surface vessels in Ringkøbing in October. Nearly two months later no vessels have been built in Denmark.",
-   "source": "NordicDefenceWatch",
-   "url": "https://nordicdefencewatch.com/news/production/article19865999.ece",
-   "added": "2026-11-28"
-  },
-  {
-   "pri": 2,
    "region": "Denmark",
    "date": "2026-11-27",
    "title": "Denmark direct-awards 7,000 weapon sights to Aimpoint",
@@ -211,33 +232,53 @@
   },
   {
    "pri": 2,
-   "region": "Finland",
-   "date": "2026-11-26",
-   "title": "Finland confirms 160 CV90s for EUR 1.96 bn",
-   "summary": "Finland will buy 160 CV9035 Mk IV Nordic Edition vehicles with an option for 100 more, as part of the five-nation buy. Finnish companies get more than 30% of the value, and part is financed with EU SAFE loans. The minister says the vehicles will also be able to counter drones.",
+   "region": "Sweden",
+   "date": "2026-11-27",
+   "title": "Clavister to supply cyber protection for the new CV90s",
+   "summary": "Swedish cybersecurity company Clavister will supply its CyberArmour for the vehicles in the five-nation CV90 deal, with deliveries from 2028. Hägglunds says the order will spread work across scores of subcontractors and includes counter-drone systems shaped by the war in Ukraine.",
+   "source": "NordicDefenceWatch",
+   "url": "https://nordicdefencewatch.com/news/production/article19875922.ece",
+   "added": "2026-11-28"
+  },
+  {
+   "pri": 3,
+   "region": "Ukraine",
+   "date": "2026-12-01",
+   "title": "Russian strikes cut power in nine Ukrainian regions",
+   "summary": "Ukrenergo said consumers in nine regions were without power on the morning of 1 December after Russian strikes, with emergency cuts in six regions. The energy ministry counted 79 targeted Russian attacks on energy and oil and gas sites in the week of 23–29 November.",
+   "source": "Ukrinform",
+   "url": "https://www.ukrinform.net/rubric-ato/4190021-russian-attacks-cause-power-outages-in-nine-regions-emergency-cuts-in-six.html",
+   "added": "2026-12-01"
+  },
+  {
+   "pri": 3,
+   "region": "Ukraine",
+   "date": "2026-11-30",
+   "title": "Ukraine has hit Russia's 20 largest oil refineries this year",
+   "summary": "Zelensky says Ukrainian strikes from January to November affected 20 of Russia's largest refineries and cost Russia tens of billions of dollars. He says Russia has shortages of more than 11% for petrol and more than 18% for diesel.",
+   "source": "Ukrinform",
+   "url": "https://www.ukrinform.net/rubric-ato/4190173-ukrainian-forces-strike-20-largest-russian-oil-refineries-since-start-of-year-zelensky.html",
+   "added": "2026-12-01"
+  },
+  {
+   "pri": 3,
+   "region": "Ukraine",
+   "date": "2026-11-30",
+   "title": "TrophyLab database of captured Russian weapons drew 700 applications",
+   "summary": "Ukraine's defence ministry received more than 700 applications in 2026 for access to TrophyLab, its database of research on captured Russian equipment. Foreign manufacturers sent nearly 450 and Ukrainian makers more than 160. Approved users see photos, specifications and research findings to build countermeasures faster.",
    "source": "Defence Industry Europe",
-   "url": "https://defence-industry.eu/finlands-defence-ministry-says-the-army-will-buy-160-cv90s-from-bae-systems-hagglunds-with-an-option-for-100-more/",
-   "added": "2026-11-27"
+   "url": "https://defence-industry.eu/ukraines-defence-ministry-says-trophylab-drew-over-700-applications-for-russian-weapons-data/",
+   "added": "2026-12-01"
   },
   {
-   "pri": 2,
-   "region": "Denmark",
-   "date": "2026-11-26",
-   "title": "Danish armed forces seek 20 suppliers for DKK 5.6 bn security deal",
-   "summary": "The framework covers alarms, access control and physical protection at military sites. Companies can learn more at an information meeting on 1 December.",
-   "source": "NordicDefenceWatch",
-   "url": "https://nordicdefencewatch.com/news/production/article19869947.ece",
-   "added": "2026-11-27"
-  },
-  {
-   "pri": 2,
-   "region": "Denmark",
-   "date": "2026-11-26",
-   "title": "Denmark to let domestic firms test uncrewed maritime tech with the military",
-   "summary": "Companies from Denmark, Greenland and the Faroe Islands can apply from the end of 2026 to test their systems with the Danish armed forces in 2027.",
-   "source": "NordicDefenceWatch",
-   "url": "https://nordicdefencewatch.com/news/drones/article19866177.ece",
-   "added": "2026-11-27"
+   "pri": 3,
+   "region": "Ukraine",
+   "date": "2026-11-30",
+   "title": "Ukraine's drone forces hit 20,000 Russian troops in November",
+   "summary": "The commander of Ukraine's Unmanned Systems Forces says its units struck more than 20,000 Russian servicemen in November and more than 50,000 over the autumn. The figures cover killed and wounded and come from the force itself.",
+   "source": "Militarnyi",
+   "url": "https://militarnyi.com/en/news/20000-in-november-50000-in-autumn-2026-usf-russian-losses/",
+   "added": "2026-12-01"
   },
   {
    "pri": 3,
@@ -248,16 +289,6 @@
    "source": "Ukrinform",
    "url": "https://www.ukrinform.net/rubric-ato/4189900-ukrainian-forces-neutralize-1600-russian-drones-in-one-week-including-871-jetpowered-ones.html",
    "added": "2026-11-30"
-  },
-  {
-   "pri": 3,
-   "region": "Ukraine",
-   "date": "2026-11-28",
-   "title": "Ukraine hits Novoshakhtinsk refinery and Samara oil station again",
-   "summary": "Ukrainian drones struck the Novoshakhtinsk oil refinery in Rostov region and an oil pumping station in Samara region overnight, starting fires at both. It was the second strike on these sites this week.",
-   "source": "Militarnyi",
-   "url": "https://militarnyi.com/en/news/drone-strikes-spark-fires-at-novoshakhtinsk-oil-refinery-and-samara-oil-station-in-russia/",
-   "added": "2026-11-28"
   },
   {
    "pri": 3,
@@ -290,34 +321,24 @@
    "added": "2026-11-29"
   },
   {
-   "pri": 3,
-   "region": "Ukraine",
-   "date": "2026-11-27",
-   "title": "Bullet interceptor drones downed 1,200 Shaheds in a month",
-   "summary": "Maker General Cherry says its Bullet interceptors destroyed 1,200 Shahed-type drones in the past month. Their share of Shahed interceptions rose from about 15% in September to about 37% in November. Units bought them with ePoints on the Brave1 Market.",
-   "source": "Militarnyi",
-   "url": "https://militarnyi.com/en/news/over-past-month-1200-shaheds-shot-down-over-ukraine-bullet-interceptor/",
-   "added": "2026-11-28"
+   "pri": 4,
+   "region": "Europe",
+   "date": "2026-11-30",
+   "title": "Nine nations launch a global defence bank",
+   "summary": "Canada, Albania, Belgium, Greece, Latvia, Luxembourg, Romania, Türkiye and Ukraine signed the founding charter of the Defence, Security and Resilience Bank in Luxembourg. It aims to raise about EUR 100 bn to lend cheaply for defence projects and to guarantee loans to smaller, riskier firms. Other states have until the end of January 2027 to join as founders.",
+   "source": "Defense News",
+   "url": "https://www.defensenews.com/global/europe/2026/11/30/global-defense-bank-launched-as-other-nations-given-extra-time-to-join/",
+   "added": "2026-12-01"
   },
   {
-   "pri": 3,
-   "region": "Ukraine",
-   "date": "2026-11-27",
-   "title": "Ukraine now makes over half its own artillery shells",
-   "summary": "Rheinmetall's CEO says Ukrainian production covers more than half of the 1 to 1.3 million shells Ukraine uses a year. Ukrainian officers still report an acute shortage of ammunition.",
+   "pri": 4,
+   "region": "Europe",
+   "date": "2026-11-30",
+   "title": "Poland's WB Group tests StormRider 550 sea drone in the Baltic",
+   "summary": "WB Group tested its StormRider 550 uncrewed surface vessel in the Gulf of Gdańsk, checking manoeuvring and sensors. The 5.5 m boat, developed by subsidiary Radmor, has a range of up to 400 km and a top speed of 30 knots, for reconnaissance and ship strikes.",
    "source": "Militarnyi",
-   "url": "https://militarnyi.com/en/news/domestic-production-supplies-over-50-of-ukraine-artillery-shells/",
-   "added": "2026-11-28"
-  },
-  {
-   "pri": 3,
-   "region": "Ukraine",
-   "date": "2026-11-27",
-   "title": "Drones strike St Petersburg and the Leningrad region",
-   "summary": "Explosions were reported in at least eight districts of St Petersburg overnight, and video appears to show a hit on a power substation. The regional governor claims 45 drones were shot down. Pulkovo airport was temporarily restricted.",
-   "source": "Militarnyi",
-   "url": "https://militarnyi.com/en/news/drones-attack-saint-petersburg-and-leningrad-region-in-russia/",
-   "added": "2026-11-27"
+   "url": "https://militarnyi.com/en/news/reconnaissance-and-ship-strikes-poland-tests-stormrider-550-usv/",
+   "added": "2026-12-01"
   },
   {
    "pri": 4,
@@ -343,6 +364,16 @@
    "pri": 4,
    "region": "Europe",
    "date": "2026-11-27",
+   "title": "Poland buys Palantir's Maven AI for USD 300 m",
+   "summary": "Poland signed a five-year contract worth about USD 300 m for Palantir's Maven Smart System under its Saturn programme. It will fuse data from drones, satellites and radars into one battlefield picture and suggest options to commanders. Poland says the system runs on closed military networks and Palantir gets no access to data or keys.",
+   "source": "Militarnyi",
+   "url": "https://militarnyi.com/en/news/poland-orders-palantir-ai-system-for-military-operations-planning/",
+   "added": "2026-11-29"
+  },
+  {
+   "pri": 4,
+   "region": "Europe",
+   "date": "2026-11-27",
    "title": "EU prepares new defence loans to cut reliance on the US",
    "summary": "The EU is preparing loans and grants worth tens of billions of euros to help countries build intelligence, surveillance, air and missile defence and logistics they now get from the US. The programme is expected to start in the second half of 2027, and the amount is not set.",
    "source": "Militarnyi",
@@ -362,45 +393,28 @@
   {
    "pri": 4,
    "region": "Europe",
-   "date": "2026-11-27",
-   "title": "Poland buys Palantir's Maven AI for USD 300 m",
-   "summary": "Poland signed a five-year contract worth about USD 300 m for Palantir's Maven Smart System under its Saturn programme. It will fuse data from drones, satellites and radars into one battlefield picture and suggest options to commanders. Poland says the system runs on closed military networks and Palantir gets no access to data or keys.",
-   "source": "Militarnyi",
-   "url": "https://militarnyi.com/en/news/poland-orders-palantir-ai-system-for-military-operations-planning/",
-   "added": "2026-11-29"
-  },
-  {
-   "pri": 4,
-   "region": "Europe",
    "date": "2026-11-26",
    "title": "UK moves Storm Shadow money to cheap mass-produced munitions",
    "summary": "A senior UK officer told Parliament's Defence Committee that money set aside for new Storm Shadow missiles now goes to low-cost munitions like those used in Ukraine, made in the UK. He said too much of the budget went to complex, expensive weapons.",
    "source": "Militarnyi",
    "url": "https://militarnyi.com/en/news/united-kingdom-redirected-funds-from-storm-shadow-low-cost-missiles/",
    "added": "2026-11-27"
-  },
-  {
-   "pri": 4,
-   "region": "Europe",
-   "date": "2026-11-26",
-   "title": "Proposed EU budget cuts money for defence industry and space",
-   "summary": "European Council President Costa's proposal for the 2028–2034 EU budget lowers funding for the defence industry and space. A Swedish researcher expects the final figure to be lower still.",
-   "source": "NordicDefenceWatch",
-   "url": "https://nordicdefencewatch.com/news/policy/article19870740.ece",
-   "added": "2026-11-27"
-  },
-  {
-   "pri": 4,
-   "region": "Europe",
-   "date": "2026-11-25",
-   "title": "Poland asks NATO to consider shooting down Russian missiles over Ukraine",
-   "summary": "Poland raised the idea at a meeting of NATO ambassadors in Brussels, for missiles heading towards NATO countries. Some allies supported it, but talks were preliminary and any decision needs unanimity. NATO will deploy an AWACS aircraft to monitor Polish airspace.",
-   "source": "Militarnyi",
-   "url": "https://militarnyi.com/en/news/poland-calls-on-nato-to-shoot-down-russian-missiles-over-ukraine-alliance-seeks-to-avoid-crossing-this-line/",
-   "added": "2026-11-26"
   }
  ],
  "press": [
+  {
+   "id": "fd-agile-sme-funding",
+   "org": "FD",
+   "date": "2026-11-30",
+   "type": "Nyhet",
+   "titleNo": "Norske små og mellomstore bedrifter vil kunne få opp mot 50 millioner til ny forsvarsteknologi",
+   "title": "Norwegian SMEs can get up to NOK 50 m for new defence technology",
+   "summary": "The Ministry of Defence and the Ministry of Trade and Industry say Norwegian startups developing drones, AI tools or other defence technology can apply for funding from the EU programme AGILE from next year. The government has decided on Norwegian participation and will put it to the Storting in spring 2027. AGILE aims to award grants within four months and get technology to end users within one to three years, covering up to 100% of project costs with up to about NOK 50 m per project. The EU plans a first call early in 2027 with a EUR 115 m budget for 20–30 projects, open to companies in the EU, Norway and Ukraine. A company can apply alone, without partners in other countries.",
+   "startup": "This is one of the few defence grants a Norwegian startup can win alone and at full cost coverage. Inference: founders should scope a project that can reach users within three years and prepare before the call opens early in 2027.",
+   "tldr": "Startups can apply alone for up to NOK 50 m from 2027.",
+   "url": "https://www.regjeringen.no/no/aktuelt/norske-sma-og-mellomstore-bedrifter-vil-kunne-fa-opp-mot-50-millioner-til-ny-forsvarsteknologi/id3195117/",
+   "added": "2026-12-01"
+  },
   {
    "id": "fma-cv90-contract",
    "org": "FMA",
@@ -543,18 +557,6 @@
    "tldr": "Nordic forces are integrating; sell to all five, not one.",
    "url": "https://www.regjeringen.no/no/aktuelt/begynner-arbeidet-med-nordisk-forsvarsavtale/id3192484/",
    "added": "2026-11-13"
-  },
-  {
-   "id": "fd-audit-actions",
-   "org": "FD",
-   "date": "2026-11-10",
-   "type": "Nyhet",
-   "titleNo": "Ber etatane utarbeida tiltak",
-   "title": "MoD asks agencies to prepare corrective actions after audit",
-   "summary": "Riksrevisjonen found that the 2025 accounts of Forsvaret, FFI and FMA may contain material errors, and could not give an opinion on Forsvarsbygg. The MoD has ordered concrete action plans with reporting requirements. Forsvaret must strengthen inventory control with an annual stock-count plan, FMA risks booking purchases in the wrong fiscal year, and Forsvarsbygg gets an external review of its financial management.",
-   "startup": "Expect stricter documentation on deliveries, invoice timing and inventory traceability when you sell to FMA or Forsvaret. There may be demand for inventory, traceability and financial-control tools.",
-   "url": "https://www.regjeringen.no/no/aktuelt/ber-etatane-utarbeida-tiltak/id3192243/",
-   "tldr": "Expect stricter paperwork when you deliver to FMA and Forsvaret."
   }
  ],
  "toolkit": [
@@ -1158,6 +1160,18 @@
  ],
  "funding": [
   {
+   "id": "eu-agile",
+   "title": "AGILE: EU programme for agile and rapid defence innovation",
+   "funder": "European Commission (Norway joining)",
+   "status": "upcoming",
+   "deadline": null,
+   "amount": "EUR 1–5 m per project (up to NOK 50 m), up to 100% of costs",
+   "who": "SMEs, startups and scale-ups in the EU, Norway and Ukraine; can apply alone",
+   "tldr": "First call expected early 2027 with a four-month award. Prepare a project that reaches users in 1–3 years.",
+   "url": "https://defence-industry-space.ec.europa.eu/eu-defence-industry/programme-agile-and-rapid-defence-innovation_en",
+   "added": "2026-12-01"
+  },
+  {
    "id": "fr-iou",
    "title": "Innovative public procurement (Innovative offentlige anskaffelser)",
    "funder": "Research Council of Norway",
@@ -1165,7 +1179,7 @@
    "deadline": "2026-12-01",
    "amount": "Project support",
    "who": "Public-sector buyers apply; startups join as the supplier side",
-   "tldr": "Closes tomorrow, Tuesday 1 December, at 13:00. Last chance to join a public buyer, Forsvaret included, as the supplier.",
+   "tldr": "Closes today, Tuesday 1 December, at 13:00 CET. Last chance to join a public buyer, Forsvaret included, as the supplier.",
    "url": "https://www.forskningsradet.no/utlysninger/2026/innovative-offentlige-anskaffelser/"
   },
   {
@@ -3017,6 +3031,86 @@
    "what": "Makes Bullet interceptor drones that downed 1,200 Shahed-type drones in a month.",
    "url": "https://militarnyi.com/en/news/over-past-month-1200-shaheds-shot-down-over-ukraine-bullet-interceptor/",
    "added": "2026-11-28"
+  },
+  {
+   "name": "Avioniq",
+   "country": "Sweden",
+   "region": "Nordics",
+   "segment": "Software, AI & C2",
+   "type": "Startup",
+   "what": "Stockholm fighter jet software company that is now developing a counter-drone effector.",
+   "url": "https://nordicdefencewatch.com/news/drones/article19866384.ece",
+   "added": "2026-12-01"
+  },
+  {
+   "name": "ABX Dynamics",
+   "country": "Sweden",
+   "region": "Nordics",
+   "segment": "Missiles & munitions",
+   "type": "Startup",
+   "what": "Makes munitions for military drones and is scaling up for Nordic and European markets.",
+   "url": "https://abxdynamics.com/",
+   "added": "2026-12-01"
+  },
+  {
+   "name": "SWEBAL",
+   "country": "Sweden",
+   "region": "Nordics",
+   "segment": "Missiles & munitions",
+   "type": "Startup",
+   "what": "Building a plant in Nora to restart large-scale TNT production in Sweden from 2028.",
+   "url": "https://swebal.com/",
+   "added": "2026-12-01"
+  },
+  {
+   "name": "Clarum Electronic Systems",
+   "country": "Estonia",
+   "region": "Nordics",
+   "segment": "Comms & EW",
+   "type": "Startup",
+   "what": "Makes Mockingbird, a radio-frequency decoy that mimics the signals of military equipment.",
+   "url": "https://militarnyi.com/en/news/mockingbird-vs-russian-intelligence-estonia-clarum-electronic-systems/",
+   "added": "2026-12-01"
+  },
+  {
+   "name": "Ritek",
+   "country": "Norway",
+   "region": "Norway",
+   "segment": "Land systems & robotics",
+   "type": "Scale-up",
+   "what": "Levanger workshop that assembles Norway's new Leopard tanks and seeks a role in the CV90 programme.",
+   "url": "https://www.ritek.no/",
+   "added": "2026-12-01"
+  },
+  {
+   "name": "CHSnor",
+   "country": "Norway",
+   "region": "Norway",
+   "segment": "Land systems & robotics",
+   "type": "Scale-up",
+   "what": "Norwegian supplier of services to Forsvaret that seeks a role in the CV90 programme.",
+   "url": "https://www.chsnor.no/",
+   "added": "2026-12-01"
+  },
+  {
+   "name": "Isar Aerospace",
+   "country": "Germany",
+   "region": "Europe",
+   "segment": "Space & ISR",
+   "type": "Scale-up",
+   "what": "German rocket maker in series production that plans launches from Andøya Spaceport.",
+   "url": "https://www.isaraerospace.com/",
+   "added": "2026-12-01"
+  },
+  {
+   "name": "WB Group",
+   "country": "Poland",
+   "region": "Europe",
+   "segment": "Drones",
+   "type": "Prime",
+   "what": "Polish defence group making drones, loitering munitions and the StormRider 550 sea drone.",
+   "url": "https://www.wbgroup.pl/en/",
+   "added": "2026-12-01"
   }
  ]
 }
