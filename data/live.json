@@ -1,10 +1,10 @@
 {
- "updatedAt": "2026-12-02T11:16:17+01:00",
+ "updatedAt": "2026-12-03T09:12:29+01:00",
  "situation": [
   {
    "region": "Norway",
    "level": "elevated",
-   "text": "The government is putting NOK 79 m into five defence data and AI research projects, and Norway will join the EU's AGILE programme so startups can apply for up to NOK 50 m from 2027. The promised defence industry strategy is delayed until after Christmas. Sanctioned Russian ships keep visiting Norway's Arctic, with an LNG carrier changing crew off Vardø on 1 December.",
+   "text": "The government is putting NOK 79 m into five defence data and AI research projects and will join the EU's AGILE programme, so SMEs can apply for up to NOK 50 m from 2027. FMA says yards bidding for the new naval vessels by 7 December must show they can staff the work in a crisis, but there is no quota for Norwegian workers. France plans permanent staff at Norway's Joint Headquarters in Bodø from next year, while sanctioned Russian ships keep calling at Norway's Arctic ports.",
    "sources": [
     {
      "label": "Forsvarsdepartementet",
@@ -12,68 +12,68 @@
     },
     {
      "label": "Nordic Defence Watch",
-     "url": "https://nordicdefencewatch.com/news/policy/article19884810.ece"
+     "url": "https://nordicdefencewatch.com/news/production/article19887655.ece"
     },
     {
-     "label": "The Barents Observer",
-     "url": "https://www.thebarentsobserver.com/news/sanctioned-russian-lng-carrier-pays-visit-to-norways-arctic-port-of-vardo/463109"
+     "label": "High North News",
+     "url": "https://en.highnorthnews.com/politics/norway-and-france-continues-to-strengthen-cooperation-in-the-north/1126640"
     }
    ]
   },
   {
    "region": "The Nordics",
    "level": "elevated",
-   "text": "Estonia has closed its land border with Russia for at least six months after a suspected sabotage plot against a defence company. Finnish firms are scaling munitions and vehicle output, with Forcit launching a mobile explosives plant and Patria expanding production at Valmet Automotive. Sweden's FMV says about 30% of its suppliers are new every year, mostly smaller firms.",
+   "text": "Estonia stopped a second attack attempt on drone maker Threod Systems on 30 November, days after closing its border with Russia over an earlier plot against the same firm. Denmark confirms it will buy long-range attack drones, and Russia's ambassador warned of consequences. Finland keeps scaling output, with Valmet Automotive raising EUR 35 m and Patria and NestAI unveiling the SWARMR drone swarm.",
    "sources": [
     {
-     "label": "The Barents Observer",
-     "url": "https://www.thebarentsobserver.com/news/norway-prepares-for-increased-traffic-as-estonia-closes-its-border-with-russia/462963"
+     "label": "Militarnyi",
+     "url": "https://militarnyi.com/en/news/threod-systems-targeted-in-second-attack-attempt-in-estonia/"
     },
     {
-     "label": "Nordic Defence Watch",
-     "url": "https://nordicdefencewatch.com/news/production/article19886993.ece"
+     "label": "Forsvarets forum",
+     "url": "https://www.forsvaretsforum.no/angrepsdroner-danmark-droner/danmark-skal-kjope-langtrekkende-angrepsdroner/535577"
     },
     {
-     "label": "Nordic Defence Watch",
-     "url": "https://nordicdefencewatch.com/news/production/article19886059.ece"
+     "label": "Defence Industry Europe",
+     "url": "https://defence-industry.eu/patria-and-nestai-debut-swarmr-a-european-built-ai-drone-swarm-designed-to-evolve-after-deployment/"
     }
    ]
   },
   {
    "region": "Ukraine",
    "level": "war",
-   "text": "Russia hit Kyiv with missiles and drones on 1 December, killing five and injuring 62, and a strike on a Kharkiv bus station killed six on 2 December. Zelensky has ordered more long-range strikes and asked Ukrainian arms makers to support them. Germany wants to buy and co-develop Ukrainian weapons and software such as DELTA.",
+   "text": "Russian drones hit Kyiv again on 2 December, damaging the German embassy and killing a National Opera artist, a day after a missile strike killed five. Ukraine is testing its Sapsan ballistic missile against targets in Russia and has opened a Defense Procurement Academy to bring in more domestic and foreign suppliers. Putin has signed a 2027–2029 budget with about USD 609 bn for defence.",
    "sources": [
     {
      "label": "Ukrinform",
-     "url": "https://www.ukrinform.net/rubric-ato/4190647-zelensky-orders-escalation-of-strikes-against-russia.html"
+     "url": "https://www.ukrinform.net/rubric-ato/4191110-wadephul-germany-will-not-be-intimidated-by-russian-attack-on-embassy-in-kyiv.html"
     },
     {
      "label": "Ukrinform",
-     "url": "https://www.ukrinform.net/rubric-ato/4190774-russian-forces-strike-bus-station-in-kharkiv-leaving-six-killed-12-injured.html"
+     "url": "https://www.ukrinform.net/rubric-defense/4191064-ukraine-launches-defense-procurement-academy-for-domestic-and-foreign-manufacturers.html"
     },
     {
      "label": "Militarnyi",
-     "url": "https://militarnyi.com/en/news/delta-flamingo-bars-germany-interested-war-tested-ukrainian-weapons/"
+     "url": "https://militarnyi.com/en/news/putin-approves-record-609-billion-for-war-amid-tax-hikes/"
     }
    ]
   },
   {
    "region": "Europe",
    "level": "elevated",
-   "text": "Lithuania is sending troops to the Kaliningrad border over fears of provocations, and Germany will send more air defence to Lithuania in early 2027. German prosecutors charged two people with spying for Russia on a drone supplier to Ukraine. Britain counts GBP 16 bn in defence financing over the past year and has published a strategy to bring in private capital.",
+   "text": "At NATO's foreign ministers' meeting on 2 December, the US warned the war in Ukraine could spread, and Norway's foreign minister said Europe will now take part in the US-led talks. Britain opened a Homeland Joint Command to protect bases and the defence industry from sabotage, drones and cyber attacks after MI5 warned firms that supply Ukraine. Lithuania is reinforcing its Kaliningrad border and NATO has sent an AWACS aircraft there.",
    "sources": [
     {
-     "label": "Militarnyi",
-     "url": "https://militarnyi.com/en/news/lithuania-to-deploy-troops-to-kaliningrad-border-amid-threat-of-provocations/"
-    },
-    {
-     "label": "Militarnyi",
-     "url": "https://militarnyi.com/en/news/ukrainian-man-and-woman-triple-citizenship-charged-spying-germany/"
+     "label": "Forsvarets forum",
+     "url": "https://www.forsvaretsforum.no/espen-barth-eide-hybridkrig-nato/vi-gar-et-toft-ar-i-mote/535643"
     },
     {
      "label": "Defence Industry Europe",
-     "url": "https://defence-industry.eu/britains-defence-ministry-says-16-billion-in-financing-commitments-will-help-uk-defence-firms-expand-production/"
+     "url": "https://defence-industry.eu/united-kingdom-opens-homeland-joint-command-centre-to-lead-military-response-to-hybrid-threats-at-home/"
+    },
+    {
+     "label": "Forsvarets forum",
+     "url": "https://www.forsvaretsforum.no/awacs-litauen-nato/nato-sender-overvakingsfly-til-litauen/535423"
     }
    ]
   }
@@ -102,6 +102,16 @@
   {
    "pri": 1,
    "region": "Norway",
+   "date": "2026-12-02",
+   "title": "FMA: no quota for Norwegian workers on the new naval vessels",
+   "summary": "Five days before the 7 December deadline for yards bidding on Norway's standardised vessels, FMA says the workforce nationality requirement does not mean a fixed share of Norwegian citizens. Yards must instead show they can staff the contract in crisis and war if foreign workers become unavailable. FMA will check whether key staff and critical skills depend heavily on such workers.",
+   "source": "Nordic Defence Watch",
+   "url": "https://nordicdefencewatch.com/news/production/article19887655.ece",
+   "added": "2026-12-03"
+  },
+  {
+   "pri": 1,
+   "region": "Norway",
    "date": "2026-12-01",
    "title": "Norway's defence industry strategy delayed until after Christmas",
    "summary": "The government's new political strategy for the defence industry, promised this autumn, has been pushed to after Christmas. Kongsberg, Nammo and the industry association FSI are calling for closer industrial cooperation.",
@@ -122,8 +132,17 @@
   {
    "pri": 1,
    "region": "Norway",
+   "date": "2026-12-01",
+   "title": "Auditor General finds serious gaps in defence sector accounts",
+   "summary": "The Office of the Auditor General found possible material errors or gaps in nine annual accounts in the defence sector. It could not confirm NOK 1.4 bn in supplier debt and NOK 1.3 bn in short-term debt at FMA, and could not give an opinion on Forsvarsbygg's accounts. Forsvaret was criticised for weak stock control and FFI got a qualified opinion over asset purchases.",
+   "source": "Forsvarets forum",
+   "url": "https://www.forsvaretsforum.no/ffi-forsvarets-forskningsinstitutt-forsvarsbygg/okonomiekspert-forsvaret-gjer-grunnleggande-feil-1/534663",
+   "added": "2026-12-03"
+  },
+  {
+   "pri": 1,
+   "region": "Norway",
    "date": "2026-11-30",
-   "breaking": true,
    "title": "Norwegian startups can get up to NOK 50 m from EU's AGILE programme",
    "summary": "The government has decided that Norway will join the EU's AGILE programme for agile and rapid defence innovation and will put it to the Storting in spring 2027. The EU plans the first call early in 2027 with a budget of EUR 115 m, funding 20–30 projects of EUR 1–5 m each with up to 100% of costs. Awards should take about four months and the technology should reach users within one to three years. SMEs can apply alone, and Norway's share of about NOK 30 m comes from the state budget and the Nansen programme.",
    "source": "Forsvarsdepartementet",
@@ -134,31 +153,11 @@
    "pri": 1,
    "region": "Norway",
    "date": "2026-11-30",
-   "title": "Ritek and CHSnor eye key roles in the CV90 deal",
-   "summary": "Norwegian workshops Ritek and CHSnor hope to take key roles in BAE Systems Hägglunds' five-nation CV90 contract. They have not signed contracts yet. Ritek, which already assembles Norway's new Leopard tanks in Levanger, says a role would give it much more security.",
-   "source": "Nordic Defence Watch",
-   "url": "https://nordicdefencewatch.com/news/production/article19876246.ece",
-   "added": "2026-12-01"
-  },
-  {
-   "pri": 1,
-   "region": "Norway",
-   "date": "2026-11-30",
-   "title": "Andøya central to Isar Aerospace's plans as series production opens",
-   "summary": "German rocket maker Isar Aerospace opened series production at its factory near Munich, with Norway's trade minister Cecilie Myrseth at the opening. Andøya Spaceport is at the centre of the company's launch plans. Isar also unveiled a reusable heavy launcher designed to carry 50 tonnes to low Earth orbit.",
-   "source": "Nordic Defence Watch",
-   "url": "https://nordicdefencewatch.com/news/space/article19881556.ece",
-   "added": "2026-12-01"
-  },
-  {
-   "pri": 1,
-   "region": "Norway",
-   "date": "2026-11-27",
-   "title": "Norway signs for 70 CV90s worth NOK 20 bn",
-   "summary": "FMA signed the contract in Stockholm for 70 CV9035 MkIV Nordic Edition vehicles, with an option for four more, as part of the five-nation order led by Sweden. Deliveries are planned for 2030–2034 to Brigade Nord and Finnmark Brigade. The value of just over NOK 20 bn includes spares, ammunition and training material, plus rebuilding some older CV90s and buying 120 mm mortars. BAE Systems Hägglunds will place large orders with Norwegian subcontractors, and the vehicles get protection against drones and an active protection system.",
-   "source": "Forsvarsmateriell",
-   "url": "https://www.fma.no/aktuelt-og-media/2026/norge-kjoper-nye-kampvogner-til-haeren",
-   "added": "2026-11-28"
+   "title": "France plans permanent staff at Norway's Joint Headquarters in Bodø",
+   "summary": "France will have permanent representation at the Norwegian Joint Headquarters in Bodø from next year. The head of France's operations planning centre visited Bodø for talks on the High North. The two countries work closely on surveillance and patrols in the North Atlantic, with a focus on underwater situational awareness.",
+   "source": "High North News",
+   "url": "https://en.highnorthnews.com/politics/norway-and-france-continues-to-strengthen-cooperation-in-the-north/1126640",
+   "added": "2026-12-03"
   },
   {
    "pri": 2,
@@ -182,13 +181,53 @@
   },
   {
    "pri": 2,
+   "region": "Denmark",
+   "date": "2026-12-02",
+   "title": "Denmark confirms it will buy long-range attack drones",
+   "summary": "Foreign minister Lars Løkke Rasmussen confirmed to TV 2 that Denmark will buy long-range attack drones that can strike far behind enemy lines. The type has not been chosen. Russia's ambassador said the statements cannot remain without consequences.",
+   "source": "Forsvarets forum",
+   "url": "https://www.forsvaretsforum.no/angrepsdroner-danmark-droner/danmark-skal-kjope-langtrekkende-angrepsdroner/535577",
+   "added": "2026-12-03"
+  },
+  {
+   "pri": 2,
    "region": "Nordics",
    "date": "2026-12-02",
-   "title": "NestAI expands to Lithuania",
-   "summary": "Lithuania is the fourth country on NATO's eastern flank where Finnish defence AI company NestAI operates. It follows expansion to Sweden, Estonia and Latvia this autumn.",
+   "title": "Second attack attempt on Estonian drone maker Threod Systems",
+   "summary": "Estonian authorities stopped a second attempt to attack a Threod Systems site in Viimsi, north of Tallinn, on the night of 30 November. A security guard intervened and no one was hurt. The security service KAPO is investigating and cannot yet say whether Russian intelligence was involved. Threod makes drones and supplies them to Ukraine.",
+   "source": "Militarnyi",
+   "url": "https://militarnyi.com/en/news/threod-systems-targeted-in-second-attack-attempt-in-estonia/",
+   "added": "2026-12-03"
+  },
+  {
+   "pri": 2,
+   "region": "Finland",
+   "date": "2026-12-02",
+   "title": "Patria and NestAI unveil the SWARMR drone swarm",
+   "summary": "Patria showed SWARMR, an AI drone swarm developed with NestAI that mixes scout and strike drones over a mesh network. NestAI's operating system runs on every drone, lets one operator run the mission and keeps working when satellite navigation is jammed, with a human approving every engagement. Ukraine's General Cherry, Patria's planned joint venture partner, flew its own drones at the demo. NestAI also opened in Lithuania this week.",
+   "source": "Defence Industry Europe",
+   "url": "https://defence-industry.eu/patria-and-nestai-debut-swarmr-a-european-built-ai-drone-swarm-designed-to-evolve-after-deployment/",
+   "added": "2026-12-03"
+  },
+  {
+   "pri": 2,
+   "region": "Finland",
+   "date": "2026-12-02",
+   "title": "Valmet Automotive raises EUR 35 m to expand defence output",
+   "summary": "The Finnish contract manufacturer gets EUR 35 m from the Finnish state, Pontos Group and Antti Herlin's investment company, leaving the state with about 68%. Patria and Valmet Automotive also updated their agreement so more Patria armoured vehicles will be built at the Uusikaupunki plant.",
    "source": "Nordic Defence Watch",
-   "url": "https://nordicdefencewatch.com/news/financials/article19887595.ece",
-   "added": "2026-12-02"
+   "url": "https://nordicdefencewatch.com/news/production/article19887586.ece",
+   "added": "2026-12-03"
+  },
+  {
+   "pri": 2,
+   "region": "Finland",
+   "date": "2026-12-02",
+   "title": "Nammo starts up a new shell body factory in Finland",
+   "summary": "Nammo's new artillery shell body factory in Jyväskylä is in the production start-up phase, Yle reports. The plant was announced in 2024 with 25 to 30 jobs. Nammo has tightened its communications this year and says little about new capacity.",
+   "source": "Militarnyi",
+   "url": "https://militarnyi.com/en/news/nammo-secretly-built-new-shell-body-factory-in-finland/",
+   "added": "2026-12-03"
   },
   {
    "pri": 2,
@@ -201,44 +240,14 @@
    "added": "2026-12-01"
   },
   {
-   "pri": 2,
-   "region": "Sweden",
-   "date": "2026-12-01",
-   "title": "Swedish defence incubator Terminal Labs opens 1 January",
-   "summary": "Terminal Labs will test startups' prototypes with end users, citing the pace of innovation in Ukraine.",
-   "source": "Nordic Defence Watch",
-   "url": "https://nordicdefencewatch.com/news/people/article19882509.ece",
-   "added": "2026-12-02"
-  },
-  {
-   "pri": 2,
-   "region": "Denmark",
-   "date": "2026-12-01",
-   "title": "Oodaloop plans drone production in Sweden, Norway and Finland",
-   "summary": "Danish drone maker Oodaloop has signed a Swedish partner to sell its drones in the Nordics. It expects orders in the thousands from 2027 and plans production in Sweden, Norway and Finland.",
-   "source": "Nordic Defence Watch",
-   "url": "https://nordicdefencewatch.com/news/drones/article19883017.ece",
-   "added": "2026-12-02"
-  },
-  {
-   "pri": 2,
-   "region": "Denmark",
-   "date": "2026-11-30",
-   "title": "Stark's Virtus attack drone enters Danish Army service",
-   "summary": "Soldiers from the Intelligence Regiment in Varde are the first in Denmark trained on Stark's Virtus attack drone. The drone can strike armour more than 100 km away and attack in swarms. The news follows reports that Stark's Danish production is delayed.",
-   "source": "Nordic Defence Watch",
-   "url": "https://nordicdefencewatch.com/news/drones/article19879848.ece",
-   "added": "2026-12-01"
-  },
-  {
-   "pri": 2,
-   "region": "Denmark",
-   "date": "2026-11-30",
-   "title": "Airbus wins part of Denmark's DKK 58 bn air defence package",
-   "summary": "Airbus will supply two operation centres in Denmark's ground-based air defence package. The Danish procurement agency says they will be the first in NATO to coordinate four different types of ground-based air defence systems.",
-   "source": "Nordic Defence Watch",
-   "url": "https://nordicdefencewatch.com/news/production/article19874562.ece",
-   "added": "2026-12-01"
+   "pri": 3,
+   "region": "Ukraine",
+   "date": "2026-12-03",
+   "title": "Ukraine opens a Defense Procurement Academy for new suppliers",
+   "summary": "Ukraine's defence ministry has launched an academy to help domestic and foreign manufacturers learn how to work with its procurement agency DOT. It is meant to be a permanent channel between the agency and industry, increase competition and make it easier for new suppliers to enter the market.",
+   "source": "Ukrinform",
+   "url": "https://www.ukrinform.net/rubric-defense/4191064-ukraine-launches-defense-procurement-academy-for-domestic-and-foreign-manufacturers.html",
+   "added": "2026-12-03"
   },
   {
    "pri": 3,
@@ -253,22 +262,42 @@
   {
    "pri": 3,
    "region": "Ukraine",
-   "date": "2026-12-01",
-   "title": "Russian strikes cut power in nine Ukrainian regions",
-   "summary": "Ukrenergo said consumers in nine regions were without power on the morning of 1 December after Russian strikes, with emergency cuts in six regions. The energy ministry counted 79 targeted Russian attacks on energy and oil and gas sites in the week of 23–29 November.",
+   "date": "2026-12-02",
+   "title": "Russian drones damage German embassy in Kyiv",
+   "summary": "Russian strike drones attacked Kyiv and the region through 2 December. One crashed about 30 metres from the German embassy, damaging the building, and a National Opera artist was killed. Germany's foreign minister said Berlin will not be intimidated. The attack followed the 1 December missile strike on Kyiv that killed five.",
    "source": "Ukrinform",
-   "url": "https://www.ukrinform.net/rubric-ato/4190021-russian-attacks-cause-power-outages-in-nine-regions-emergency-cuts-in-six.html",
-   "added": "2026-12-01"
+   "url": "https://www.ukrinform.net/rubric-ato/4191110-wadephul-germany-will-not-be-intimidated-by-russian-attack-on-embassy-in-kyiv.html",
+   "added": "2026-12-03"
   },
   {
    "pri": 3,
    "region": "Ukraine",
-   "date": "2026-12-01",
-   "title": "Massive Russian strike on Kyiv after US delegation leaves",
-   "summary": "Russia attacked Kyiv with cruise and ballistic missiles and drones on 1 December, killing five and injuring 62. Zelensky said the strike came after the US delegation left and ordered more long-range strikes, asking Ukrainian arms makers to support them. A strike on a Kharkiv bus station on 2 December killed six.",
-   "source": "Ukrinform",
-   "url": "https://www.ukrinform.net/rubric-ato/4190647-zelensky-orders-escalation-of-strikes-against-russia.html",
-   "added": "2026-12-02"
+   "date": "2026-12-02",
+   "title": "Ukraine tests its Sapsan ballistic missile against targets in Russia",
+   "summary": "The head of Ukraine's missile forces says Sapsan is being fired at targets in Russia as part of testing and should enter service by mid-2027. A new General Staff directorate will merge artillery, missiles and drones into one strike cycle, with drones now the main strike weapon. Ukraine will also cut the number of artillery types and move to 155 mm.",
+   "source": "Defence Industry Europe",
+   "url": "https://defence-industry.eu/ukraine-is-already-testing-its-sapsan-ballistic-missile-against-targets-in-russia-top-commander-says/",
+   "added": "2026-12-03"
+  },
+  {
+   "pri": 3,
+   "region": "Ukraine",
+   "date": "2026-12-02",
+   "title": "AI-guided ground robots complete a combat mission",
+   "summary": "The 429th Achilles brigade and TENCORE used TerMIT ground robots fitted with an AI navigation kit on a 17-hour combat mission. The kit finds routes off-road and judges whether the ground is passable. TENCORE is now working on letting the robots move without an operator, communications or GPS.",
+   "source": "Militarnyi",
+   "url": "https://militarnyi.com/en/news/achilles-fighters-test-ai-kit-in-combat-world-s-first-ai-controlled-ugv-mission/",
+   "added": "2026-12-03"
+  },
+  {
+   "pri": 3,
+   "region": "Ukraine",
+   "date": "2026-12-02",
+   "title": "Putin signs record USD 609 bn defence budget for 2027–2029",
+   "summary": "Russia's new three-year budget sets RUB 17.15 trn (about USD 206 bn) for defence in 2027, about 41% more than first planned for 2026. Defence and security will take about 44% of federal spending, with cuts to civilian sectors and tax rises.",
+   "source": "Militarnyi",
+   "url": "https://militarnyi.com/en/news/putin-approves-record-609-billion-for-war-amid-tax-hikes/",
+   "added": "2026-12-03"
   },
   {
    "pri": 3,
@@ -291,36 +320,6 @@
    "added": "2026-12-02"
   },
   {
-   "pri": 3,
-   "region": "Ukraine",
-   "date": "2026-11-30",
-   "title": "Ukraine has hit Russia's 20 largest oil refineries this year",
-   "summary": "Zelensky says Ukrainian strikes from January to November affected 20 of Russia's largest refineries and cost Russia tens of billions of dollars. He says Russia has shortages of more than 11% for petrol and more than 18% for diesel.",
-   "source": "Ukrinform",
-   "url": "https://www.ukrinform.net/rubric-ato/4190173-ukrainian-forces-strike-20-largest-russian-oil-refineries-since-start-of-year-zelensky.html",
-   "added": "2026-12-01"
-  },
-  {
-   "pri": 3,
-   "region": "Ukraine",
-   "date": "2026-11-30",
-   "title": "TrophyLab database of captured Russian weapons drew 700 applications",
-   "summary": "Ukraine's defence ministry received more than 700 applications in 2026 for access to TrophyLab, its database of research on captured Russian equipment. Foreign manufacturers sent nearly 450 and Ukrainian makers more than 160. Approved users see photos, specifications and research findings to build countermeasures faster.",
-   "source": "Defence Industry Europe",
-   "url": "https://defence-industry.eu/ukraines-defence-ministry-says-trophylab-drew-over-700-applications-for-russian-weapons-data/",
-   "added": "2026-12-01"
-  },
-  {
-   "pri": 3,
-   "region": "Ukraine",
-   "date": "2026-11-30",
-   "title": "Ukraine's drone forces hit 20,000 Russian troops in November",
-   "summary": "The commander of Ukraine's Unmanned Systems Forces says its units struck more than 20,000 Russian servicemen in November and more than 50,000 over the autumn. The figures cover killed and wounded and come from the force itself.",
-   "source": "Militarnyi",
-   "url": "https://militarnyi.com/en/news/20000-in-november-50000-in-autumn-2026-usf-russian-losses/",
-   "added": "2026-12-01"
-  },
-  {
    "pri": 4,
    "region": "Europe",
    "date": "2026-12-02",
@@ -329,6 +328,56 @@
    "source": "Militarnyi",
    "url": "https://militarnyi.com/en/news/lithuania-to-deploy-troops-to-kaliningrad-border-amid-threat-of-provocations/",
    "added": "2026-12-02"
+  },
+  {
+   "pri": 4,
+   "region": "Europe",
+   "date": "2026-12-02",
+   "title": "Britain opens Homeland Joint Command against hybrid threats",
+   "summary": "The UK opened a command in Aldershot that puts homeland defence under one lead, with more than 19,000 people. It will protect bases and defence sites with counter-drone, cyber and surveillance capabilities and support protection of critical infrastructure. It follows MI5 briefings and an alert that Russia is targeting UK firms supplying Ukraine.",
+   "source": "Defence Industry Europe",
+   "url": "https://defence-industry.eu/united-kingdom-opens-homeland-joint-command-centre-to-lead-military-response-to-hybrid-threats-at-home/",
+   "added": "2026-12-03"
+  },
+  {
+   "pri": 4,
+   "region": "Europe",
+   "date": "2026-12-02",
+   "title": "24 Industries wins about EUR 25 m Bundeswehr drone programme",
+   "summary": "German drone maker 24 Industries has a programme of record with the Bundeswehr worth about EUR 25 m, according to sources cited by Resilience Media. The deal, through the Bundeswehr Innovation Center, covers drones, mobile infrastructure and training. The startup only came out of stealth in January 2026.",
+   "source": "Resilience Media",
+   "url": "https://resiliencemedia.co/24-industries-snaps-up-e25m-deal-to-supply-and-train-germanys-bundeswehr-on-its-low-cost-drones/",
+   "added": "2026-12-03"
+  },
+  {
+   "pri": 4,
+   "region": "Europe",
+   "date": "2026-12-02",
+   "title": "NATO foreign ministers brace for a hard 2027",
+   "summary": "At NATO's foreign ministers' meeting in Brussels, US Secretary of State Rubio warned the war in Ukraine could spread. Norway's foreign minister Espen Barth Eide said 2027 may be harder and that Europe will now take part in the US-led talks between Ukraine and Russia. Rubio also said Starshield is not yet running in Ukraine because contracts are not final.",
+   "source": "Forsvarets forum",
+   "url": "https://www.forsvaretsforum.no/espen-barth-eide-hybridkrig-nato/vi-gar-et-toft-ar-i-mote/535643",
+   "added": "2026-12-03"
+  },
+  {
+   "pri": 4,
+   "region": "Europe",
+   "date": "2026-12-02",
+   "title": "EU force boards sanctioned shadow fleet tanker and finds it flagless",
+   "summary": "Spanish special forces boarded the EU-sanctioned tanker Soufia 1 for Operation ATALANTA on 1 December, the operation's first flag verification boarding. Checks showed the ship, suspected of links to Russia's shadow fleet, sails without a flag.",
+   "source": "Defence Industry Europe",
+   "url": "https://defence-industry.eu/spanish-special-forces-board-sanctioned-tanker-for-eu-find-suspected-russian-shadow-fleet-ship-has-no-flag/",
+   "added": "2026-12-03"
+  },
+  {
+   "pri": 4,
+   "region": "Europe",
+   "date": "2026-12-02",
+   "title": "US Army moves counter-drone systems forward with troops",
+   "summary": "Under Project FlyTrap, the US Army's 2nd Cavalry Regiment is testing mobile counter-drone, electronic warfare and drone systems inside battalion formations on NATO's eastern flank. V Corps is linking it to its electronic warfare network and working with the Defense Innovation Unit.",
+   "source": "Defence Industry Europe",
+   "url": "https://defence-industry.eu/u-s-army-says-counter-drone-systems-must-move-with-troops-as-it-tests-project-flytrap-on-natos-eastern-flank/",
+   "added": "2026-12-03"
   },
   {
    "pri": 4,
@@ -349,56 +398,6 @@
    "source": "Militarnyi",
    "url": "https://militarnyi.com/en/news/ukrainian-man-and-woman-triple-citizenship-charged-spying-germany/",
    "added": "2026-12-02"
-  },
-  {
-   "pri": 4,
-   "region": "Europe",
-   "date": "2026-11-30",
-   "title": "Nine nations launch a global defence bank",
-   "summary": "Canada, Albania, Belgium, Greece, Latvia, Luxembourg, Romania, Türkiye and Ukraine signed the founding charter of the Defence, Security and Resilience Bank in Luxembourg. It aims to raise about EUR 100 bn to lend cheaply for defence projects and to guarantee loans to smaller, riskier firms. Other states have until the end of January 2027 to join as founders.",
-   "source": "Defense News",
-   "url": "https://www.defensenews.com/global/europe/2026/11/30/global-defense-bank-launched-as-other-nations-given-extra-time-to-join/",
-   "added": "2026-12-01"
-  },
-  {
-   "pri": 4,
-   "region": "Europe",
-   "date": "2026-11-30",
-   "title": "Poland's WB Group tests StormRider 550 sea drone in the Baltic",
-   "summary": "WB Group tested its StormRider 550 uncrewed surface vessel in the Gulf of Gdańsk, checking manoeuvring and sensors. The 5.5 m boat, developed by subsidiary Radmor, has a range of up to 400 km and a top speed of 30 knots, for reconnaissance and ship strikes.",
-   "source": "Militarnyi",
-   "url": "https://militarnyi.com/en/news/reconnaissance-and-ship-strikes-poland-tests-stormrider-550-usv/",
-   "added": "2026-12-01"
-  },
-  {
-   "pri": 4,
-   "region": "Europe",
-   "date": "2026-11-29",
-   "title": "Harmattan AI delivers counter-drone system to France in under two months",
-   "summary": "French startup Harmattan AI says it delivered its Gobi counter-drone system to the French armed forces for immediate deployment less than two months after the first order in September. France's procurement agency can buy more under the same contract. Gobi combines detection, tracking and a 2.5 kg impact interceptor against small drones, with a human operator deciding to engage.",
-   "source": "Defence Industry Europe",
-   "url": "https://defence-industry.eu/harmattan-ai-delivers-gobi-counter-drone-system-to-french-armed-forces-less-than-two-months-after-first-order/",
-   "added": "2026-11-30"
-  },
-  {
-   "pri": 4,
-   "region": "Europe",
-   "date": "2026-11-28",
-   "title": "US forces repelled six drones at RAF Lakenheath, FT reports",
-   "summary": "The Financial Times reports that US forces used counter-drone technology against six drones at RAF Lakenheath in Britain on 13 November, and that Iran is suspected of a link. The drones were not recovered. Britain's defence ministry says the base quickly returned to normal security.",
-   "source": "Defence Industry Europe",
-   "url": "https://defence-industry.eu/u-s-forces-reportedly-repelled-six-drones-at-britains-raf-lakenheath-with-a-possible-link-to-iran/",
-   "added": "2026-11-29"
-  },
-  {
-   "pri": 4,
-   "region": "Europe",
-   "date": "2026-11-27",
-   "title": "Poland buys Palantir's Maven AI for USD 300 m",
-   "summary": "Poland signed a five-year contract worth about USD 300 m for Palantir's Maven Smart System under its Saturn programme. It will fuse data from drones, satellites and radars into one battlefield picture and suggest options to commanders. Poland says the system runs on closed military networks and Palantir gets no access to data or keys.",
-   "source": "Militarnyi",
-   "url": "https://militarnyi.com/en/news/poland-orders-palantir-ai-system-for-military-operations-planning/",
-   "added": "2026-11-29"
   }
  ],
  "press": [
@@ -1606,19 +1605,6 @@
    "added": "2026-11-18"
   },
   {
-   "company": "Stryx AI",
-   "country": "France",
-   "region": "Europe",
-   "what": "Drone-detection radar and collision interceptors",
-   "round": "Seed",
-   "amount": "EUR 7.7 m",
-   "usdM": 8.9,
-   "date": "2026-11",
-   "investors": "Armand Thiberge, Impala",
-   "url": "https://www.startupresearcher.com/news/stryx-ai-raises-7-7-million-for-anti-drone-system",
-   "added": "2026-11-23"
-  },
-  {
    "company": "Agon",
    "country": "United Kingdom",
    "region": "Europe",
@@ -1656,6 +1642,19 @@
    "investors": "Gardar (lead), Varangians, Bulava, Green Flag VC, Superangel, Next Front Ventures",
    "url": "https://militarnyi.com/en/news/himera-raises-5-million-in-foreign-investment-to-develop-secure-communications-for-ukraine-s-defense-forces/",
    "added": "2026-11-27"
+  },
+  {
+   "company": "Zero Industries",
+   "country": "France",
+   "region": "Europe",
+   "what": "GPS-free visual AI navigation for drones",
+   "round": "Seed",
+   "amount": "EUR 3.2 m",
+   "usdM": 3.7,
+   "date": "2026-12",
+   "investors": "Expeditions",
+   "url": "https://resiliencemedia.co/exclusive-zero-industries-raises-e3-2m-to-make-drones-fly-without-gps/",
+   "added": "2026-12-03"
   }
  ],
  "roundsContext": {
@@ -1882,6 +1881,17 @@
    "size": "Not stated",
    "note": "Led Onodrim's USD 300 m Series A.",
    "url": "https://thenextweb.com/news/onodrim-raises-300m-series-a-lux-capital"
+  },
+  {
+   "name": "Motanka",
+   "region": "Europe",
+   "base": "Amsterdam, Netherlands (and Kyiv)",
+   "focus": "Ukrainian defence, security and dual-use tech: counter-drone, secure comms, medtech",
+   "stage": "Early stage",
+   "size": "Targeting EUR 80 m",
+   "note": "Fits startups with Ukrainian teams or proven Ukrainian tech; first deal was Pai Defence.",
+   "url": "https://resiliencemedia.co/dutch-venture-capital-fund-motanka-targets-e80m-for-ukrainian-technology/",
+   "added": "2026-12-03"
   }
  ],
  "players": [
@@ -3105,7 +3115,7 @@
    "region": "Nordics",
    "segment": "Software, AI & C2",
    "type": "Startup",
-   "what": "Finnish defence AI company now operating in Finland, Sweden, Estonia, Latvia and Lithuania.",
+   "what": "Finnish defence AI lab whose NestOS runs Patria's SWARMR drone swarm; expanding across the Baltics.",
    "url": "https://nordicdefencewatch.com/news/financials/article19887595.ece",
    "added": "2026-12-02"
   },
@@ -3138,6 +3148,36 @@
    "what": "Ukrainian maker of drone autonomy and, after merging with Odd Systems, thermal cameras built outside China.",
    "url": "https://militarnyi.com/en/news/the-fourth-law-odd-systems-join-forces-first-thermal-imaging-uav-2027/",
    "added": "2026-12-02"
+  },
+  {
+   "name": "24 Industries",
+   "country": "Germany",
+   "region": "Europe",
+   "segment": "Drones",
+   "type": "Startup",
+   "what": "German maker of low-cost military drones with its own production and training; won a Bundeswehr programme of record.",
+   "url": "https://resiliencemedia.co/24-industries-snaps-up-e25m-deal-to-supply-and-train-germanys-bundeswehr-on-its-low-cost-drones/",
+   "added": "2026-12-03"
+  },
+  {
+   "name": "Zero Industries",
+   "country": "France",
+   "region": "Europe",
+   "segment": "Software, AI & C2",
+   "type": "Startup",
+   "what": "Toulouse startup building Helios, visual AI navigation that keeps drones on track without GPS.",
+   "url": "https://resiliencemedia.co/exclusive-zero-industries-raises-e3-2m-to-make-drones-fly-without-gps/",
+   "added": "2026-12-03"
+  },
+  {
+   "name": "TENCORE",
+   "country": "Ukraine",
+   "region": "Europe",
+   "segment": "Land systems & robotics",
+   "type": "Startup",
+   "what": "Ukrainian maker of TerMIT ground robots and an AI navigation kit used in combat.",
+   "url": "https://militarnyi.com/en/news/achilles-fighters-test-ai-kit-in-combat-world-s-first-ai-controlled-ugv-mission/",
+   "added": "2026-12-03"
   }
  ]
 }
