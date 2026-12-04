@@ -1,84 +1,125 @@
 {
- "updatedAt": "2026-12-03T09:12:29+01:00",
+ "updatedAt": "2026-12-04T08:46:12+01:00",
  "situation": [
   {
    "region": "Norway",
    "level": "elevated",
-   "text": "The government is putting NOK 79 m into five defence data and AI research projects and will join the EU's AGILE programme, so SMEs can apply for up to NOK 50 m from 2027. FMA says yards bidding for the new naval vessels by 7 December must show they can staff the work in a crisis, but there is no quota for Norwegian workers. France plans permanent staff at Norway's Joint Headquarters in Bodø from next year, while sanctioned Russian ships keep calling at Norway's Arctic ports.",
+   "text": "Norway and the UK launched six joint defence programmes on 3 December, giving Norwegian industry a lasting role in Type 26 frigate support and UK undersea programmes, and Norway will buy AW101 anti-submarine helicopters. The government is funding five defence data and AI research projects with NOK 79 m and will join the EU's AGILE programme. Sanctioned Russian ships keep calling at Arctic ports such as Vardø and Svalbard.",
    "sources": [
+    {
+     "label": "Forsvarsdepartementet",
+     "url": "https://www.regjeringen.no/no/aktuelt/norge-og-storbritannia-utvider-forsvarssamarbeidet/id3195735/"
+    },
     {
      "label": "Forsvarsdepartementet",
      "url": "https://www.regjeringen.no/no/aktuelt/79-millioner-kroner-til-forskning-for-et-mer-datadrevet-forsvar/id3195485/"
     },
     {
-     "label": "Nordic Defence Watch",
-     "url": "https://nordicdefencewatch.com/news/production/article19887655.ece"
-    },
-    {
-     "label": "High North News",
-     "url": "https://en.highnorthnews.com/politics/norway-and-france-continues-to-strengthen-cooperation-in-the-north/1126640"
+     "label": "The Barents Observer",
+     "url": "https://www.thebarentsobserver.com/news/sanctioned-russian-lng-carrier-pays-visit-to-norways-arctic-port-of-vardo/463109"
     }
    ]
   },
   {
    "region": "The Nordics",
    "level": "elevated",
-   "text": "Estonia stopped a second attack attempt on drone maker Threod Systems on 30 November, days after closing its border with Russia over an earlier plot against the same firm. Denmark confirms it will buy long-range attack drones, and Russia's ambassador warned of consequences. Finland keeps scaling output, with Valmet Automotive raising EUR 35 m and Patria and NestAI unveiling the SWARMR drone swarm.",
+   "text": "Denmark signed a nuclear deterrence declaration with France on 3 December, citing Russian sabotage and plots on Danish soil, and will buy long-range attack drones. NATO troops are rehearsing a rapid move from Sweden into Finnish Lapland in exercise Lapland Steel. Estonia has stopped two attack attempts on drone maker Threod Systems in a week.",
    "sources": [
     {
-     "label": "Militarnyi",
-     "url": "https://militarnyi.com/en/news/threod-systems-targeted-in-second-attack-attempt-in-estonia/"
-    },
-    {
      "label": "Forsvarets forum",
-     "url": "https://www.forsvaretsforum.no/angrepsdroner-danmark-droner/danmark-skal-kjope-langtrekkende-angrepsdroner/535577"
+     "url": "https://www.forsvaretsforum.no/atomsikkerhet-atomvapen-atomvapensamtaler/danmark-undertegner-atomavtale-med-frankrike/535764"
     },
     {
      "label": "Defence Industry Europe",
-     "url": "https://defence-industry.eu/patria-and-nestai-debut-swarmr-a-european-built-ai-drone-swarm-designed-to-evolve-after-deployment/"
+     "url": "https://defence-industry.eu/lapland-steel-exercise-tests-natos-ability-to-move-troops-and-equipment-from-sweden-into-finland/"
+    },
+    {
+     "label": "Militarnyi",
+     "url": "https://militarnyi.com/en/news/threod-systems-targeted-in-second-attack-attempt-in-estonia/"
     }
    ]
   },
   {
    "region": "Ukraine",
    "level": "war",
-   "text": "Russian drones hit Kyiv again on 2 December, damaging the German embassy and killing a National Opera artist, a day after a missile strike killed five. Ukraine is testing its Sapsan ballistic missile against targets in Russia and has opened a Defense Procurement Academy to bring in more domestic and foreign suppliers. Putin has signed a 2027–2029 budget with about USD 609 bn for defence.",
+   "text": "Russian attacks on Kyiv killed 19 people and injured about 160 over three days, and the UN calls them among the most intense since 2022. Germany is sending IRIS-T SLM missiles straight from its own stocks. Ukraine keeps hitting Russia's war economy with long-range drones, including the TANECO refinery in Tatarstan.",
    "sources": [
     {
      "label": "Ukrinform",
-     "url": "https://www.ukrinform.net/rubric-ato/4191110-wadephul-germany-will-not-be-intimidated-by-russian-attack-on-embassy-in-kyiv.html"
-    },
-    {
-     "label": "Ukrinform",
-     "url": "https://www.ukrinform.net/rubric-defense/4191064-ukraine-launches-defense-procurement-academy-for-domestic-and-foreign-manufacturers.html"
+     "url": "https://www.ukrinform.net/rubric-ato/4191487-russian-attacks-on-kyiv-kill-19-injure-about-160-over-past-three-days.html"
     },
     {
      "label": "Militarnyi",
-     "url": "https://militarnyi.com/en/news/putin-approves-record-609-billion-for-war-amid-tax-hikes/"
+     "url": "https://militarnyi.com/en/news/germany-loan-ukraine-iris-t-slm-missiles-return-2027/"
+    },
+    {
+     "label": "Militarnyi",
+     "url": "https://militarnyi.com/en/news/ukraine-struck-russia-large-oil-refinery-taneco-tatarstan/"
     }
    ]
   },
   {
    "region": "Europe",
    "level": "elevated",
-   "text": "At NATO's foreign ministers' meeting on 2 December, the US warned the war in Ukraine could spread, and Norway's foreign minister said Europe will now take part in the US-led talks. Britain opened a Homeland Joint Command to protect bases and the defence industry from sabotage, drones and cyber attacks after MI5 warned firms that supply Ukraine. Lithuania is reinforcing its Kaliningrad border and NATO has sent an AWACS aircraft there.",
+   "text": "NATO foreign ministers warned on 2 December that the war could spread, and Lithuania is reinforcing its Kaliningrad border. Britain will pay private firms to track Russian submarines and has opened a Homeland Joint Command against sabotage and drones. Nine EU states have applied for the last EUR 12.1 bn of SAFE loans, a quarter of it for Ukraine.",
    "sources": [
     {
      "label": "Forsvarets forum",
      "url": "https://www.forsvaretsforum.no/espen-barth-eide-hybridkrig-nato/vi-gar-et-toft-ar-i-mote/535643"
     },
     {
-     "label": "Defence Industry Europe",
-     "url": "https://defence-industry.eu/united-kingdom-opens-homeland-joint-command-centre-to-lead-military-response-to-hybrid-threats-at-home/"
+     "label": "Militarnyi",
+     "url": "https://militarnyi.com/en/news/britain-private-companies-counter-russian-submarines/"
     },
     {
-     "label": "Forsvarets forum",
-     "url": "https://www.forsvaretsforum.no/awacs-litauen-nato/nato-sender-overvakingsfly-til-litauen/535423"
+     "label": "Militarnyi",
+     "url": "https://militarnyi.com/en/news/nearly-3-2-billion-for-ukraine-nine-eu-countries-request-12-1-billion-under-safe-programme/"
     }
    ]
   }
  ],
  "news": [
+  {
+   "pri": 1,
+   "region": "Norway",
+   "date": "2026-12-04",
+   "title": "FMA seeks suppliers of small patrol boats for river operations",
+   "summary": "Forsvarsmateriell has opened a prequalification for small patrol boats meant for river operations. The estimated value is NOK 95 m and the deadline to apply is 12 January 2027. The notice is published in the EEA, so foreign yards can compete.",
+   "source": "Doffin",
+   "url": "https://www.doffin.no/notices/2026-118790",
+   "added": "2026-12-04"
+  },
+  {
+   "pri": 1,
+   "region": "Norway",
+   "date": "2026-12-03",
+   "title": "Norway and the UK launch six defence programmes and Norway picks AW101 helicopters",
+   "summary": "Meeting on Shetland a year after the Lunna House agreement, the two defence ministers launched six joint programmes: frigate life-cycle support, hybrid naval defence, space, military communications, research and innovation, and air defence. The UK commits to lasting Norwegian industry roles in Type 26 maintenance and upgrades and in its undersea capabilities under the Atlantic Bastion concept, with UK-funded work with Norwegian firms expected to start in the first half of 2027. The two countries will also work towards a joint research and innovation centre. Norway will buy British AW101 anti-submarine helicopters for its new frigates, subject to contract talks.",
+   "source": "Forsvarsdepartementet",
+   "url": "https://www.regjeringen.no/no/aktuelt/norge-og-storbritannia-utvider-forsvarssamarbeidet/id3195735/",
+   "added": "2026-12-04",
+   "breaking": true
+  },
+  {
+   "pri": 1,
+   "region": "Norway",
+   "date": "2026-12-03",
+   "title": "Hanwha and Nammo upgrade the artillery test centre at Raufoss",
+   "summary": "Hanwha Aerospace will help upgrade Nammo's artillery test centre at Raufoss, with work due to finish in 2028. The upgrade lets Nammo develop and test more 155 mm ammunition combinations. The deal counts towards Hanwha's industrial offset obligations from Norway's K9 howitzer and Chunmoo rocket launcher purchases.",
+   "source": "Defence Industry Europe",
+   "url": "https://defence-industry.eu/hanwha-aerospace-and-nammo-sign-deal-to-upgrade-artillery-test-centre-in-raufoss-norway/",
+   "added": "2026-12-04"
+  },
+  {
+   "pri": 1,
+   "region": "Norway",
+   "date": "2026-12-02",
+   "title": "FMA: no quota for Norwegian workers on the new naval vessels",
+   "summary": "Five days before the 7 December deadline for yards bidding on Norway's standardised vessels, FMA says the workforce nationality requirement does not mean a fixed share of Norwegian citizens. Yards must instead show they can staff the contract in crisis and war if foreign workers become unavailable. FMA will check whether key staff and critical skills depend heavily on such workers.",
+   "source": "Nordic Defence Watch",
+   "url": "https://nordicdefencewatch.com/news/production/article19887655.ece",
+   "added": "2026-12-03"
+  },
   {
    "pri": 1,
    "region": "Norway",
@@ -102,11 +143,11 @@
   {
    "pri": 1,
    "region": "Norway",
-   "date": "2026-12-02",
-   "title": "FMA: no quota for Norwegian workers on the new naval vessels",
-   "summary": "Five days before the 7 December deadline for yards bidding on Norway's standardised vessels, FMA says the workforce nationality requirement does not mean a fixed share of Norwegian citizens. Yards must instead show they can staff the contract in crisis and war if foreign workers become unavailable. FMA will check whether key staff and critical skills depend heavily on such workers.",
-   "source": "Nordic Defence Watch",
-   "url": "https://nordicdefencewatch.com/news/production/article19887655.ece",
+   "date": "2026-12-01",
+   "title": "Auditor General finds serious gaps in defence sector accounts",
+   "summary": "The Office of the Auditor General found possible material errors or gaps in nine annual accounts in the defence sector. It could not confirm NOK 1.4 bn in supplier debt and NOK 1.3 bn in short-term debt at FMA, and could not give an opinion on Forsvarsbygg's accounts. Forsvaret was criticised for weak stock control and FFI got a qualified opinion over asset purchases.",
+   "source": "Forsvarets forum",
+   "url": "https://www.forsvaretsforum.no/ffi-forsvarets-forskningsinstitutt-forsvarsbygg/okonomiekspert-forsvaret-gjer-grunnleggande-feil-1/534663",
    "added": "2026-12-03"
   },
   {
@@ -120,64 +161,34 @@
    "added": "2026-12-02"
   },
   {
-   "pri": 1,
-   "region": "Norway",
-   "date": "2026-12-01",
-   "title": "Sanctioned Russian LNG carrier changes crew off Vardø",
-   "summary": "The UK-sanctioned LNG carrier Melicertes changed crew outside Vardø on 1 December with help from the Norwegian port authority, then headed back into the Barents Sea. The port director says a careful assessment was made in advance. Storskog is preparing for more traffic now that Estonia has closed its land border with Russia.",
-   "source": "The Barents Observer",
-   "url": "https://www.thebarentsobserver.com/news/sanctioned-russian-lng-carrier-pays-visit-to-norways-arctic-port-of-vardo/463109",
-   "added": "2026-12-02"
-  },
-  {
-   "pri": 1,
-   "region": "Norway",
-   "date": "2026-12-01",
-   "title": "Auditor General finds serious gaps in defence sector accounts",
-   "summary": "The Office of the Auditor General found possible material errors or gaps in nine annual accounts in the defence sector. It could not confirm NOK 1.4 bn in supplier debt and NOK 1.3 bn in short-term debt at FMA, and could not give an opinion on Forsvarsbygg's accounts. Forsvaret was criticised for weak stock control and FFI got a qualified opinion over asset purchases.",
-   "source": "Forsvarets forum",
-   "url": "https://www.forsvaretsforum.no/ffi-forsvarets-forskningsinstitutt-forsvarsbygg/okonomiekspert-forsvaret-gjer-grunnleggande-feil-1/534663",
-   "added": "2026-12-03"
-  },
-  {
-   "pri": 1,
-   "region": "Norway",
-   "date": "2026-11-30",
-   "title": "Norwegian startups can get up to NOK 50 m from EU's AGILE programme",
-   "summary": "The government has decided that Norway will join the EU's AGILE programme for agile and rapid defence innovation and will put it to the Storting in spring 2027. The EU plans the first call early in 2027 with a budget of EUR 115 m, funding 20–30 projects of EUR 1–5 m each with up to 100% of costs. Awards should take about four months and the technology should reach users within one to three years. SMEs can apply alone, and Norway's share of about NOK 30 m comes from the state budget and the Nansen programme.",
-   "source": "Forsvarsdepartementet",
-   "url": "https://www.regjeringen.no/no/aktuelt/norske-sma-og-mellomstore-bedrifter-vil-kunne-fa-opp-mot-50-millioner-til-ny-forsvarsteknologi/id3195117/",
-   "added": "2026-12-01"
-  },
-  {
-   "pri": 1,
-   "region": "Norway",
-   "date": "2026-11-30",
-   "title": "France plans permanent staff at Norway's Joint Headquarters in Bodø",
-   "summary": "France will have permanent representation at the Norwegian Joint Headquarters in Bodø from next year. The head of France's operations planning centre visited Bodø for talks on the High North. The two countries work closely on surveillance and patrols in the North Atlantic, with a focus on underwater situational awareness.",
-   "source": "High North News",
-   "url": "https://en.highnorthnews.com/politics/norway-and-france-continues-to-strengthen-cooperation-in-the-north/1126640",
-   "added": "2026-12-03"
-  },
-  {
-   "pri": 2,
-   "region": "Sweden",
-   "date": "2026-12-02",
-   "title": "FMV: about 30% of its suppliers are new every year",
-   "summary": "FMV's business director Helen Widin says about 30% of the Swedish procurement agency's suppliers are new each year, and most are small and medium-sized firms. The interview explains how to win an FMV procurement.",
-   "source": "Nordic Defence Watch",
-   "url": "https://nordicdefencewatch.com/news/production/article19886059.ece",
-   "added": "2026-12-02"
-  },
-  {
    "pri": 2,
    "region": "Finland",
-   "date": "2026-12-02",
-   "title": "Forcit Defence launches a mobile explosives plant",
-   "summary": "The Finnish company's Wildfire system fits in a container or trailer and lets armed forces produce explosives and fill munitions close to the front. Forcit has also signed an MoU with Poland's NPGM to produce and service its Hailstorm products in Poland.",
+   "date": "2026-12-04",
+   "title": "Finnish Defence House has backed seven defence startups in its first year",
+   "summary": "The Finnish venture studio has invested about EUR 10 m in seven companies in its first year. It is now building a pan-Nordic fund and plans a EUR 100 m fund after that. One of its companies, NeoAlloys, recovers rare earths from used magnets and waste to cut dependence on China.",
    "source": "Nordic Defence Watch",
-   "url": "https://nordicdefencewatch.com/news/production/article19886993.ece",
-   "added": "2026-12-02"
+   "url": "https://nordicdefencewatch.com/news/financials/article19886965.ece",
+   "added": "2026-12-04"
+  },
+  {
+   "pri": 2,
+   "region": "Denmark",
+   "date": "2026-12-03",
+   "title": "Denmark signs nuclear deterrence declaration with France",
+   "summary": "Prime Minister Mette Frederiksen met President Macron in Paris to sign a declaration of intent on strategic cooperation on nuclear deterrence. She pointed to Russian sabotage, cyber attacks and assassination plots in Europe, including on Danish soil. Denmark says the deal complements NATO's nuclear mission.",
+   "source": "Forsvarets forum",
+   "url": "https://www.forsvaretsforum.no/atomsikkerhet-atomvapen-atomvapensamtaler/danmark-undertegner-atomavtale-med-frankrike/535764",
+   "added": "2026-12-04"
+  },
+  {
+   "pri": 2,
+   "region": "Nordics",
+   "date": "2026-12-03",
+   "title": "Up to 100 CV90s to be assembled in Lithuania",
+   "summary": "BAE Systems Hägglunds has brought Lithuanian rail freight firm LTG Cargo into CV90 production. It will help assemble up to 100 CV90 MkIV vehicles from the five-nation order of about USD 6 bn signed last week. The CV90 supply chain is spreading across the Nordic-Baltic region.",
+   "source": "Militarnyi",
+   "url": "https://militarnyi.com/en/news/up-to-100-cv90-mkiv-ifvs-to-be-assembled-in-lithuania-under-agreement-with-bae-systems/",
+   "added": "2026-12-04"
   },
   {
    "pri": 2,
@@ -230,14 +241,24 @@
    "added": "2026-12-03"
   },
   {
-   "pri": 2,
-   "region": "Sweden",
-   "date": "2026-12-01",
-   "title": "Gripen software firm Avioniq develops a counter-drone effector",
-   "summary": "Stockholm-based Avioniq, which makes fighter jet software and is led by a former Gripen pilot, is developing a counter-drone effector. It has five to seven people on the project and has started wind tunnel tests.",
-   "source": "Nordic Defence Watch",
-   "url": "https://nordicdefencewatch.com/news/drones/article19866384.ece",
-   "added": "2026-12-01"
+   "pri": 3,
+   "region": "Ukraine",
+   "date": "2026-12-03",
+   "title": "Germany sends Ukraine IRIS-T SLM missiles from its own stocks",
+   "summary": "Defence Minister Boris Pistorius decided to transfer extra IRIS-T SLM missiles straight from Bundeswehr stockpiles, to be replaced in 2027. The reason is the rise in Russian drone and missile attacks on Ukrainian cities. Ukraine had asked for the missiles as fast as possible.",
+   "source": "Militarnyi",
+   "url": "https://militarnyi.com/en/news/germany-loan-ukraine-iris-t-slm-missiles-return-2027/",
+   "added": "2026-12-04"
+  },
+  {
+   "pri": 3,
+   "region": "Ukraine",
+   "date": "2026-12-03",
+   "title": "Ukrainian drones hit the TANECO refinery in Tatarstan",
+   "summary": "Ukraine struck one of Russia's largest oil refineries, TANECO in Nizhnekamsk, on the night of 3 December. Ukrinform also reports a drone attack on a plant run by one of Russia's largest explosives makers. Ukraine keeps using long-range drones to hit Russia's war economy far behind the front.",
+   "source": "Militarnyi",
+   "url": "https://militarnyi.com/en/news/ukraine-struck-russia-large-oil-refinery-taneco-tatarstan/",
+   "added": "2026-12-04"
   },
   {
    "pri": 3,
@@ -248,16 +269,6 @@
    "source": "Ukrinform",
    "url": "https://www.ukrinform.net/rubric-defense/4191064-ukraine-launches-defense-procurement-academy-for-domestic-and-foreign-manufacturers.html",
    "added": "2026-12-03"
-  },
-  {
-   "pri": 3,
-   "region": "Ukraine",
-   "date": "2026-12-02",
-   "title": "Ukraine approves Triton, its first amphibious ground robot",
-   "summary": "The defence ministry and Brave1 say the Triton is the first amphibious ground robotic system codified for use by Ukraine's forces. It carries up to 200 kg, crosses rivers against the current and travels up to 60 km on land and 8 km in water.",
-   "source": "Ukrinform",
-   "url": "https://www.ukrinform.net/rubric-ato/4190573-ukraine-approves-triton-its-first-amphibious-ground-robotic-system-for-military-use.html",
-   "added": "2026-12-02"
   },
   {
    "pri": 3,
@@ -302,32 +313,42 @@
   {
    "pri": 3,
    "region": "Ukraine",
-   "date": "2026-12-01",
-   "title": "Germany wants to buy and co-develop Ukrainian weapons",
-   "summary": "Politico and Welt report, citing German defence ministry documents, that Berlin wants to move from aid to buying Ukrainian weapons and developing them jointly. The Bundeswehr wants the DELTA situational awareness system, including its source code, and the Avengers AI platform for drone footage. Ukraine says no combat or operational data will be transferred.",
-   "source": "Militarnyi",
-   "url": "https://militarnyi.com/en/news/delta-flamingo-bars-germany-interested-war-tested-ukrainian-weapons/",
-   "added": "2026-12-02"
-  },
-  {
-   "pri": 3,
-   "region": "Ukraine",
-   "date": "2026-12-01",
-   "title": "The Fourth Law and Odd Systems merge to make drone sensors outside China",
-   "summary": "The Ukrainian companies have combined under the name The Fourth Law to scale autonomy systems and thermal and daytime cameras for drones. Their Project Foundation aims to produce thermal sensors in Europe and the US, with first products in 2027. They call dependence on Chinese components critical.",
-   "source": "Militarnyi",
-   "url": "https://militarnyi.com/en/news/the-fourth-law-odd-systems-join-forces-first-thermal-imaging-uav-2027/",
+   "date": "2026-12-02",
+   "title": "Ukraine approves Triton, its first amphibious ground robot",
+   "summary": "The defence ministry and Brave1 say the Triton is the first amphibious ground robotic system codified for use by Ukraine's forces. It carries up to 200 kg, crosses rivers against the current and travels up to 60 km on land and 8 km in water.",
+   "source": "Ukrinform",
+   "url": "https://www.ukrinform.net/rubric-ato/4190573-ukraine-approves-triton-its-first-amphibious-ground-robotic-system-for-military-use.html",
    "added": "2026-12-02"
   },
   {
    "pri": 4,
    "region": "Europe",
-   "date": "2026-12-02",
-   "title": "Lithuania sends troops to the Kaliningrad border",
-   "summary": "President Nausėda says Lithuania will reinforce the border with Kaliningrad and send more military units, citing warnings of provocations. It will also protect energy infrastructure and strengthen its air force against drones. Germany will deploy more air defence systems to Lithuania in the first half of 2027.",
+   "date": "2026-12-03",
+   "title": "UK will pay private companies to track Russian submarines",
+   "summary": "Under the Atlantic Net programme in the new UK defence finance and investment strategy, commercial firms will own and operate underwater surveillance equipment and sell the service to the Royal Navy. The model is called COCONO: contractor owned, contractor operated, naval oversight. Command stays with the Navy and the data goes to the military.",
    "source": "Militarnyi",
-   "url": "https://militarnyi.com/en/news/lithuania-to-deploy-troops-to-kaliningrad-border-amid-threat-of-provocations/",
-   "added": "2026-12-02"
+   "url": "https://militarnyi.com/en/news/britain-private-companies-counter-russian-submarines/",
+   "added": "2026-12-04"
+  },
+  {
+   "pri": 4,
+   "region": "Europe",
+   "date": "2026-12-03",
+   "title": "Harmattan AI opens a factory in Austin, Texas",
+   "summary": "The French maker of autonomous defence systems is opening a plant called DUNE Austin in a 100,000 sq ft site. It expects to add more than 300 jobs by the end of 2027. Some of its most advanced products will now be built in the US.",
+   "source": "Defence Industry Europe",
+   "url": "https://defence-industry.eu/french-defense-tech-company-harmattan-ai-expands-in-u-s-with-new-facility-in-austin-texas/",
+   "added": "2026-12-04"
+  },
+  {
+   "pri": 4,
+   "region": "Europe",
+   "date": "2026-12-02",
+   "title": "Nine EU countries apply for the last EUR 12.1 bn of SAFE loans",
+   "summary": "Greece, Denmark, Cyprus, Lithuania, Romania, Slovakia, Slovenia, Hungary and the Czech Republic applied for the remaining SAFE defence loans. About EUR 3.2 bn, a quarter of the total, is for cooperation with Ukraine, including joint projects and weapons transfers. The Commission will decide the allocation within two weeks.",
+   "source": "Militarnyi",
+   "url": "https://militarnyi.com/en/news/nearly-3-2-billion-for-ukraine-nine-eu-countries-request-12-1-billion-under-safe-programme/",
+   "added": "2026-12-04"
   },
   {
    "pri": 4,
@@ -378,29 +399,22 @@
    "source": "Defence Industry Europe",
    "url": "https://defence-industry.eu/u-s-army-says-counter-drone-systems-must-move-with-troops-as-it-tests-project-flytrap-on-natos-eastern-flank/",
    "added": "2026-12-03"
-  },
-  {
-   "pri": 4,
-   "region": "Europe",
-   "date": "2026-12-01",
-   "title": "UK counts GBP 16 bn in defence financing and publishes investment strategy",
-   "summary": "Britain's defence ministry says financing commitments for UK defence and resilience reached GBP 16 bn over the past year, including nearly GBP 1 bn in private pledges this week. At its first Defence Investment Summit it published a Defence Finance and Investment Strategy to help firms raise capital and expand production.",
-   "source": "Defence Industry Europe",
-   "url": "https://defence-industry.eu/britains-defence-ministry-says-16-billion-in-financing-commitments-will-help-uk-defence-firms-expand-production/",
-   "added": "2026-12-02"
-  },
-  {
-   "pri": 4,
-   "region": "Europe",
-   "date": "2026-12-01",
-   "title": "Germany charges two over spying on a drone supplier to Ukraine",
-   "summary": "German prosecutors charged two people with spying for Russian intelligence on a German businessman who supplies drones and components to Ukraine. Prosecutors say the surveillance was part of preparations for an attack on him.",
-   "source": "Militarnyi",
-   "url": "https://militarnyi.com/en/news/ukrainian-man-and-woman-triple-citizenship-charged-spying-germany/",
-   "added": "2026-12-02"
   }
  ],
  "press": [
+  {
+   "id": "fd-uk-lunna-programmes",
+   "org": "FD",
+   "date": "2026-12-03",
+   "type": "Nyhet",
+   "titleNo": "Norge og Storbritannia utvider forsvarssamarbeidet",
+   "title": "Norway and the United Kingdom expand defence cooperation",
+   "summary": "Defence Minister Tore O. Sandvik and UK Defence Secretary Wes Streeting marked one year of the Lunna House agreement on Shetland and launched six cooperation programmes. The UK commits to substantial and lasting Norwegian industry participation in maintaining, upgrading and modernising the Type 26 frigates, backed by access to technology and IP. Under hybrid naval defence, the UK will bring Norwegian maritime industry into its Atlantic Bastion concept and its undersea capabilities, with UK-funded industrial work expected to start in the first half of 2027. The other programmes cover space (building on ASBM Next/NORTHLINK), military communications, a planned joint Norwegian-British research and innovation centre, and future air defence upgrades on the Type 26. Norway will also buy AW101 anti-submarine helicopters for the new frigates, subject to contract negotiations.",
+   "startup": "Undersea sensing, maritime autonomy, comms and space startups get a new route into UK programmes through Norwegian industry participation. Inference: the hybrid naval defence track is the most open one for small firms, so talk to the Norwegian primes and FMA early in 2027.",
+   "tldr": "UK opens undersea, space and comms work to Norwegian firms from 2027.",
+   "url": "https://www.regjeringen.no/no/aktuelt/norge-og-storbritannia-utvider-forsvarssamarbeidet/id3195735/",
+   "added": "2026-12-04"
+  },
   {
    "id": "fd-datadriven-research",
    "org": "FD",
@@ -530,19 +544,6 @@
    "tldr": "Total defence is shifting to contracts; get into the Army's planning early.",
    "url": "https://www.forsvaret.no/aktuelt-og-presse/aktuelt/totalforsvar-haer",
    "added": "2026-11-23"
-  },
-  {
-   "id": "fd-atlantic-future-forum",
-   "org": "FD",
-   "date": "2026-11-13",
-   "type": "Nyhet",
-   "titleNo": "Atlantic Future Forum 2026 Co-Hosts Statement",
-   "title": "Atlantic Future Forum 2026: co-hosts' statement",
-   "summary": "Representatives of 29 countries met in Oslo on 11–12 November aboard HMS Prince of Wales, at the invitation of the UK and Norway. They affirmed NATO as the base of collective security and welcomed greater European leadership in deterrence and defence. They noted the Northern Navies Framework signed by Joint Expeditionary Force naval chiefs on 10 November. The statement backs continued support for Ukraine and whole-of-society resilience. It calls for more production, faster technological innovation and a stronger European defence industrial base, including start-ups and SMEs alongside established primes.",
-   "startup": "A political signal, not a programme: no money or procurement is attached. It gives startups a quotable line when they ask Norwegian and British buyers for a place next to the primes (inference).",
-   "tldr": "Norway and the UK say start-ups belong next to the primes; hold them to it.",
-   "url": "https://www.regjeringen.no/no/whats-new/atlantic-future-forum-2026-co-hosts-statement/id3192945/",
-   "added": "2026-11-15"
   },
   {
    "id": "fd-industry-portal",
@@ -1338,6 +1339,18 @@
    "url": "https://www.doffin.no/notices/2024-110157"
   },
   {
+   "id": "fma-small-patrol-boats",
+   "title": "Small patrol boats for river operations: prequalification",
+   "buyer": "FMA",
+   "value": "NOK 95 m",
+   "published": "2026-12-04",
+   "deadline": "2027-01-12",
+   "kind": "Prequalification",
+   "tldr": "Boat builders and makers of small autonomous or crewed patrol craft should apply by 12 January.",
+   "url": "https://www.doffin.no/notices/2026-118790",
+   "added": "2026-12-04"
+  },
+  {
    "id": "p1118-pq",
    "title": "P1118 standardized vessels: prequalification",
    "buyer": "FMA",
@@ -1892,6 +1905,17 @@
    "note": "Fits startups with Ukrainian teams or proven Ukrainian tech; first deal was Pai Defence.",
    "url": "https://resiliencemedia.co/dutch-venture-capital-fund-motanka-targets-e80m-for-ukrainian-technology/",
    "added": "2026-12-03"
+  },
+  {
+   "name": "Finnish Defence House",
+   "region": "Nordics",
+   "base": "Finland",
+   "focus": "Venture studio that builds and backs defence startups; building a pan-Nordic fund",
+   "stage": "Pre-seed, seed (studio)",
+   "size": "About EUR 10 m invested in year one; EUR 100 m fund planned",
+   "note": "Worth a call if you are an early Nordic defence team that wants hands-on company-building help.",
+   "url": "https://nordicdefencewatch.com/news/financials/article19886965.ece",
+   "added": "2026-12-04"
   }
  ],
  "players": [
