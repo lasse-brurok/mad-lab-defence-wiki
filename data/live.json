@@ -1,84 +1,114 @@
 {
- "updatedAt": "2026-12-04T08:46:12+01:00",
+ "updatedAt": "2026-12-05T09:18:07+01:00",
  "situation": [
   {
    "region": "Norway",
    "level": "elevated",
-   "text": "Norway and the UK launched six joint defence programmes on 3 December, giving Norwegian industry a lasting role in Type 26 frigate support and UK undersea programmes, and Norway will buy AW101 anti-submarine helicopters. The government is funding five defence data and AI research projects with NOK 79 m and will join the EU's AGILE programme. Sanctioned Russian ships keep calling at Arctic ports such as Vardø and Svalbard.",
+   "text": "The government sent Parliament a new defence technology law on 4 December that lets the state set conditions on sharing and exporting critical defence tech. Kongsberg reports more strangers and security incidents around its factories this year, and Reuters says Russia is expanding a base in the Murmansk region near the Norwegian border. Norway is also paying for 4,250 APKWS anti-drone kits for Ukraine.",
    "sources": [
     {
      "label": "Forsvarsdepartementet",
-     "url": "https://www.regjeringen.no/no/aktuelt/norge-og-storbritannia-utvider-forsvarssamarbeidet/id3195735/"
+     "url": "https://www.regjeringen.no/no/aktuelt/regjeringen-foreslar-ny-lov-om-beskyttelse-av-norsk-forsvarsteknologi/id3195780/"
     },
     {
-     "label": "Forsvarsdepartementet",
-     "url": "https://www.regjeringen.no/no/aktuelt/79-millioner-kroner-til-forskning-for-et-mer-datadrevet-forsvar/id3195485/"
+     "label": "Forsvarets forum",
+     "url": "https://www.forsvaretsforum.no/digital-sikkerhet-digital-spionasje-hybride-angrep/kongsberg-gruppen-har-registrert-mer-uonsket-aktivitet-rundt-fabrikkene/535945"
     },
     {
-     "label": "The Barents Observer",
-     "url": "https://www.thebarentsobserver.com/news/sanctioned-russian-lng-carrier-pays-visit-to-norways-arctic-port-of-vardo/463109"
+     "label": "Militarnyi",
+     "url": "https://militarnyi.com/en/news/ukraine-4250-apkws-against-drones-usa-sale/"
     }
    ]
   },
   {
    "region": "The Nordics",
    "level": "elevated",
-   "text": "Denmark signed a nuclear deterrence declaration with France on 3 December, citing Russian sabotage and plots on Danish soil, and will buy long-range attack drones. NATO troops are rehearsing a rapid move from Sweden into Finnish Lapland in exercise Lapland Steel. Estonia has stopped two attack attempts on drone maker Threod Systems in a week.",
+   "text": "Russia is expanding five military sites near the Finnish and Norwegian borders with new ranges, storage and troop housing. Denmark signed a nuclear deterrence declaration with France this week and will buy long-range attack drones. Finland has started a EUR 500 m chip and quantum hub that it links directly to security.",
    "sources": [
+    {
+     "label": "Militarnyi",
+     "url": "https://militarnyi.com/en/news/russia-expands-five-military-facilities-finland-norway/"
+    },
     {
      "label": "Forsvarets forum",
      "url": "https://www.forsvaretsforum.no/atomsikkerhet-atomvapen-atomvapensamtaler/danmark-undertegner-atomavtale-med-frankrike/535764"
     },
     {
      "label": "Defence Industry Europe",
-     "url": "https://defence-industry.eu/lapland-steel-exercise-tests-natos-ability-to-move-troops-and-equipment-from-sweden-into-finland/"
-    },
-    {
-     "label": "Militarnyi",
-     "url": "https://militarnyi.com/en/news/threod-systems-targeted-in-second-attack-attempt-in-estonia/"
+     "url": "https://defence-industry.eu/finlands-vtt-breaks-ground-on-e500-million-chip-and-quantum-hub-saying-chips-underpin-defence/"
     }
    ]
   },
   {
    "region": "Ukraine",
    "level": "war",
-   "text": "Russian attacks on Kyiv killed 19 people and injured about 160 over three days, and the UN calls them among the most intense since 2022. Germany is sending IRIS-T SLM missiles straight from its own stocks. Ukraine keeps hitting Russia's war economy with long-range drones, including the TANECO refinery in Tatarstan.",
+   "text": "Russian missiles hit Kyiv again, injuring five, and Russia keeps striking energy sites in several regions. Ukraine retook 16 settlements in the Oleksandrivka sector. The EU paid a EUR 1.8 bn tranche for air defence.",
    "sources": [
     {
      "label": "Ukrinform",
-     "url": "https://www.ukrinform.net/rubric-ato/4191487-russian-attacks-on-kyiv-kill-19-injure-about-160-over-past-three-days.html"
+     "url": "https://www.ukrinform.net/rubric-ato/4191897-kyiv-attacked-with-missiles-five-injured.html"
     },
     {
      "label": "Militarnyi",
-     "url": "https://militarnyi.com/en/news/germany-loan-ukraine-iris-t-slm-missiles-return-2027/"
+     "url": "https://militarnyi.com/en/news/operation-whale-ukraine-liberated-16-settlements-oleksandrivka/"
     },
     {
      "label": "Militarnyi",
-     "url": "https://militarnyi.com/en/news/ukraine-struck-russia-large-oil-refinery-taneco-tatarstan/"
+     "url": "https://militarnyi.com/en/news/ukraine-1-8-billion-tranche-eu-strengthening-air-defense/"
     }
    ]
   },
   {
    "region": "Europe",
    "level": "elevated",
-   "text": "NATO foreign ministers warned on 2 December that the war could spread, and Lithuania is reinforcing its Kaliningrad border. Britain will pay private firms to track Russian submarines and has opened a Homeland Joint Command against sabotage and drones. Nine EU states have applied for the last EUR 12.1 bn of SAFE loans, a quarter of it for Ukraine.",
+   "text": "Poland has asked NATO for more air and missile defence on the eastern flank after repeated Russian airspace violations. Sabotage against the defence industry remains a live threat: three men are charged over a break-in attempt at a UK artillery steelworks. Britain and Bridgepoint will mobilise GBP 500 m for defence scale-ups.",
    "sources": [
     {
-     "label": "Forsvarets forum",
-     "url": "https://www.forsvaretsforum.no/espen-barth-eide-hybridkrig-nato/vi-gar-et-toft-ar-i-mote/535643"
+     "label": "Militarnyi",
+     "url": "https://militarnyi.com/en/news/poland-asks-nato-to-strengthen-alliance-s-eastern-flank/"
     },
     {
      "label": "Militarnyi",
-     "url": "https://militarnyi.com/en/news/britain-private-companies-counter-russian-submarines/"
+     "url": "https://militarnyi.com/en/news/three-britons-to-stand-trial-for-attempted-break-in-at-sheffield-forgemasters-which-makes-artillery-barrel-blanks-for-ukraine/"
     },
     {
-     "label": "Militarnyi",
-     "url": "https://militarnyi.com/en/news/nearly-3-2-billion-for-ukraine-nine-eu-countries-request-12-1-billion-under-safe-programme/"
+     "label": "GOV.UK",
+     "url": "https://www.gov.uk/government/news/new-500-million-investment-partnership-to-scale-british-defence-innovators-and-back-around-5000-jobs"
     }
    ]
   }
  ],
  "news": [
+  {
+   "pri": 1,
+   "region": "Norway",
+   "date": "2026-12-04",
+   "title": "Government proposes a law to protect Norwegian defence technology",
+   "summary": "The government has sent Parliament a bill for a new defence technology law that replaces the old law on inventions important to defence. Technology of major importance to the armed forces' operational capability can be designated as protected, and the state can then set conditions on sharing it. Any export conditions will apply alongside export control licences. The minister says the law should not create needless barriers to Norwegian exports and development.",
+   "source": "Forsvarsdepartementet",
+   "url": "https://www.regjeringen.no/no/aktuelt/regjeringen-foreslar-ny-lov-om-beskyttelse-av-norsk-forsvarsteknologi/id3195780/",
+   "added": "2026-12-05"
+  },
+  {
+   "pri": 1,
+   "region": "Norway",
+   "date": "2026-12-04",
+   "title": "Kongsberg reports more suspicious activity around its factories",
+   "summary": "Kongsberg Gruppen says digital and physical security incidents have risen since 2022, with a further increase this year. Strangers have been seen outside its sites and left quickly when asked who they were. The company has tightened security, trains staff to report unusual activity and uses guards around its CEO.",
+   "source": "Forsvarets forum",
+   "url": "https://www.forsvaretsforum.no/digital-sikkerhet-digital-spionasje-hybride-angrep/kongsberg-gruppen-har-registrert-mer-uonsket-aktivitet-rundt-fabrikkene/535945",
+   "added": "2026-12-05"
+  },
+  {
+   "pri": 1,
+   "region": "Norway",
+   "date": "2026-12-04",
+   "title": "Oslo hosts allied summit on security in space",
+   "summary": "Defence leaders from ten allied and partner countries met in Oslo this week for the annual Combined Space Operations (CSpO) Principals' Board, the first time Norway has hosted it. Norway used the meeting to push the importance of the High North. The intelligence chief says more states are developing weapons that can hit satellites and that Norway must build space capacity nationally and with allies.",
+   "source": "Forsvarsdepartementet",
+   "url": "https://www.regjeringen.no/no/aktuelt/samlet-i-oslo-til-toppmote-om-sikkerheten-i-verdensrommet/id3195664/",
+   "added": "2026-12-05"
+  },
   {
    "pri": 1,
    "region": "Norway",
@@ -131,34 +161,24 @@
    "added": "2026-12-02"
   },
   {
-   "pri": 1,
-   "region": "Norway",
-   "date": "2026-12-02",
-   "title": "Nammo CEO: the industry is already part of the war",
-   "summary": "Nammo's chief executive Morten Brandtzæg says few outside the defence industry understand that it is already part of the war. He argues the industry should be seen as the sixth branch of the armed forces.",
-   "source": "Nordic Defence Watch",
-   "url": "https://nordicdefencewatch.com/news/people/article19884099.ece",
-   "added": "2026-12-02"
+   "pri": 2,
+   "region": "Nordics",
+   "date": "2026-12-04",
+   "title": "Russia expands five military bases near Finland and Norway",
+   "summary": "Reuters analysis of satellite images shows Russia expanding five military facilities near the Finnish and Norwegian borders. It is building firing ranges, equipment storage and troop housing. Three sites are in Karelia near Petrozavodsk, one on the Karelian Isthmus and one in the Murmansk region near Norway.",
+   "source": "Militarnyi",
+   "url": "https://militarnyi.com/en/news/russia-expands-five-military-facilities-finland-norway/",
+   "added": "2026-12-05"
   },
   {
-   "pri": 1,
-   "region": "Norway",
-   "date": "2026-12-01",
-   "title": "Auditor General finds serious gaps in defence sector accounts",
-   "summary": "The Office of the Auditor General found possible material errors or gaps in nine annual accounts in the defence sector. It could not confirm NOK 1.4 bn in supplier debt and NOK 1.3 bn in short-term debt at FMA, and could not give an opinion on Forsvarsbygg's accounts. Forsvaret was criticised for weak stock control and FFI got a qualified opinion over asset purchases.",
-   "source": "Forsvarets forum",
-   "url": "https://www.forsvaretsforum.no/ffi-forsvarets-forskningsinstitutt-forsvarsbygg/okonomiekspert-forsvaret-gjer-grunnleggande-feil-1/534663",
-   "added": "2026-12-03"
-  },
-  {
-   "pri": 1,
-   "region": "Norway",
-   "date": "2026-12-01",
-   "title": "Norway's defence industry strategy delayed until after Christmas",
-   "summary": "The government's new political strategy for the defence industry, promised this autumn, has been pushed to after Christmas. Kongsberg, Nammo and the industry association FSI are calling for closer industrial cooperation.",
-   "source": "Nordic Defence Watch",
-   "url": "https://nordicdefencewatch.com/news/policy/article19884810.ece",
-   "added": "2026-12-02"
+   "pri": 2,
+   "region": "Finland",
+   "date": "2026-12-04",
+   "title": "Finland starts building a EUR 500 m chip and quantum hub",
+   "summary": "VTT has broken ground on the Kvanttinova Hub, its biggest project ever, due in 2029. Companies will be able to use its cleanroom to develop and test specialised chips before production. VTT links the project to security and says specialised chips underpin defence.",
+   "source": "Defence Industry Europe",
+   "url": "https://defence-industry.eu/finlands-vtt-breaks-ground-on-e500-million-chip-and-quantum-hub-saying-chips-underpin-defence/",
+   "added": "2026-12-05"
   },
   {
    "pri": 2,
@@ -221,24 +241,34 @@
    "added": "2026-12-03"
   },
   {
-   "pri": 2,
-   "region": "Finland",
-   "date": "2026-12-02",
-   "title": "Valmet Automotive raises EUR 35 m to expand defence output",
-   "summary": "The Finnish contract manufacturer gets EUR 35 m from the Finnish state, Pontos Group and Antti Herlin's investment company, leaving the state with about 68%. Patria and Valmet Automotive also updated their agreement so more Patria armoured vehicles will be built at the Uusikaupunki plant.",
-   "source": "Nordic Defence Watch",
-   "url": "https://nordicdefencewatch.com/news/production/article19887586.ece",
-   "added": "2026-12-03"
+   "pri": 3,
+   "region": "Ukraine",
+   "date": "2026-12-04",
+   "title": "Norway pays for 4,250 APKWS anti-drone rocket kits for Ukraine",
+   "summary": "The US has added USD 150 m to a USD 2.68 bn air defence package for Ukraine, including up to 4,250 APKWS laser guidance kits. Norway is funding the whole package. APKWS turns unguided 70 mm rockets into precision munitions that can hit drones.",
+   "source": "Militarnyi",
+   "url": "https://militarnyi.com/en/news/ukraine-4250-apkws-against-drones-usa-sale/",
+   "added": "2026-12-05"
   },
   {
-   "pri": 2,
-   "region": "Finland",
-   "date": "2026-12-02",
-   "title": "Nammo starts up a new shell body factory in Finland",
-   "summary": "Nammo's new artillery shell body factory in Jyväskylä is in the production start-up phase, Yle reports. The plant was announced in 2024 with 25 to 30 jobs. Nammo has tightened its communications this year and says little about new capacity.",
+   "pri": 3,
+   "region": "Ukraine",
+   "date": "2026-12-04",
+   "title": "EU pays Ukraine EUR 1.8 bn for air defence",
+   "summary": "Ukraine has received a EUR 1.8 bn tranche of the EU's Ukraine Support Loan, earmarked for air defence. Total defence funding under the loan has reached EUR 19.8 bn. Kyiv expects the full EUR 28.3 bn for 2026 by year end.",
    "source": "Militarnyi",
-   "url": "https://militarnyi.com/en/news/nammo-secretly-built-new-shell-body-factory-in-finland/",
-   "added": "2026-12-03"
+   "url": "https://militarnyi.com/en/news/ukraine-1-8-billion-tranche-eu-strengthening-air-defense/",
+   "added": "2026-12-05"
+  },
+  {
+   "pri": 3,
+   "region": "Ukraine",
+   "date": "2026-12-04",
+   "title": "Ukraine retakes 16 settlements in the Oleksandrivka sector",
+   "summary": "Ukrainian air assault brigades and army corps retook 16 settlements in the second phase of Operation Whale, according to the Air Assault Forces and DeepState. It is one of the larger Ukrainian gains this year.",
+   "source": "Militarnyi",
+   "url": "https://militarnyi.com/en/news/operation-whale-ukraine-liberated-16-settlements-oleksandrivka/",
+   "added": "2026-12-05"
   },
   {
    "pri": 3,
@@ -291,34 +321,44 @@
    "added": "2026-12-03"
   },
   {
-   "pri": 3,
-   "region": "Ukraine",
-   "date": "2026-12-02",
-   "title": "AI-guided ground robots complete a combat mission",
-   "summary": "The 429th Achilles brigade and TENCORE used TerMIT ground robots fitted with an AI navigation kit on a 17-hour combat mission. The kit finds routes off-road and judges whether the ground is passable. TENCORE is now working on letting the robots move without an operator, communications or GPS.",
+   "pri": 4,
+   "region": "Europe",
+   "date": "2026-12-04",
+   "title": "Poland asks NATO for more air and missile defence on the eastern flank",
+   "summary": "After repeated Russian airspace violations, Poland's defence minister has asked NATO's Secretary General to strengthen air and missile defence and intelligence on the eastern flank. NATO has already sent an AWACS aircraft.",
    "source": "Militarnyi",
-   "url": "https://militarnyi.com/en/news/achilles-fighters-test-ai-kit-in-combat-world-s-first-ai-controlled-ugv-mission/",
-   "added": "2026-12-03"
+   "url": "https://militarnyi.com/en/news/poland-asks-nato-to-strengthen-alliance-s-eastern-flank/",
+   "added": "2026-12-05"
   },
   {
-   "pri": 3,
-   "region": "Ukraine",
-   "date": "2026-12-02",
-   "title": "Putin signs record USD 609 bn defence budget for 2027–2029",
-   "summary": "Russia's new three-year budget sets RUB 17.15 trn (about USD 206 bn) for defence in 2027, about 41% more than first planned for 2026. Defence and security will take about 44% of federal spending, with cuts to civilian sectors and tax rises.",
-   "source": "Militarnyi",
-   "url": "https://militarnyi.com/en/news/putin-approves-record-609-billion-for-war-amid-tax-hikes/",
-   "added": "2026-12-03"
+   "pri": 4,
+   "region": "Europe",
+   "date": "2026-12-04",
+   "title": "Leonardo's vehicle protection system shoots down drones in UK trials",
+   "summary": "Leonardo UK says its Modular Integrated Protection System destroyed small drones and an RPG in live-fire trials on Ajax and Jackal vehicles. The UK MoD plans to fit MIPS across its combat and support vehicles. The system ties different sensors and countermeasures together under one open design.",
+   "source": "Defence Industry Europe",
+   "url": "https://defence-industry.eu/leonardo-uk-demonstrates-mips-defeating-drones-and-rpgs-in-ajax-and-jackal-live-fire-trials/",
+   "added": "2026-12-05"
   },
   {
-   "pri": 3,
-   "region": "Ukraine",
-   "date": "2026-12-02",
-   "title": "Ukraine approves Triton, its first amphibious ground robot",
-   "summary": "The defence ministry and Brave1 say the Triton is the first amphibious ground robotic system codified for use by Ukraine's forces. It carries up to 200 kg, crosses rivers against the current and travels up to 60 km on land and 8 km in water.",
-   "source": "Ukrinform",
-   "url": "https://www.ukrinform.net/rubric-ato/4190573-ukraine-approves-triton-its-first-amphibious-ground-robotic-system-for-military-use.html",
-   "added": "2026-12-02"
+   "pri": 4,
+   "region": "Europe",
+   "date": "2026-12-04",
+   "title": "Three charged over break-in attempt at UK artillery steelworks",
+   "summary": "UK counter-terrorism police charged three men under the National Security Act over an attempt to enter Sheffield Forgemasters in June. The MoD-owned plant makes artillery barrel blanks for Ukraine and submarine parts.",
+   "source": "Militarnyi",
+   "url": "https://militarnyi.com/en/news/three-britons-to-stand-trial-for-attempted-break-in-at-sheffield-forgemasters-which-makes-artillery-barrel-blanks-for-ukraine/",
+   "added": "2026-12-05"
+  },
+  {
+   "pri": 4,
+   "region": "Europe",
+   "date": "2026-12-03",
+   "title": "Poland orders about 3,000 reconnaissance and training drones",
+   "summary": "Poland signed four contracts worth about PLN 130 m (EUR 29 m) for around 3,000 dual-use reconnaissance and training drones. They include the first Polish military order for FlyFocus's Polaris drone, which passed military testing this summer.",
+   "source": "Defence Industry Europe",
+   "url": "https://defence-industry.eu/polish-drone-maker-flyfocus-signs-first-deal-to-supply-polaris-drones-to-the-polish-armed-forces/",
+   "added": "2026-12-05"
   },
   {
    "pri": 4,
@@ -359,49 +399,35 @@
    "source": "Defence Industry Europe",
    "url": "https://defence-industry.eu/united-kingdom-opens-homeland-joint-command-centre-to-lead-military-response-to-hybrid-threats-at-home/",
    "added": "2026-12-03"
-  },
-  {
-   "pri": 4,
-   "region": "Europe",
-   "date": "2026-12-02",
-   "title": "24 Industries wins about EUR 25 m Bundeswehr drone programme",
-   "summary": "German drone maker 24 Industries has a programme of record with the Bundeswehr worth about EUR 25 m, according to sources cited by Resilience Media. The deal, through the Bundeswehr Innovation Center, covers drones, mobile infrastructure and training. The startup only came out of stealth in January 2026.",
-   "source": "Resilience Media",
-   "url": "https://resiliencemedia.co/24-industries-snaps-up-e25m-deal-to-supply-and-train-germanys-bundeswehr-on-its-low-cost-drones/",
-   "added": "2026-12-03"
-  },
-  {
-   "pri": 4,
-   "region": "Europe",
-   "date": "2026-12-02",
-   "title": "NATO foreign ministers brace for a hard 2027",
-   "summary": "At NATO's foreign ministers' meeting in Brussels, US Secretary of State Rubio warned the war in Ukraine could spread. Norway's foreign minister Espen Barth Eide said 2027 may be harder and that Europe will now take part in the US-led talks between Ukraine and Russia. Rubio also said Starshield is not yet running in Ukraine because contracts are not final.",
-   "source": "Forsvarets forum",
-   "url": "https://www.forsvaretsforum.no/espen-barth-eide-hybridkrig-nato/vi-gar-et-toft-ar-i-mote/535643",
-   "added": "2026-12-03"
-  },
-  {
-   "pri": 4,
-   "region": "Europe",
-   "date": "2026-12-02",
-   "title": "EU force boards sanctioned shadow fleet tanker and finds it flagless",
-   "summary": "Spanish special forces boarded the EU-sanctioned tanker Soufia 1 for Operation ATALANTA on 1 December, the operation's first flag verification boarding. Checks showed the ship, suspected of links to Russia's shadow fleet, sails without a flag.",
-   "source": "Defence Industry Europe",
-   "url": "https://defence-industry.eu/spanish-special-forces-board-sanctioned-tanker-for-eu-find-suspected-russian-shadow-fleet-ship-has-no-flag/",
-   "added": "2026-12-03"
-  },
-  {
-   "pri": 4,
-   "region": "Europe",
-   "date": "2026-12-02",
-   "title": "US Army moves counter-drone systems forward with troops",
-   "summary": "Under Project FlyTrap, the US Army's 2nd Cavalry Regiment is testing mobile counter-drone, electronic warfare and drone systems inside battalion formations on NATO's eastern flank. V Corps is linking it to its electronic warfare network and working with the Defense Innovation Unit.",
-   "source": "Defence Industry Europe",
-   "url": "https://defence-industry.eu/u-s-army-says-counter-drone-systems-must-move-with-troops-as-it-tests-project-flytrap-on-natos-eastern-flank/",
-   "added": "2026-12-03"
   }
  ],
  "press": [
+  {
+   "id": "fd-defence-tech-law",
+   "org": "FD",
+   "date": "2026-12-04",
+   "type": "Nyhet",
+   "titleNo": "Regjeringen foreslår ny lov om beskyttelse av norsk forsvarsteknologi",
+   "title": "Government proposes new law to protect Norwegian defence technology",
+   "summary": "The government has put forward a bill for a law on the protection of Norwegian defence technology, replacing the law on inventions important to defence. The aim is to secure the armed forces enough access to and control over defence technology of major importance to their operational capability. Such technology can be designated as protected, and the state can then set conditions, for example on sharing it. Export conditions under the law would apply in parallel with any licence required under export control rules. The minister says the law should not create unnecessary obstacles for Norwegian exports and technology development.",
+   "startup": "If your product becomes critical to Forsvaret, it could be designated as protected, with conditions on sharing, foreign ownership deals or exports. Inference: founders planning foreign investors or exits should follow the bill in Parliament and factor it into term sheets.",
+   "tldr": "Critical defence tech may get state conditions on sharing and export.",
+   "url": "https://www.regjeringen.no/no/aktuelt/regjeringen-foreslar-ny-lov-om-beskyttelse-av-norsk-forsvarsteknologi/id3195780/",
+   "added": "2026-12-05"
+  },
+  {
+   "id": "fd-cspo-space-summit",
+   "org": "FD",
+   "date": "2026-12-04",
+   "type": "Nyhet",
+   "titleNo": "Samlet i Oslo til toppmøte om sikkerheten i verdensrommet",
+   "title": "Allies gather in Oslo for a summit on space security",
+   "summary": "Defence leaders from ten allied and partner countries met in Oslo for the annual Combined Space Operations (CSpO) Principals' Board, the first one hosted by Norway. CSpO coordinates military space activity among Australia, Canada, France, Germany, Italy, Japan, New Zealand, Norway, the UK and the US. Norway used the meeting to raise the importance of the High North. The Norwegian Intelligence Service runs military space activity in Norway, and its chief warns that more states are building capabilities to strike satellites. He says Norway must build space capacity both nationally and with allies.",
+   "startup": "Space, satellite ISR and space situational awareness startups have a buyer that is building capacity: the Intelligence Service. Inference: Arctic coverage and resilient satellite services are the angle to pitch.",
+   "tldr": "Norway will build more military space capacity, with Arctic focus.",
+   "url": "https://www.regjeringen.no/no/aktuelt/samlet-i-oslo-til-toppmote-om-sikkerheten-i-verdensrommet/id3195664/",
+   "added": "2026-12-05"
+  },
   {
    "id": "fd-uk-lunna-programmes",
    "org": "FD",
@@ -531,32 +557,6 @@
    "tldr": "Forsvaret wants offline AI on closed networks; NOBLE is the door.",
    "url": "https://www.forsvaret.no/aktuelt-og-presse/aktuelt/norsk-ki-hjelp-stotter-usa",
    "added": "2026-11-29"
-  },
-  {
-   "id": "fors-army-total-defence",
-   "org": "Forsvaret",
-   "date": "2026-11-19",
-   "type": "Nyhet",
-   "titleNo": "Hæren kan ikke vinne kampen alene",
-   "title": "The Army cannot win the fight alone",
-   "summary": "On 17 November more than 150 people from Forsvaret, municipalities, business and emergency services met in Elverum to discuss the Army's endurance in war. The Chief of the Army said Forsvaret loses fighting power if it must spend resources keeping society running. Business leaders asked the Army to involve industry earlier in its planning, since much of the capacity it needs sits in private firms. One transport CEO said the next step is to move from goodwill to concrete agreements.",
-   "startup": "The Army is opening up to firm agreements with private suppliers for wartime support. Logistics, communications and resilience startups should get into these planning talks early (inference).",
-   "tldr": "Total defence is shifting to contracts; get into the Army's planning early.",
-   "url": "https://www.forsvaret.no/aktuelt-og-presse/aktuelt/totalforsvar-haer",
-   "added": "2026-11-23"
-  },
-  {
-   "id": "fd-industry-portal",
-   "org": "FD",
-   "date": "2026-11-13",
-   "type": "Nyhet",
-   "titleNo": "Industriportalen er endret",
-   "title": "The industry portal for Ukraine has changed",
-   "summary": "The portal, set up in November 2024 for Norwegian offers of technology and materiel to Ukraine, is now a marketplace showing defence capacities and opportunities. Ukraine's defence ministry should as a rule verify that a product matches a Ukrainian need. The portal no longer gets annual earmarked Nansen funds; unused money moves to the ordinary military support budget. FMA assesses the commercial, technical and legal side of proposals that match confirmed needs, and Forsvaret decides based on Ukrainian priorities and the budget. A ministry review found the old setup lacked clear rules for handling cases.",
-   "startup": "Registering an offer no longer means a funded project; buys happen only when Ukraine confirms a concrete need. Startups should register and also build direct contact with Ukrainian units and Brave1 to get needs confirmed (inference).",
-   "tldr": "Register on the portal, but get Ukraine to confirm the need first.",
-   "url": "https://www.regjeringen.no/no/aktuelt/industriportalen-er-endret/id3192892/",
-   "added": "2026-11-14"
   }
  ],
  "toolkit": [
@@ -1916,6 +1916,17 @@
    "note": "Worth a call if you are an early Nordic defence team that wants hands-on company-building help.",
    "url": "https://nordicdefencewatch.com/news/financials/article19886965.ece",
    "added": "2026-12-04"
+  },
+  {
+   "name": "Bridgepoint (UK MoD partnership)",
+   "region": "Europe",
+   "base": "London, UK",
+   "focus": "Private equity partnership with the UK MoD to back British defence, security and dual-use scale-ups",
+   "stage": "Growth (GBP 10–250 m tickets)",
+   "size": "At least GBP 500 m to be mobilised",
+   "note": "Only for UK companies past the startup stage; useful if you build a UK subsidiary.",
+   "url": "https://www.gov.uk/government/news/new-500-million-investment-partnership-to-scale-british-defence-innovators-and-back-around-5000-jobs",
+   "added": "2026-12-05"
   }
  ],
  "players": [
@@ -3202,6 +3213,16 @@
    "what": "Ukrainian maker of TerMIT ground robots and an AI navigation kit used in combat.",
    "url": "https://militarnyi.com/en/news/achilles-fighters-test-ai-kit-in-combat-world-s-first-ai-controlled-ugv-mission/",
    "added": "2026-12-03"
+  },
+  {
+   "name": "FlyFocus",
+   "country": "Poland",
+   "region": "Europe",
+   "segment": "Drones",
+   "type": "Scale-up",
+   "what": "Polish maker of the one-person Polaris reconnaissance drone, now ordered by the Polish Armed Forces.",
+   "url": "https://defence-industry.eu/polish-drone-maker-flyfocus-signs-first-deal-to-supply-polaris-drones-to-the-polish-armed-forces/",
+   "added": "2026-12-05"
   }
  ]
 }
