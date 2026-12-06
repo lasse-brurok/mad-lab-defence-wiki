@@ -1,10 +1,10 @@
 {
- "updatedAt": "2026-12-05T09:18:07+01:00",
+ "updatedAt": "2026-12-06T09:13:20+01:00",
  "situation": [
   {
    "region": "Norway",
    "level": "elevated",
-   "text": "The government sent Parliament a new defence technology law on 4 December that lets the state set conditions on sharing and exporting critical defence tech. Kongsberg reports more strangers and security incidents around its factories this year, and Reuters says Russia is expanding a base in the Murmansk region near the Norwegian border. Norway is also paying for 4,250 APKWS anti-drone kits for Ukraine.",
+   "text": "The government has sent Parliament a law that lets the state set conditions on sharing and exporting critical defence technology. Kongsberg reports more strangers and security incidents around its factories, and Russia is expanding bases in the Murmansk region near the border. Norway and Britain agreed this week to work more closely against Russian submarines in the High North.",
    "sources": [
     {
      "label": "Forsvarsdepartementet",
@@ -15,70 +15,80 @@
      "url": "https://www.forsvaretsforum.no/digital-sikkerhet-digital-spionasje-hybride-angrep/kongsberg-gruppen-har-registrert-mer-uonsket-aktivitet-rundt-fabrikkene/535945"
     },
     {
-     "label": "Militarnyi",
-     "url": "https://militarnyi.com/en/news/ukraine-4250-apkws-against-drones-usa-sale/"
+     "label": "Defence Industry Europe",
+     "url": "https://defence-industry.eu/britain-and-norway-deepen-defence-and-industrial-ties-to-counter-russian-submarines-in-the-high-north/"
     }
    ]
   },
   {
    "region": "The Nordics",
    "level": "elevated",
-   "text": "Russia is expanding five military sites near the Finnish and Norwegian borders with new ranges, storage and troop housing. Denmark signed a nuclear deterrence declaration with France this week and will buy long-range attack drones. Finland has started a EUR 500 m chip and quantum hub that it links directly to security.",
+   "text": "Russia is expanding five military sites near the Finnish and Norwegian borders. Estonia's foreign minister says NATO would close the Baltic Sea and the Gulf of Finland to Russian ships if Russia attacks an ally. NATO's Swedish-led force in Finland is practising fast reinforcement of northern Finland in exercise Lapland Steel 26.",
    "sources": [
     {
      "label": "Militarnyi",
      "url": "https://militarnyi.com/en/news/russia-expands-five-military-facilities-finland-norway/"
     },
     {
-     "label": "Forsvarets forum",
-     "url": "https://www.forsvaretsforum.no/atomsikkerhet-atomvapen-atomvapensamtaler/danmark-undertegner-atomavtale-med-frankrike/535764"
+     "label": "Militarnyi",
+     "url": "https://militarnyi.com/en/news/nato-blockade-baltic-sea-in-event-of-russian-attack/"
     },
     {
-     "label": "Defence Industry Europe",
-     "url": "https://defence-industry.eu/finlands-vtt-breaks-ground-on-e500-million-chip-and-quantum-hub-saying-chips-underpin-defence/"
+     "label": "Forsvarets forum",
+     "url": "https://www.forsvaretsforum.no/finland-nato-nordomradene/nato-styrke-over-pa-rask-forsterkning-av-nord-finland/535807"
     }
    ]
   },
   {
    "region": "Ukraine",
    "level": "war",
-   "text": "Russian missiles hit Kyiv again, injuring five, and Russia keeps striking energy sites in several regions. Ukraine retook 16 settlements in the Oleksandrivka sector. The EU paid a EUR 1.8 bn tranche for air defence.",
+   "text": "Russia fired 25 Kh-101 cruise missiles, ballistic missiles and 123 drones overnight into 5 December, hitting Kaniv and closing the road over the Dnipro dam. Ukraine struck the bases of Russia's elite Rubicon drone unit in Berdiansk and damaged an explosives plant in Dzerzhinsk. A local ceasefire lets crews repair the Zaporizhzhia nuclear plant's last power line.",
    "sources": [
     {
-     "label": "Ukrinform",
-     "url": "https://www.ukrinform.net/rubric-ato/4191897-kyiv-attacked-with-missiles-five-injured.html"
+     "label": "Militarnyi",
+     "url": "https://militarnyi.com/en/news/russia-attack-kaniv-cruise-and-ballistic-missiles-dam-traffic-blocked/"
     },
     {
      "label": "Militarnyi",
-     "url": "https://militarnyi.com/en/news/operation-whale-ukraine-liberated-16-settlements-oleksandrivka/"
+     "url": "https://militarnyi.com/en/news/russian-rubicon-bases-struck-berdiansk-command-post-drone-depot/"
     },
     {
      "label": "Militarnyi",
-     "url": "https://militarnyi.com/en/news/ukraine-1-8-billion-tranche-eu-strengthening-air-defense/"
+     "url": "https://militarnyi.com/en/news/local-ceasefire-zaporizhzhia-nuclear-power-plant/"
     }
    ]
   },
   {
    "region": "Europe",
    "level": "elevated",
-   "text": "Poland has asked NATO for more air and missile defence on the eastern flank after repeated Russian airspace violations. Sabotage against the defence industry remains a live threat: three men are charged over a break-in attempt at a UK artillery steelworks. Britain and Bridgepoint will mobilise GBP 500 m for defence scale-ups.",
+   "text": "Britain's MI6 chief says Russia has stepped up sabotage, assassination attempts, espionage and cyberattacks across Europe to weaken support for Ukraine. Poland has asked NATO for more air and missile defence on the eastern flank. Industry keeps expanding: Lockheed Martin and Rheinmetall are moving ahead with ATACMS production in Germany.",
    "sources": [
+    {
+     "label": "Defence Industry Europe",
+     "url": "https://defence-industry.eu/mi6-chief-warns-of-russian-sabotage-and-espionage-aimed-at-weakening-europes-support-for-ukraine/"
+    },
     {
      "label": "Militarnyi",
      "url": "https://militarnyi.com/en/news/poland-asks-nato-to-strengthen-alliance-s-eastern-flank/"
     },
     {
-     "label": "Militarnyi",
-     "url": "https://militarnyi.com/en/news/three-britons-to-stand-trial-for-attempted-break-in-at-sheffield-forgemasters-which-makes-artillery-barrel-blanks-for-ukraine/"
-    },
-    {
-     "label": "GOV.UK",
-     "url": "https://www.gov.uk/government/news/new-500-million-investment-partnership-to-scale-british-defence-innovators-and-back-around-5000-jobs"
+     "label": "Defence Industry Europe",
+     "url": "https://defence-industry.eu/lockheed-martin-says-atacms-tactical-missile-production-in-europe-with-rheinmetall-is-moving-forward/"
     }
    ]
   }
  ],
  "news": [
+  {
+   "pri": 1,
+   "region": "Norway",
+   "date": "2026-12-05",
+   "title": "Norwegian mask maker sues the state for NOK 287 m over stopped Ukraine order",
+   "summary": "Watchbird has sued the Ministry of Defence after a planned NOK 100 m purchase of its SAFEgaiter masks for Ukraine was stopped in January. The company claims NOK 91.8 m for the cancelled purchase and NOK 194.9 m for damage to its reputation. The case goes to Oslo District Court next week with three days set aside.",
+   "source": "Forsvarets forum",
+   "url": "https://www.forsvaretsforum.no/materiell-oslo-tingrett/staten-saksokes-etter-ukraina-maskekjop/536314",
+   "added": "2026-12-06"
+  },
   {
    "pri": 1,
    "region": "Norway",
@@ -127,8 +137,7 @@
    "summary": "Meeting on Shetland a year after the Lunna House agreement, the two defence ministers launched six joint programmes: frigate life-cycle support, hybrid naval defence, space, military communications, research and innovation, and air defence. The UK commits to lasting Norwegian industry roles in Type 26 maintenance and upgrades and in its undersea capabilities under the Atlantic Bastion concept, with UK-funded work with Norwegian firms expected to start in the first half of 2027. The two countries will also work towards a joint research and innovation centre. Norway will buy British AW101 anti-submarine helicopters for its new frigates, subject to contract talks.",
    "source": "Forsvarsdepartementet",
    "url": "https://www.regjeringen.no/no/aktuelt/norge-og-storbritannia-utvider-forsvarssamarbeidet/id3195735/",
-   "added": "2026-12-04",
-   "breaking": true
+   "added": "2026-12-04"
   },
   {
    "pri": 1,
@@ -151,14 +160,44 @@
    "added": "2026-12-03"
   },
   {
-   "pri": 1,
-   "region": "Norway",
-   "date": "2026-12-02",
-   "title": "NOK 79 m for research on a more data-driven defence",
-   "summary": "The Research Council of Norway's new defence, security and preparedness portfolio is funding five projects of NOK 15–16 m each. They cover data fusion from drones, vessels and satellites, data sharing between Forsvaret and civilian ports, shared materiel data for faster procurement, prioritised data transfer when communications are limited, and AI-supported wargaming. Partners include Biodrone, Zeabuz, Mnemonic, Teleplan Globe, Jotne Connect, Levato, Midlaier and Kongsberg.",
-   "source": "Forsvarsdepartementet",
-   "url": "https://www.regjeringen.no/no/aktuelt/79-millioner-kroner-til-forskning-for-et-mer-datadrevet-forsvar/id3195485/",
-   "added": "2026-12-02"
+   "pri": 2,
+   "region": "Denmark",
+   "date": "2026-12-04",
+   "title": "First 25 companies graduate from Defence Tech Denmark",
+   "summary": "The first 25 companies have finished the Danish defence tech accelerator Defence Tech Denmark. The programme is backed by DKK 200 m from three Danish funds. It aims to at least double the number of defence companies in Denmark within three years.",
+   "source": "Nordic Defence Watch",
+   "url": "https://nordicdefencewatch.com/news/production/article19897579.ece",
+   "added": "2026-12-06"
+  },
+  {
+   "pri": 2,
+   "region": "Sweden",
+   "date": "2026-12-04",
+   "title": "Einride software drives a tracked vehicle through Swedish snow",
+   "summary": "Swedish autonomous trucking company Einride and its partners say they have driven a tracked vehicle without a driver, which they call a world first. Einride is targeting defence logistics with the technology.",
+   "source": "Nordic Defence Watch",
+   "url": "https://nordicdefencewatch.com/news/production/article19895810.ece",
+   "added": "2026-12-06"
+  },
+  {
+   "pri": 2,
+   "region": "Nordics",
+   "date": "2026-12-04",
+   "title": "Estonia: NATO would close the Baltic Sea to Russia if attacked",
+   "summary": "Estonian Foreign Minister Margus Tsahkna says that if Russia attacks an EU or NATO country, the allies will close the Baltic Sea and the Gulf of Finland to Russian ships. He called the Baltic a lifeline for Russia, carrying more than 60% of its oil and gas exports and military cargo. Outside NATO waters, Russian traffic relies on a corridor only six nautical miles wide.",
+   "source": "Militarnyi",
+   "url": "https://militarnyi.com/en/news/nato-blockade-baltic-sea-in-event-of-russian-attack/",
+   "added": "2026-12-06"
+  },
+  {
+   "pri": 2,
+   "region": "Finland",
+   "date": "2026-12-04",
+   "title": "NATO force practises fast reinforcement of northern Finland",
+   "summary": "NATO's forward land force in Finland, led by Sweden, is training in northern Finland in exercise Lapland Steel 26. The aim is to test how fast the battlegroup can reinforce the Nordic Cap if it is attacked. Norway, Denmark, France, Iceland and the UK have also contributed to building the force.",
+   "source": "Forsvarets forum",
+   "url": "https://www.forsvaretsforum.no/finland-nato-nordomradene/nato-styrke-over-pa-rask-forsterkning-av-nord-finland/535807",
+   "added": "2026-12-06"
   },
   {
    "pri": 2,
@@ -201,44 +240,34 @@
    "added": "2026-12-04"
   },
   {
-   "pri": 2,
-   "region": "Nordics",
-   "date": "2026-12-03",
-   "title": "Up to 100 CV90s to be assembled in Lithuania",
-   "summary": "BAE Systems Hägglunds has brought Lithuanian rail freight firm LTG Cargo into CV90 production. It will help assemble up to 100 CV90 MkIV vehicles from the five-nation order of about USD 6 bn signed last week. The CV90 supply chain is spreading across the Nordic-Baltic region.",
+   "pri": 3,
+   "region": "Ukraine",
+   "date": "2026-12-05",
+   "title": "Russia hits Kaniv in a large missile and drone attack",
+   "summary": "Russia attacked overnight into 5 December with 25 Kh-101 cruise missiles, Iskander-M, S-400 and Zircon missiles and 123 drones. Ukraine says it downed all the Kh-101s and 92 drones, including 73 jet-powered Shaheds. Kaniv, home to a hydropower plant, was hit and traffic over the Dnipro dam was stopped.",
    "source": "Militarnyi",
-   "url": "https://militarnyi.com/en/news/up-to-100-cv90-mkiv-ifvs-to-be-assembled-in-lithuania-under-agreement-with-bae-systems/",
-   "added": "2026-12-04"
+   "url": "https://militarnyi.com/en/news/russia-attack-kaniv-cruise-and-ballistic-missiles-dam-traffic-blocked/",
+   "added": "2026-12-06"
   },
   {
-   "pri": 2,
-   "region": "Denmark",
-   "date": "2026-12-02",
-   "title": "Denmark confirms it will buy long-range attack drones",
-   "summary": "Foreign minister Lars Løkke Rasmussen confirmed to TV 2 that Denmark will buy long-range attack drones that can strike far behind enemy lines. The type has not been chosen. Russia's ambassador said the statements cannot remain without consequences.",
-   "source": "Forsvarets forum",
-   "url": "https://www.forsvaretsforum.no/angrepsdroner-danmark-droner/danmark-skal-kjope-langtrekkende-angrepsdroner/535577",
-   "added": "2026-12-03"
-  },
-  {
-   "pri": 2,
-   "region": "Nordics",
-   "date": "2026-12-02",
-   "title": "Second attack attempt on Estonian drone maker Threod Systems",
-   "summary": "Estonian authorities stopped a second attempt to attack a Threod Systems site in Viimsi, north of Tallinn, on the night of 30 November. A security guard intervened and no one was hurt. The security service KAPO is investigating and cannot yet say whether Russian intelligence was involved. Threod makes drones and supplies them to Ukraine.",
+   "pri": 3,
+   "region": "Ukraine",
+   "date": "2026-12-05",
+   "title": "Ukraine strikes bases of Russia's elite Rubicon drone unit",
+   "summary": "Ukraine's southern forces struck the infrastructure of Russia's Rubicon unmanned systems unit in occupied Berdiansk for the second time. They say a command post, troop quarters and drone storage were destroyed. Several drone units, intelligence services and the SSU took part.",
    "source": "Militarnyi",
-   "url": "https://militarnyi.com/en/news/threod-systems-targeted-in-second-attack-attempt-in-estonia/",
-   "added": "2026-12-03"
+   "url": "https://militarnyi.com/en/news/russian-rubicon-bases-struck-berdiansk-command-post-drone-depot/",
+   "added": "2026-12-06"
   },
   {
-   "pri": 2,
-   "region": "Finland",
-   "date": "2026-12-02",
-   "title": "Patria and NestAI unveil the SWARMR drone swarm",
-   "summary": "Patria showed SWARMR, an AI drone swarm developed with NestAI that mixes scout and strike drones over a mesh network. NestAI's operating system runs on every drone, lets one operator run the mission and keeps working when satellite navigation is jammed, with a human approving every engagement. Ukraine's General Cherry, Patria's planned joint venture partner, flew its own drones at the demo. NestAI also opened in Lithuania this week.",
-   "source": "Defence Industry Europe",
-   "url": "https://defence-industry.eu/patria-and-nestai-debut-swarmr-a-european-built-ai-drone-swarm-designed-to-evolve-after-deployment/",
-   "added": "2026-12-03"
+   "pri": 3,
+   "region": "Ukraine",
+   "date": "2026-12-05",
+   "title": "Ukrainian strike damages a Russian explosives plant",
+   "summary": "A Ukrainian strike on 4 December damaged explosives production at the Sverdlov plant in Dzerzhinsk, according to satellite images and Ukraine's General Staff. Buildings used to make components for hexogen and octogen were hit. The plant is one of Russia's largest makers of military explosives.",
+   "source": "Militarnyi",
+   "url": "https://militarnyi.com/en/news/ukrainian-strike-damage-explosives-production-sverdlov-plant/",
+   "added": "2026-12-06"
   },
   {
    "pri": 3,
@@ -274,6 +303,16 @@
    "pri": 3,
    "region": "Ukraine",
    "date": "2026-12-03",
+   "title": "BraveTech EU opens a new DefTech Forges cycle, also for Norwegian teams",
+   "summary": "BraveTech EU has opened applications for new DefTech Forges challenges for defence and dual-use developers from Ukraine, EU countries and Norway. Topics are protection against FPV drones, navigation and comms under jamming, autonomous ground sensors, interceptors for jet-powered Shaheds, and autonomous strike drones and swarms. Teams can win EUR 120,000 and move on to operational testing with the European Defence Agency. Testing is in Italy on 15–19 March 2027 and in Ukraine; the deadline is 10 January 2027.",
+   "source": "Ministry of Defence of Ukraine",
+   "url": "https://mod.gov.ua/en/news/bravetech-eu-deftech-forges-applications",
+   "added": "2026-12-06"
+  },
+  {
+   "pri": 3,
+   "region": "Ukraine",
+   "date": "2026-12-03",
    "title": "Germany sends Ukraine IRIS-T SLM missiles from its own stocks",
    "summary": "Defence Minister Boris Pistorius decided to transfer extra IRIS-T SLM missiles straight from Bundeswehr stockpiles, to be replaced in 2027. The reason is the rise in Russian drone and missile attacks on Ukrainian cities. Ukraine had asked for the missiles as fast as possible.",
    "source": "Militarnyi",
@@ -281,44 +320,24 @@
    "added": "2026-12-04"
   },
   {
-   "pri": 3,
-   "region": "Ukraine",
-   "date": "2026-12-03",
-   "title": "Ukrainian drones hit the TANECO refinery in Tatarstan",
-   "summary": "Ukraine struck one of Russia's largest oil refineries, TANECO in Nizhnekamsk, on the night of 3 December. Ukrinform also reports a drone attack on a plant run by one of Russia's largest explosives makers. Ukraine keeps using long-range drones to hit Russia's war economy far behind the front.",
-   "source": "Militarnyi",
-   "url": "https://militarnyi.com/en/news/ukraine-struck-russia-large-oil-refinery-taneco-tatarstan/",
-   "added": "2026-12-04"
-  },
-  {
-   "pri": 3,
-   "region": "Ukraine",
-   "date": "2026-12-03",
-   "title": "Ukraine opens a Defense Procurement Academy for new suppliers",
-   "summary": "Ukraine's defence ministry has launched an academy to help domestic and foreign manufacturers learn how to work with its procurement agency DOT. It is meant to be a permanent channel between the agency and industry, increase competition and make it easier for new suppliers to enter the market.",
-   "source": "Ukrinform",
-   "url": "https://www.ukrinform.net/rubric-defense/4191064-ukraine-launches-defense-procurement-academy-for-domestic-and-foreign-manufacturers.html",
-   "added": "2026-12-03"
-  },
-  {
-   "pri": 3,
-   "region": "Ukraine",
-   "date": "2026-12-02",
-   "title": "Russian drones damage German embassy in Kyiv",
-   "summary": "Russian strike drones attacked Kyiv and the region through 2 December. One crashed about 30 metres from the German embassy, damaging the building, and a National Opera artist was killed. Germany's foreign minister said Berlin will not be intimidated. The attack followed the 1 December missile strike on Kyiv that killed five.",
-   "source": "Ukrinform",
-   "url": "https://www.ukrinform.net/rubric-ato/4191110-wadephul-germany-will-not-be-intimidated-by-russian-attack-on-embassy-in-kyiv.html",
-   "added": "2026-12-03"
-  },
-  {
-   "pri": 3,
-   "region": "Ukraine",
-   "date": "2026-12-02",
-   "title": "Ukraine tests its Sapsan ballistic missile against targets in Russia",
-   "summary": "The head of Ukraine's missile forces says Sapsan is being fired at targets in Russia as part of testing and should enter service by mid-2027. A new General Staff directorate will merge artillery, missiles and drones into one strike cycle, with drones now the main strike weapon. Ukraine will also cut the number of artillery types and move to 155 mm.",
+   "pri": 4,
+   "region": "Europe",
+   "date": "2026-12-05",
+   "title": "MI6 chief warns of Russian sabotage and espionage in Europe",
+   "summary": "MI6 chief Blaise Metreweli said Russia has stepped up sabotage, assassination attempts, espionage and cyberattacks across Europe to weaken support for Ukraine. She said Russia is raising its disinformation budget and could use AI to tailor messages. She named secure supply chains, faster procurement, counter-drone, cyber and protection against disinformation as priorities.",
    "source": "Defence Industry Europe",
-   "url": "https://defence-industry.eu/ukraine-is-already-testing-its-sapsan-ballistic-missile-against-targets-in-russia-top-commander-says/",
-   "added": "2026-12-03"
+   "url": "https://defence-industry.eu/mi6-chief-warns-of-russian-sabotage-and-espionage-aimed-at-weakening-europes-support-for-ukraine/",
+   "added": "2026-12-06"
+  },
+  {
+   "pri": 4,
+   "region": "Europe",
+   "date": "2026-12-05",
+   "title": "Lockheed Martin and Rheinmetall move ahead on ATACMS production in Germany",
+   "summary": "Lockheed Martin says it is making progress with Rheinmetall on building ATACMS long-range missiles in Europe, the first time outside the US. The missiles would be made at Rheinmetall's Unterlüß plant. The two firms signed a memorandum of understanding in July toward a joint venture.",
+   "source": "Defence Industry Europe",
+   "url": "https://defence-industry.eu/lockheed-martin-says-atacms-tactical-missile-production-in-europe-with-rheinmetall-is-moving-forward/",
+   "added": "2026-12-06"
   },
   {
    "pri": 4,
@@ -354,6 +373,16 @@
    "pri": 4,
    "region": "Europe",
    "date": "2026-12-03",
+   "title": "KNDS plans a EUR 300 m factory expansion in Munich",
+   "summary": "Leopard 2A8 maker KNDS Deutschland will spend about EUR 300 m expanding its Munich headquarters and factory by 2029. It expects more than 1,000 jobs, including over 200 in manufacturing. The plan adds production and test facilities to raise output for Germany and partners.",
+   "source": "Defence Industry Europe",
+   "url": "https://defence-industry.eu/leopard-2a8-maker-knds-plans-e300-million-munich-factory-expansion-to-boost-defence-production/",
+   "added": "2026-12-06"
+  },
+  {
+   "pri": 4,
+   "region": "Europe",
+   "date": "2026-12-03",
    "title": "Poland orders about 3,000 reconnaissance and training drones",
    "summary": "Poland signed four contracts worth about PLN 130 m (EUR 29 m) for around 3,000 dual-use reconnaissance and training drones. They include the first Polish military order for FlyFocus's Polaris drone, which passed military testing this summer.",
    "source": "Defence Industry Europe",
@@ -369,36 +398,6 @@
    "source": "Militarnyi",
    "url": "https://militarnyi.com/en/news/britain-private-companies-counter-russian-submarines/",
    "added": "2026-12-04"
-  },
-  {
-   "pri": 4,
-   "region": "Europe",
-   "date": "2026-12-03",
-   "title": "Harmattan AI opens a factory in Austin, Texas",
-   "summary": "The French maker of autonomous defence systems is opening a plant called DUNE Austin in a 100,000 sq ft site. It expects to add more than 300 jobs by the end of 2027. Some of its most advanced products will now be built in the US.",
-   "source": "Defence Industry Europe",
-   "url": "https://defence-industry.eu/french-defense-tech-company-harmattan-ai-expands-in-u-s-with-new-facility-in-austin-texas/",
-   "added": "2026-12-04"
-  },
-  {
-   "pri": 4,
-   "region": "Europe",
-   "date": "2026-12-02",
-   "title": "Nine EU countries apply for the last EUR 12.1 bn of SAFE loans",
-   "summary": "Greece, Denmark, Cyprus, Lithuania, Romania, Slovakia, Slovenia, Hungary and the Czech Republic applied for the remaining SAFE defence loans. About EUR 3.2 bn, a quarter of the total, is for cooperation with Ukraine, including joint projects and weapons transfers. The Commission will decide the allocation within two weeks.",
-   "source": "Militarnyi",
-   "url": "https://militarnyi.com/en/news/nearly-3-2-billion-for-ukraine-nine-eu-countries-request-12-1-billion-under-safe-programme/",
-   "added": "2026-12-04"
-  },
-  {
-   "pri": 4,
-   "region": "Europe",
-   "date": "2026-12-02",
-   "title": "Britain opens Homeland Joint Command against hybrid threats",
-   "summary": "The UK opened a command in Aldershot that puts homeland defence under one lead, with more than 19,000 people. It will protect bases and defence sites with counter-drone, cyber and surveillance capabilities and support protection of critical infrastructure. It follows MI5 briefings and an alert that Russia is targeting UK firms supplying Ukraine.",
-   "source": "Defence Industry Europe",
-   "url": "https://defence-industry.eu/united-kingdom-opens-homeland-joint-command-centre-to-lead-military-response-to-hybrid-threats-at-home/",
-   "added": "2026-12-03"
   }
  ],
  "press": [
@@ -787,19 +786,6 @@
  ],
  "calendar": [
   {
-   "id": "oslo-defsec-2026",
-   "title": "Oslo DefSec Industry Forum",
-   "start": "2026-10-21",
-   "end": "2026-10-21",
-   "approx": false,
-   "city": "Oslo",
-   "country": "Norway",
-   "kind": "Conference",
-   "org": "TheFactory",
-   "tldr": "Norway's defence-innovation debate in one morning. Our notes are below.",
-   "url": "#event-oslo-defsec"
-  },
-  {
    "id": "open-arms-fest-oslo",
    "title": "Open Arms Fest 2026",
    "start": "2026-10-29",
@@ -1157,6 +1143,18 @@
    "tldr": "First call expected early 2027 with a four-month award. Prepare a project that reaches users in 1–3 years.",
    "url": "https://defence-industry-space.ec.europa.eu/eu-defence-industry/programme-agile-and-rapid-defence-innovation_en",
    "added": "2026-12-01"
+  },
+  {
+   "id": "bravetech-eu-deftech-forges",
+   "title": "BraveTech EU DefTech Forges (new cycle)",
+   "funder": "BraveTech EU (EU, Brave1, EDA)",
+   "status": "open",
+   "deadline": "2027-01-10",
+   "amount": "EUR 120,000 per winning team, more in later phases",
+   "who": "Defence and dual-use developers from the EU, Norway and Ukraine",
+   "tldr": "Hands-on testing with soldiers in Italy and Ukraine. Apply by 10 January if you work on C-UAS, GNSS-denied nav, sensors or swarms.",
+   "url": "https://mod.gov.ua/en/news/bravetech-eu-deftech-forges-applications",
+   "added": "2026-12-06"
   },
   {
    "id": "fr-iou",
@@ -3223,6 +3221,16 @@
    "what": "Polish maker of the one-person Polaris reconnaissance drone, now ordered by the Polish Armed Forces.",
    "url": "https://defence-industry.eu/polish-drone-maker-flyfocus-signs-first-deal-to-supply-polaris-drones-to-the-polish-armed-forces/",
    "added": "2026-12-05"
+  },
+  {
+   "name": "Einride",
+   "country": "Sweden",
+   "region": "Nordics",
+   "segment": "Land systems & robotics",
+   "type": "Scale-up",
+   "what": "Swedish autonomous trucking company now applying its driverless software to tracked vehicles for defence logistics.",
+   "url": "https://nordicdefencewatch.com/news/production/article19895810.ece",
+   "added": "2026-12-06"
   }
  ]
 }
