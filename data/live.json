@@ -1,10 +1,10 @@
 {
- "updatedAt": "2026-12-06T09:13:20+01:00",
+ "updatedAt": "2026-12-07T10:17:34+01:00",
  "situation": [
   {
    "region": "Norway",
    "level": "elevated",
-   "text": "The government has sent Parliament a law that lets the state set conditions on sharing and exporting critical defence technology. Kongsberg reports more strangers and security incidents around its factories, and Russia is expanding bases in the Murmansk region near the border. Norway and Britain agreed this week to work more closely against Russian submarines in the High North.",
+   "text": "The government has sent Parliament a law that lets the state set conditions on sharing and exporting critical defence technology, and the ministry admits the long-term defence plan is too small. Kongsberg reports more strangers and security incidents around its factories, while Russia expands bases in the Murmansk region. Norway and Britain have agreed to work more closely against Russian submarines in the High North.",
    "sources": [
     {
      "label": "Forsvarsdepartementet",
@@ -15,65 +15,65 @@
      "url": "https://www.forsvaretsforum.no/digital-sikkerhet-digital-spionasje-hybride-angrep/kongsberg-gruppen-har-registrert-mer-uonsket-aktivitet-rundt-fabrikkene/535945"
     },
     {
-     "label": "Defence Industry Europe",
-     "url": "https://defence-industry.eu/britain-and-norway-deepen-defence-and-industrial-ties-to-counter-russian-submarines-in-the-high-north/"
+     "label": "Nordic Defence Watch",
+     "url": "https://nordicdefencewatch.com/news/policy/article19892675.ece"
     }
    ]
   },
   {
    "region": "The Nordics",
    "level": "elevated",
-   "text": "Russia is expanding five military sites near the Finnish and Norwegian borders. Estonia's foreign minister says NATO would close the Baltic Sea and the Gulf of Finland to Russian ships if Russia attacks an ally. NATO's Swedish-led force in Finland is practising fast reinforcement of northern Finland in exercise Lapland Steel 26.",
+   "text": "Russia is expanding five military sites near the Finnish and Norwegian borders. NATO's Swedish-led land force has practised fast reinforcement of northern Finland, the first time the unit crossed into Finland under NATO command. Nordic defence industry is growing fast, with joint purchases such as a SEK 4 bn camouflage deal.",
    "sources": [
     {
      "label": "Militarnyi",
      "url": "https://militarnyi.com/en/news/russia-expands-five-military-facilities-finland-norway/"
     },
     {
-     "label": "Militarnyi",
-     "url": "https://militarnyi.com/en/news/nato-blockade-baltic-sea-in-event-of-russian-attack/"
+     "label": "High North News",
+     "url": "https://en.highnorthnews.com/politics/natos-new-arctic-land-force-practised-rapid-reinforcement-of-northern-finland/1127133"
     },
     {
-     "label": "Forsvarets forum",
-     "url": "https://www.forsvaretsforum.no/finland-nato-nordomradene/nato-styrke-over-pa-rask-forsterkning-av-nord-finland/535807"
+     "label": "Nordic Defence Watch",
+     "url": "https://nordicdefencewatch.com/news/financials/article19896382.ece"
     }
    ]
   },
   {
    "region": "Ukraine",
    "level": "war",
-   "text": "Russia fired 25 Kh-101 cruise missiles, ballistic missiles and 123 drones overnight into 5 December, hitting Kaniv and closing the road over the Dnipro dam. Ukraine struck the bases of Russia's elite Rubicon drone unit in Berdiansk and damaged an explosives plant in Dzerzhinsk. A local ceasefire lets crews repair the Zaporizhzhia nuclear plant's last power line.",
+   "text": "Russia keeps up heavy drone and missile attacks on energy and rail, killing 13 people in one day this weekend. Ukraine's commander-in-chief says intercepted plans show Russia aims to block Western aid and pressure Europe until April 2027, and Ukraine is setting up a permanent command for deep strikes. European allies have outlined a framework for peace talks, but Russia has not agreed to it.",
    "sources": [
     {
-     "label": "Militarnyi",
-     "url": "https://militarnyi.com/en/news/russia-attack-kaniv-cruise-and-ballistic-missiles-dam-traffic-blocked/"
+     "label": "Kyiv Independent",
+     "url": "https://kyivindependent.com/russian-attacks-kill-13-and-injure-62-over-past-day-as-drones-target-crowd-near-christmas-tree/"
     },
     {
-     "label": "Militarnyi",
-     "url": "https://militarnyi.com/en/news/russian-rubicon-bases-struck-berdiansk-command-post-drone-depot/"
+     "label": "Defense Express",
+     "url": "https://en.defence-ua.com/news/ukrainian_cinc_drapatiy_reveals_russias_plans_by_april_2027_shares_intelligence_details_on_attacks_against_ukraine-20669.html"
     },
     {
-     "label": "Militarnyi",
-     "url": "https://militarnyi.com/en/news/local-ceasefire-zaporizhzhia-nuclear-power-plant/"
+     "label": "Kyiv Independent",
+     "url": "https://kyivindependent.com/europe-outlines-framework-for-russia-peace-talks-develops-sanctions-snapback-mechanism-politico-reports/"
     }
    ]
   },
   {
    "region": "Europe",
    "level": "elevated",
-   "text": "Britain's MI6 chief says Russia has stepped up sabotage, assassination attempts, espionage and cyberattacks across Europe to weaken support for Ukraine. Poland has asked NATO for more air and missile defence on the eastern flank. Industry keeps expanding: Lockheed Martin and Rheinmetall are moving ahead with ATACMS production in Germany.",
+   "text": "Britain's MI6 chief says Russia has stepped up sabotage, assassination attempts, espionage and cyberattacks across Europe. The EU has made its first SAFE defence loan payment, EUR 2.3 bn to France. SIPRI says European arms makers grew revenue 13% in 2025, faster than US firms.",
    "sources": [
     {
      "label": "Defence Industry Europe",
      "url": "https://defence-industry.eu/mi6-chief-warns-of-russian-sabotage-and-espionage-aimed-at-weakening-europes-support-for-ukraine/"
     },
     {
-     "label": "Militarnyi",
-     "url": "https://militarnyi.com/en/news/poland-asks-nato-to-strengthen-alliance-s-eastern-flank/"
+     "label": "Defence Industry Europe",
+     "url": "https://defence-industry.eu/eu-pays-france-e2-3-billion-in-first-instalment-of-e15-billion-safe-defence-loan-allocation/"
     },
     {
-     "label": "Defence Industry Europe",
-     "url": "https://defence-industry.eu/lockheed-martin-says-atacms-tactical-missile-production-in-europe-with-rheinmetall-is-moving-forward/"
+     "label": "Defense News",
+     "url": "https://www.defensenews.com/industry/2026/12/06/global-arms-industry-revenue-climbs-to-record-in-2025-sipri-reports/"
     }
    ]
   }
@@ -132,6 +132,16 @@
   {
    "pri": 1,
    "region": "Norway",
+   "date": "2026-12-04",
+   "title": "Ministry admits the NOK 1,920 bn long-term defence plan is far too little",
+   "summary": "Nordic Defence Watch reports that the Ministry of Defence admits the NOK 1,920 bn long-term defence plan is far too little. The full article is behind a paywall.",
+   "source": "Nordic Defence Watch",
+   "url": "https://nordicdefencewatch.com/news/policy/article19892675.ece",
+   "added": "2026-12-07"
+  },
+  {
+   "pri": 1,
+   "region": "Norway",
    "date": "2026-12-03",
    "title": "Norway and the UK launch six defence programmes and Norway picks AW101 helicopters",
    "summary": "Meeting on Shetland a year after the Lunna House agreement, the two defence ministers launched six joint programmes: frigate life-cycle support, hybrid naval defence, space, military communications, research and innovation, and air defence. The UK commits to lasting Norwegian industry roles in Type 26 maintenance and upgrades and in its undersea capabilities under the Atlantic Bastion concept, with UK-funded work with Norwegian firms expected to start in the first half of 2027. The two countries will also work towards a joint research and innovation centre. Norway will buy British AW101 anti-submarine helicopters for its new frigates, subject to contract talks.",
@@ -150,14 +160,14 @@
    "added": "2026-12-04"
   },
   {
-   "pri": 1,
-   "region": "Norway",
-   "date": "2026-12-02",
-   "title": "FMA: no quota for Norwegian workers on the new naval vessels",
-   "summary": "Five days before the 7 December deadline for yards bidding on Norway's standardised vessels, FMA says the workforce nationality requirement does not mean a fixed share of Norwegian citizens. Yards must instead show they can staff the contract in crisis and war if foreign workers become unavailable. FMA will check whether key staff and critical skills depend heavily on such workers.",
+   "pri": 2,
+   "region": "Nordics",
+   "date": "2026-12-07",
+   "title": "Nordic arms makers outpace the global industry with 26% revenue growth",
+   "summary": "Nordic Defence Watch reports that Nordic arms makers grew revenue by 26%, faster than the global defence industry. The report comes as SIPRI publishes its ranking of the world's 100 largest arms companies. The full article is behind a paywall.",
    "source": "Nordic Defence Watch",
-   "url": "https://nordicdefencewatch.com/news/production/article19887655.ece",
-   "added": "2026-12-03"
+   "url": "https://nordicdefencewatch.com/news/financials/article19901180.ece",
+   "added": "2026-12-07"
   },
   {
    "pri": 2,
@@ -230,14 +240,44 @@
    "added": "2026-12-04"
   },
   {
-   "pri": 2,
-   "region": "Denmark",
-   "date": "2026-12-03",
-   "title": "Denmark signs nuclear deterrence declaration with France",
-   "summary": "Prime Minister Mette Frederiksen met President Macron in Paris to sign a declaration of intent on strategic cooperation on nuclear deterrence. She pointed to Russian sabotage, cyber attacks and assassination plots in Europe, including on Danish soil. Denmark says the deal complements NATO's nuclear mission.",
-   "source": "Forsvarets forum",
-   "url": "https://www.forsvaretsforum.no/atomsikkerhet-atomvapen-atomvapensamtaler/danmark-undertegner-atomavtale-med-frankrike/535764",
-   "added": "2026-12-04"
+   "pri": 3,
+   "region": "Ukraine",
+   "date": "2026-12-07",
+   "title": "Intercepted Russian plans run to April 2027 and target aid to Ukraine",
+   "summary": "Ukraine's commander-in-chief Mykhailo Drapatyi says Russia will not make significant territorial gains by the end of 2026 and is shifting to strikes on the rear and critical infrastructure. An intercepted document sets a timeline to April 2027. He named three Russian aims: blocking Western military aid, hybrid pressure on European countries and breaking civilian will.",
+   "source": "Defense Express",
+   "url": "https://en.defence-ua.com/news/ukrainian_cinc_drapatiy_reveals_russias_plans_by_april_2027_shares_intelligence_details_on_attacks_against_ukraine-20669.html",
+   "added": "2026-12-07"
+  },
+  {
+   "pri": 3,
+   "region": "Ukraine",
+   "date": "2026-12-07",
+   "title": "Europe outlines a framework for peace talks with Russia",
+   "summary": "Politico reports that Ukraine's European allies agreed a negotiating format with working groups on territory, ceasefire monitoring, security guarantees and European security. Sanctions relief would be gradual, and the EU is developing a snapback mechanism. Russia has not agreed to the format and no date is set for the next round.",
+   "source": "Kyiv Independent",
+   "url": "https://kyivindependent.com/europe-outlines-framework-for-russia-peace-talks-develops-sanctions-snapback-mechanism-politico-reports/",
+   "added": "2026-12-07"
+  },
+  {
+   "pri": 3,
+   "region": "Ukraine",
+   "date": "2026-12-06",
+   "title": "Ukraine sets up a permanent command for long-range strikes",
+   "summary": "Drapatyi says a new Long-Range Effects Command will be a permanent staff body that plans and carries out deep strikes into Russia, replacing a temporary joint centre. The Unmanned Systems Forces keep their units, but more mid- and deep-strike units may be formed. A bill defining the command's powers went to the Rada on 30 November.",
+   "source": "Militarnyi",
+   "url": "https://militarnyi.com/en/news/ukraine-s-long-range-effects-command-to-systematize-deep-strikes-into-russia-without-affecting-unmanned-systems-forces/",
+   "added": "2026-12-07"
+  },
+  {
+   "pri": 3,
+   "region": "Ukraine",
+   "date": "2026-12-06",
+   "title": "Ukraine now shoots down about 80% of Russia's jet-powered drones",
+   "summary": "Drapatyi told reporters that about 80% of Russia's jet-powered Shahed drones are now shot down, and called the rest a serious problem for air defence. Over the past day Russia launched 127 drones, 54 of them jet-powered, and its attacks killed 13 people.",
+   "source": "Kyiv Independent",
+   "url": "https://kyivindependent.com/ukraine-now-shooting-down-80-of-russias-jet-powered-drones-drapatyi-says/",
+   "added": "2026-12-07"
   },
   {
    "pri": 3,
@@ -280,44 +320,34 @@
    "added": "2026-12-05"
   },
   {
-   "pri": 3,
-   "region": "Ukraine",
-   "date": "2026-12-04",
-   "title": "EU pays Ukraine EUR 1.8 bn for air defence",
-   "summary": "Ukraine has received a EUR 1.8 bn tranche of the EU's Ukraine Support Loan, earmarked for air defence. Total defence funding under the loan has reached EUR 19.8 bn. Kyiv expects the full EUR 28.3 bn for 2026 by year end.",
-   "source": "Militarnyi",
-   "url": "https://militarnyi.com/en/news/ukraine-1-8-billion-tranche-eu-strengthening-air-defense/",
-   "added": "2026-12-05"
+   "pri": 4,
+   "region": "Europe",
+   "date": "2026-12-06",
+   "title": "SIPRI: arms company revenue hit a record USD 766 bn in 2025",
+   "summary": "SIPRI says the world's 100 largest arms makers took in a record USD 766 bn in 2025, up 7.7%. European companies in the list grew 13% to USD 182 bn, faster than US companies at 3.6%. Anduril and Palantir grew the fastest.",
+   "source": "Defense News",
+   "url": "https://www.defensenews.com/industry/2026/12/06/global-arms-industry-revenue-climbs-to-record-in-2025-sipri-reports/",
+   "added": "2026-12-07"
   },
   {
-   "pri": 3,
-   "region": "Ukraine",
-   "date": "2026-12-04",
-   "title": "Ukraine retakes 16 settlements in the Oleksandrivka sector",
-   "summary": "Ukrainian air assault brigades and army corps retook 16 settlements in the second phase of Operation Whale, according to the Air Assault Forces and DeepState. It is one of the larger Ukrainian gains this year.",
-   "source": "Militarnyi",
-   "url": "https://militarnyi.com/en/news/operation-whale-ukraine-liberated-16-settlements-oleksandrivka/",
-   "added": "2026-12-05"
+   "pri": 4,
+   "region": "Europe",
+   "date": "2026-12-06",
+   "title": "EU pays France the first EUR 2.3 bn of its SAFE defence loans",
+   "summary": "The EU paid France EUR 2.3 bn on 4 December, the first payment from its EUR 15 bn SAFE allocation. Further payments are tied to milestones. SAFE offers up to EUR 150 bn in loans, mainly for joint purchases of European-made equipment.",
+   "source": "Defence Industry Europe",
+   "url": "https://defence-industry.eu/eu-pays-france-e2-3-billion-in-first-instalment-of-e15-billion-safe-defence-loan-allocation/",
+   "added": "2026-12-07"
   },
   {
-   "pri": 3,
-   "region": "Ukraine",
-   "date": "2026-12-03",
-   "title": "BraveTech EU opens a new DefTech Forges cycle, also for Norwegian teams",
-   "summary": "BraveTech EU has opened applications for new DefTech Forges challenges for defence and dual-use developers from Ukraine, EU countries and Norway. Topics are protection against FPV drones, navigation and comms under jamming, autonomous ground sensors, interceptors for jet-powered Shaheds, and autonomous strike drones and swarms. Teams can win EUR 120,000 and move on to operational testing with the European Defence Agency. Testing is in Italy on 15–19 March 2027 and in Ukraine; the deadline is 10 January 2027.",
-   "source": "Ministry of Defence of Ukraine",
-   "url": "https://mod.gov.ua/en/news/bravetech-eu-deftech-forges-applications",
-   "added": "2026-12-06"
-  },
-  {
-   "pri": 3,
-   "region": "Ukraine",
-   "date": "2026-12-03",
-   "title": "Germany sends Ukraine IRIS-T SLM missiles from its own stocks",
-   "summary": "Defence Minister Boris Pistorius decided to transfer extra IRIS-T SLM missiles straight from Bundeswehr stockpiles, to be replaced in 2027. The reason is the rise in Russian drone and missile attacks on Ukrainian cities. Ukraine had asked for the missiles as fast as possible.",
-   "source": "Militarnyi",
-   "url": "https://militarnyi.com/en/news/germany-loan-ukraine-iris-t-slm-missiles-return-2027/",
-   "added": "2026-12-04"
+   "pri": 4,
+   "region": "Europe",
+   "date": "2026-12-06",
+   "title": "French Navy creates its first naval drone flotilla",
+   "summary": "The French Navy has set up its first flotilla of naval drones, called Atlantique, to strengthen mine countermeasures. It is a sign that European navies are moving uncrewed systems into regular units.",
+   "source": "Defence Industry Europe",
+   "url": "https://defence-industry.eu/french-navy-creates-its-first-naval-drone-flotilla-to-strengthen-mine-countermeasures-capabilities/",
+   "added": "2026-12-07"
   },
   {
    "pri": 4,
@@ -368,36 +398,6 @@
    "source": "Militarnyi",
    "url": "https://militarnyi.com/en/news/three-britons-to-stand-trial-for-attempted-break-in-at-sheffield-forgemasters-which-makes-artillery-barrel-blanks-for-ukraine/",
    "added": "2026-12-05"
-  },
-  {
-   "pri": 4,
-   "region": "Europe",
-   "date": "2026-12-03",
-   "title": "KNDS plans a EUR 300 m factory expansion in Munich",
-   "summary": "Leopard 2A8 maker KNDS Deutschland will spend about EUR 300 m expanding its Munich headquarters and factory by 2029. It expects more than 1,000 jobs, including over 200 in manufacturing. The plan adds production and test facilities to raise output for Germany and partners.",
-   "source": "Defence Industry Europe",
-   "url": "https://defence-industry.eu/leopard-2a8-maker-knds-plans-e300-million-munich-factory-expansion-to-boost-defence-production/",
-   "added": "2026-12-06"
-  },
-  {
-   "pri": 4,
-   "region": "Europe",
-   "date": "2026-12-03",
-   "title": "Poland orders about 3,000 reconnaissance and training drones",
-   "summary": "Poland signed four contracts worth about PLN 130 m (EUR 29 m) for around 3,000 dual-use reconnaissance and training drones. They include the first Polish military order for FlyFocus's Polaris drone, which passed military testing this summer.",
-   "source": "Defence Industry Europe",
-   "url": "https://defence-industry.eu/polish-drone-maker-flyfocus-signs-first-deal-to-supply-polaris-drones-to-the-polish-armed-forces/",
-   "added": "2026-12-05"
-  },
-  {
-   "pri": 4,
-   "region": "Europe",
-   "date": "2026-12-03",
-   "title": "UK will pay private companies to track Russian submarines",
-   "summary": "Under the Atlantic Net programme in the new UK defence finance and investment strategy, commercial firms will own and operate underwater surveillance equipment and sell the service to the Royal Navy. The model is called COCONO: contractor owned, contractor operated, naval oversight. Command stays with the Navy and the data goes to the military.",
-   "source": "Militarnyi",
-   "url": "https://militarnyi.com/en/news/britain-private-companies-counter-russian-submarines/",
-   "added": "2026-12-04"
   }
  ],
  "press": [
@@ -2708,7 +2708,7 @@
    "region": "NATO",
    "segment": "Missiles & munitions",
    "type": "Scale-up",
-   "what": "Maker of the Anthem strike missile; Denmark is launch customer and it is building a European supply chain for production in Germany.",
+   "what": "US maker of the Anthem strike missile; it raised USD 500 m at a USD 4 bn valuation to build 10,000 missiles a year, with Denmark as launch customer.",
    "url": "https://nordicdefencewatch.com/news/production/article19824063.ece",
    "added": "2026-11-15"
   },
