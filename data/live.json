@@ -1,84 +1,124 @@
 {
- "updatedAt": "2026-12-08T09:04:30+01:00",
+ "updatedAt": "2026-12-09T08:54:06+01:00",
  "situation": [
   {
    "region": "Norway",
    "level": "elevated",
-   "text": "Russia is expanding military sites close to Norway, including one on the Kola Peninsula 16 km from the border. Kongsberg has won a NOK 1.17 bn order to make Naval Strike Missiles in Australia, and FMA has eased financial requirements so more Norwegian yards can bid on the new standard vessels. A bill to protect critical defence technology is now before Parliament.",
+   "text": "The government will turn Andøya into a larger national site for space launch and missile testing, with a state zoning plan and a new launch pad in the 2027 budget. A new strategy with 18 measures aims to bring more tech skills into Forsvaret from civilian companies and universities. Russia keeps expanding military sites near the Norwegian and Finnish borders.",
    "sources": [
+    {
+     "label": "Regjeringen",
+     "url": "https://www.regjeringen.no/no/aktuelt/planarbeidet-for-andoya-spaceport-gjennomfores-som-statlig-reguleringsplan/id3196228/"
+    },
+    {
+     "label": "Regjeringen",
+     "url": "https://www.regjeringen.no/no/aktuelt/ny-strategi-for-teknologikompetanse-i-forsvarssektoren/id3196062/"
+    },
     {
      "label": "High North News",
      "url": "https://en.highnorthnews.com/notice/1127234"
-    },
-    {
-     "label": "Nordic Defence Watch",
-     "url": "https://nordicdefencewatch.com/news/financials/article19901260.ece"
-    },
-    {
-     "label": "FMA",
-     "url": "https://www.fma.no/aktuelt-og-media/2026/standardiserte-fartoy-og-fmas-krav-til-okonomisk-kapasitet"
     }
    ]
   },
   {
    "region": "The Nordics",
    "level": "elevated",
-   "text": "Sweden's new government says Ukraine support and its defence build-up continue as planned. Denmark has put DKK 524 m into defence research centres for quantum navigation and battlefield trauma care. Nordic founders say procurement is still too slow and too risk-averse for startups.",
+   "text": "Sweden has sent Patriot to Poland to guard the Rzeszow hub that feeds aid to Ukraine, its first operation with the system. Denmark is putting drones and counter-drone systems ahead of more tanks after studying Ukraine. Finland is finalising a EUR 341 m Ukraine package that includes new orders from Finnish industry.",
    "sources": [
     {
-     "label": "Breaking Defense",
-     "url": "https://breakingdefense.com/2026/12/new-swedish-cabinet-sticking-to-ukraine-support-own-military-expansion-official/"
+     "label": "Kyiv Independent",
+     "url": "https://kyivindependent.com/sweden-deploys-patriot-system-to-poland-to-protect-ukrainian-logistics-hub/"
     },
     {
      "label": "Nordic Defence Watch",
-     "url": "https://nordicdefencewatch.com/news/financials/article19902359.ece"
+     "url": "https://nordicdefencewatch.com/news/policy/article19907755.ece"
     },
     {
      "label": "Nordic Defence Watch",
-     "url": "https://nordicdefencewatch.com/news/production/article19892645.ece"
+     "url": "https://nordicdefencewatch.com/news/policy/article19906276.ece"
     }
    ]
   },
   {
    "region": "Ukraine",
    "level": "war",
-   "text": "Russia made about 150 attacks on Ukraine's energy system last week, causing power cuts in several regions. Britain will send new Storm Shadow missiles from January and the Netherlands gives EUR 350 m, mainly for air defence. A draft Pentagon memo would stop all US aid, including intelligence, if the US government shuts down.",
+   "text": "Russia keeps up drone and missile attacks on Ukraine's cities and energy grid. Ukraine says an AI-guided interceptor drone has shot down a jet-powered Geran-5 head-on, a step towards cheap autonomous air defence. US aid is at risk after President Trump threatened to suspend it if the government shuts down on 11 December.",
    "sources": [
     {
      "label": "Kyiv Independent",
+     "url": "https://kyivindependent.com/ai-guided-drone-takes-down-geran-5-head-on-ukraine-says/"
+    },
+    {
+     "label": "Kyiv Independent",
+     "url": "https://kyivindependent.com/christmas-gift-for-putin-republican-senator-slams-trumps-threat-to-cut-ukraine-aid-withdraw-us-troops/"
+    },
+    {
+     "label": "Kyiv Independent",
      "url": "https://kyivindependent.com/russia-launched-150-attacks-on-ukraines-energy-infrastructure-last-week-energy-ministry-says/"
-    },
-    {
-     "label": "Kyiv Independent",
-     "url": "https://kyivindependent.com/uk-to-supply-ukraine-with-new-storm-shadow-missiles-from-january-burnham-says/"
-    },
-    {
-     "label": "Kyiv Independent",
-     "url": "https://kyivindependent.com/hegseth-weighs-halting-ukraine-aid-intelligence-sharing-amid-us-shutdown-threat-wsj-reports/"
     }
    ]
   },
   {
    "region": "Europe",
    "level": "elevated",
-   "text": "A senior US commander says Russia's hybrid attacks are a deliberate campaign to split NATO and calls for a joint response. Germany's intelligence service will give Ukraine targets inside Russia from January. NATO's procurement agency has signed a framework deal for Quantum Systems' Twister drones.",
+   "text": "President Trump has threatened to pull US troops out of Europe if the US government shuts down, which would hit NATO's defence plans. Estonia's defence minister warns Europe could hold out against Russian mass drone attacks for only a week and needs far cheaper interceptors. US commanders describe Russia's hybrid attacks as a deliberate campaign to split NATO.",
    "sources": [
+    {
+     "label": "Kyiv Independent",
+     "url": "https://kyivindependent.com/christmas-gift-for-putin-republican-senator-slams-trumps-threat-to-cut-ukraine-aid-withdraw-us-troops/"
+    },
+    {
+     "label": "Kyiv Independent",
+     "url": "https://kyivindependent.com/europe-could-withstand-russian-air-attacks-on-scale-seen-in-ukraine-for-only-one-week-estonian-defense-minister-warns/"
+    },
     {
      "label": "Breaking Defense",
      "url": "https://breakingdefense.com/2026/12/eucom-commander-hybrid-attacks-require-unified-response-from-nato-allies/"
-    },
-    {
-     "label": "Militarnyi",
-     "url": "https://militarnyi.com/en/news/germany-ukraine-russian-military-targets-bnd/"
-    },
-    {
-     "label": "Militarnyi",
-     "url": "https://militarnyi.com/en/news/quantum-systems-nato-twister-drone-purchase/"
     }
    ]
   }
  ],
  "news": [
+  {
+   "pri": 1,
+   "region": "Norway",
+   "date": "2026-12-09",
+   "title": "Andøya Spaceport gets a state zoning plan",
+   "summary": "The government will run the zoning plan for Andøya Spaceport as a state plan, with Forsvarsbygg drawing it up. The plan is to make room for a new launch pad funded in the 2027 budget. The defence minister says there is a growing need to test missile systems from Andøya and the sea outside, and a concept study on spaceport, missile testing and naval exercises is due in spring 2027.",
+   "source": "Regjeringen",
+   "url": "https://www.regjeringen.no/no/aktuelt/planarbeidet-for-andoya-spaceport-gjennomfores-som-statlig-reguleringsplan/id3196228/",
+   "added": "2026-12-09"
+  },
+  {
+   "pri": 1,
+   "region": "Norway",
+   "date": "2026-12-08",
+   "title": "New strategy to bring more tech skills into the defence sector",
+   "summary": "The defence and education ministries have launched a strategy with 18 measures to give the Armed Forces better access to technology skills. It covers building skills in-house, buying them from outside the sector, and borrowing or sharing them with civilian companies and universities.",
+   "source": "Regjeringen",
+   "url": "https://www.regjeringen.no/no/aktuelt/ny-strategi-for-teknologikompetanse-i-forsvarssektoren/id3196062/",
+   "added": "2026-12-09"
+  },
+  {
+   "pri": 1,
+   "region": "Norway",
+   "date": "2026-12-08",
+   "title": "Swedish investor Nalka buys 38% of Norwegian body armour maker NFM",
+   "summary": "Nalka has taken a 38% stake in NFM, the Norwegian protective equipment group. NFM expects revenue above EUR 350 m this year and will use the money for more acquisitions.",
+   "source": "Nordic Defence Watch",
+   "url": "https://nordicdefencewatch.com/news/financials/article19906522.ece",
+   "added": "2026-12-09"
+  },
+  {
+   "pri": 1,
+   "region": "Norway",
+   "date": "2026-12-08",
+   "title": "Kitron expects defence sales to more than quadruple by 2030",
+   "summary": "The Norwegian contract manufacturer expects its defence revenue to grow more than fourfold from 2025 to 2030. It says European spending on new warships could come on top of that.",
+   "source": "Nordic Defence Watch",
+   "url": "https://nordicdefencewatch.com/news/financials/article19905852.ece",
+   "added": "2026-12-09"
+  },
   {
    "pri": 1,
    "region": "Norway",
@@ -120,44 +160,64 @@
    "added": "2026-12-05"
   },
   {
-   "pri": 1,
-   "region": "Norway",
-   "date": "2026-12-04",
-   "title": "Kongsberg reports more suspicious activity around its factories",
-   "summary": "Kongsberg Gruppen says digital and physical security incidents have risen since 2022, with a further increase this year. Strangers have been seen outside its sites and left quickly when asked who they were. The company has tightened security, trains staff to report unusual activity and uses guards around its CEO.",
-   "source": "Forsvarets forum",
-   "url": "https://www.forsvaretsforum.no/digital-sikkerhet-digital-spionasje-hybride-angrep/kongsberg-gruppen-har-registrert-mer-uonsket-aktivitet-rundt-fabrikkene/535945",
-   "added": "2026-12-05"
-  },
-  {
-   "pri": 1,
-   "region": "Norway",
-   "date": "2026-12-04",
-   "title": "Oslo hosts allied summit on security in space",
-   "summary": "Defence leaders from ten allied and partner countries met in Oslo this week for the annual Combined Space Operations (CSpO) Principals' Board, the first time Norway has hosted it. Norway used the meeting to push the importance of the High North. The intelligence chief says more states are developing weapons that can hit satellites and that Norway must build space capacity nationally and with allies.",
-   "source": "Forsvarsdepartementet",
-   "url": "https://www.regjeringen.no/no/aktuelt/samlet-i-oslo-til-toppmote-om-sikkerheten-i-verdensrommet/id3195664/",
-   "added": "2026-12-05"
-  },
-  {
-   "pri": 1,
-   "region": "Norway",
-   "date": "2026-12-04",
-   "title": "FMA seeks suppliers of small patrol boats for river operations",
-   "summary": "Forsvarsmateriell has opened a prequalification for small patrol boats meant for river operations. The estimated value is NOK 95 m and the deadline to apply is 12 January 2027. The notice is published in the EEA, so foreign yards can compete.",
-   "source": "Doffin",
-   "url": "https://www.doffin.no/notices/2026-118790",
-   "added": "2026-12-04"
-  },
-  {
-   "pri": 1,
-   "region": "Norway",
-   "date": "2026-12-04",
-   "title": "Ministry admits the NOK 1,920 bn long-term defence plan is far too little",
-   "summary": "Nordic Defence Watch reports that the Ministry of Defence admits the NOK 1,920 bn long-term defence plan is far too little. The full article is behind a paywall.",
+   "pri": 2,
+   "region": "Denmark",
+   "date": "2026-12-09",
+   "title": "Danish companies form an alliance to get into defence supply chains",
+   "summary": "A new foundation chaired by former minister Karsten Lauritzen will help Danish firms win work from foreign defence suppliers. Those suppliers owe Danish industry more than DKK 30 bn in industrial cooperation.",
    "source": "Nordic Defence Watch",
-   "url": "https://nordicdefencewatch.com/news/policy/article19892675.ece",
-   "added": "2026-12-07"
+   "url": "https://nordicdefencewatch.com/news/policy/article19909036.ece",
+   "added": "2026-12-09"
+  },
+  {
+   "pri": 2,
+   "region": "Denmark",
+   "date": "2026-12-08",
+   "title": "Denmark puts drones ahead of more tanks after Ukraine review",
+   "summary": "Denmark's heavy brigade will get air and ground drones and counter-drone systems. The navy is buying Orca naval drones as a first step towards a hybrid fleet.",
+   "source": "Nordic Defence Watch",
+   "url": "https://nordicdefencewatch.com/news/policy/article19907755.ece",
+   "added": "2026-12-09"
+  },
+  {
+   "pri": 2,
+   "region": "Denmark",
+   "date": "2026-12-08",
+   "title": "Danish Defence cancels warfare software tender and hands it to a new AI centre",
+   "summary": "The expected contract, which Systematic, Terma and Netcompany were in line for, is cancelled. Danish Defence will instead build the software in-house with AI-driven development.",
+   "source": "Nordic Defence Watch",
+   "url": "https://nordicdefencewatch.com/news/policy/article19905328.ece",
+   "added": "2026-12-09"
+  },
+  {
+   "pri": 2,
+   "region": "Finland",
+   "date": "2026-12-08",
+   "title": "Finland's EUR 341 m Ukraine package includes new orders from Finnish industry",
+   "summary": "Finland's 36th aid package to Ukraine mixes army stocks with new orders from Finnish suppliers, including air defence. Total Finnish deliveries now reach EUR 4.2 bn.",
+   "source": "Nordic Defence Watch",
+   "url": "https://nordicdefencewatch.com/news/policy/article19906276.ece",
+   "added": "2026-12-09"
+  },
+  {
+   "pri": 2,
+   "region": "Sweden",
+   "date": "2026-12-08",
+   "title": "Sweden deploys Patriot to Poland to guard the Ukraine aid hub",
+   "summary": "Swedish troops with Patriot have taken over air defence of the logistics hub in Rzeszow from the Netherlands. It is Sweden's first international operation with Patriot.",
+   "source": "Kyiv Independent",
+   "url": "https://kyivindependent.com/sweden-deploys-patriot-system-to-poland-to-protect-ukrainian-logistics-hub/",
+   "added": "2026-12-09"
+  },
+  {
+   "pri": 2,
+   "region": "Sweden",
+   "date": "2026-12-08",
+   "title": "Saab teams up with Ukraine's Noctis on counter-drone technology",
+   "summary": "The agreement covers the Noctis Zirka interceptor drone and draws on Ukraine's experience against mass drone attacks.",
+   "source": "Nordic Defence Watch",
+   "url": "https://nordicdefencewatch.com/news/drones/article19905277.ece",
+   "added": "2026-12-09"
   },
   {
    "pri": 2,
@@ -180,64 +240,24 @@
    "added": "2026-12-08"
   },
   {
-   "pri": 2,
-   "region": "Denmark",
-   "date": "2026-12-07",
-   "title": "Innovation Fund Denmark commits DKK 524 m to defence technology",
-   "summary": "Innovation Fund Denmark puts most of DKK 524 m into two new centres, one for battlefield trauma care and one for quantum navigation. Six smaller projects share the rest.",
-   "source": "Nordic Defence Watch",
-   "url": "https://nordicdefencewatch.com/news/financials/article19902359.ece",
-   "added": "2026-12-08"
+   "pri": 3,
+   "region": "Ukraine",
+   "date": "2026-12-08",
+   "title": "AI-guided interceptor drone downs a jet-powered Geran-5 head-on",
+   "summary": "Ukraine says a Merops AS4 interceptor with guidance from Perennial Autonomy hit a Russian Geran-5 from the front. A head-on hit needs less speed than a chase but leaves too little time for a human to aim, so the guidance is autonomous.",
+   "source": "Kyiv Independent",
+   "url": "https://kyivindependent.com/ai-guided-drone-takes-down-geran-5-head-on-ukraine-says/",
+   "added": "2026-12-09"
   },
   {
-   "pri": 2,
-   "region": "Nordics",
-   "date": "2026-12-07",
-   "title": "Nordic defence startups say procurement is too slow and too risk-averse",
-   "summary": "Founders from Denmark and Sweden call for test-based procurement and faster routes to military units. Sweden's FMV says it is working on ways to bring in more innovation.",
-   "source": "Nordic Defence Watch",
-   "url": "https://nordicdefencewatch.com/news/production/article19892645.ece",
-   "added": "2026-12-08"
-  },
-  {
-   "pri": 2,
-   "region": "Sweden",
-   "date": "2026-12-07",
-   "title": "Sweden's new government keeps Ukraine support and defence build-up",
-   "summary": "Sweden has a new cabinet after 82 days of talks. Prime Minister Ulf Kristersson says support for Ukraine continues and the expansion of Sweden's defence goes ahead as planned, with Baltic Sea security a priority.",
-   "source": "Breaking Defense",
-   "url": "https://breakingdefense.com/2026/12/new-swedish-cabinet-sticking-to-ukraine-support-own-military-expansion-official/",
-   "added": "2026-12-08"
-  },
-  {
-   "pri": 2,
-   "region": "Denmark",
-   "date": "2026-12-04",
-   "title": "First 25 companies graduate from Defence Tech Denmark",
-   "summary": "The first 25 companies have finished the Danish defence tech accelerator Defence Tech Denmark. The programme is backed by DKK 200 m from three Danish funds. It aims to at least double the number of defence companies in Denmark within three years.",
-   "source": "Nordic Defence Watch",
-   "url": "https://nordicdefencewatch.com/news/production/article19897579.ece",
-   "added": "2026-12-06"
-  },
-  {
-   "pri": 2,
-   "region": "Sweden",
-   "date": "2026-12-04",
-   "title": "Einride software drives a tracked vehicle through Swedish snow",
-   "summary": "Swedish autonomous trucking company Einride and its partners say they have driven a tracked vehicle without a driver, which they call a world first. Einride is targeting defence logistics with the technology.",
-   "source": "Nordic Defence Watch",
-   "url": "https://nordicdefencewatch.com/news/production/article19895810.ece",
-   "added": "2026-12-06"
-  },
-  {
-   "pri": 2,
-   "region": "Nordics",
-   "date": "2026-12-04",
-   "title": "Estonia: NATO would close the Baltic Sea to Russia if attacked",
-   "summary": "Estonian Foreign Minister Margus Tsahkna says that if Russia attacks an EU or NATO country, the allies will close the Baltic Sea and the Gulf of Finland to Russian ships. He called the Baltic a lifeline for Russia, carrying more than 60% of its oil and gas exports and military cargo. Outside NATO waters, Russian traffic relies on a corridor only six nautical miles wide.",
-   "source": "Militarnyi",
-   "url": "https://militarnyi.com/en/news/nato-blockade-baltic-sea-in-event-of-russian-attack/",
-   "added": "2026-12-06"
+   "pri": 3,
+   "region": "Ukraine",
+   "date": "2026-12-08",
+   "title": "U-Force builds a multiplayer combat simulator for drone crews and commanders",
+   "summary": "The Kommandor simulator builds 3D terrain from satellite and drone imagery. It trains coordination between drone operators, infantry and electronic warfare teams against people or AI.",
+   "source": "Kyiv Independent",
+   "url": "https://kyivindependent.com/ukrainian-company-develops-multiplayer-combat-simulator-to-train-commanders-drone-operators/",
+   "added": "2026-12-09"
   },
   {
    "pri": 3,
@@ -300,24 +320,45 @@
    "added": "2026-12-08"
   },
   {
-   "pri": 3,
-   "region": "Ukraine",
-   "date": "2026-12-07",
-   "title": "TAF Industries launches a software-defined electronic warfare system",
-   "summary": "Ukrainian drone maker TAF Industries has opened an electronic warfare division and launched the Kvazar D system, built on software-defined radio. A first production line is running and the system is sold through Brave1 Market.",
-   "source": "Militarnyi",
-   "url": "https://militarnyi.com/en/news/taf-industries-unveils-new-kvazar-d-ew/",
-   "added": "2026-12-08"
+   "pri": 4,
+   "region": "Europe",
+   "date": "2026-12-08",
+   "title": "Trump threatens to pull US troops from Europe and stop Ukraine aid if the government shuts down",
+   "summary": "President Trump said on 7 December the US would withdraw troops from Europe and other regions and suspend foreign aid, including to Ukraine, if Democrats force a shutdown. Congress faces an 11 December funding deadline. Republican Senator Thom Tillis called the threat a gift to Putin.",
+   "source": "Kyiv Independent",
+   "url": "https://kyivindependent.com/christmas-gift-for-putin-republican-senator-slams-trumps-threat-to-cut-ukraine-aid-withdraw-us-troops/",
+   "added": "2026-12-09",
+   "breaking": true
   },
   {
-   "pri": 3,
-   "region": "Ukraine",
-   "date": "2026-12-06",
-   "title": "Ukraine sets up a permanent command for long-range strikes",
-   "summary": "Drapatyi says a new Long-Range Effects Command will be a permanent staff body that plans and carries out deep strikes into Russia, replacing a temporary joint centre. The Unmanned Systems Forces keep their units, but more mid- and deep-strike units may be formed. A bill defining the command's powers went to the Rada on 30 November.",
-   "source": "Militarnyi",
-   "url": "https://militarnyi.com/en/news/ukraine-s-long-range-effects-command-to-systematize-deep-strikes-into-russia-without-affecting-unmanned-systems-forces/",
-   "added": "2026-12-07"
+   "pri": 4,
+   "region": "Europe",
+   "date": "2026-12-08",
+   "title": "Estonia: Europe could hold out against Russian air attacks for only a week",
+   "summary": "Estonia's defence minister says Russia could launch 200 Shahed-type drones a day in a war. Europe relies on fighter jets firing missiles costing EUR 300,000–500,000 each, and he calls for cheaper counter-drone systems.",
+   "source": "Kyiv Independent",
+   "url": "https://kyivindependent.com/europe-could-withstand-russian-air-attacks-on-scale-seen-in-ukraine-for-only-one-week-estonian-defense-minister-warns/",
+   "added": "2026-12-09"
+  },
+  {
+   "pri": 4,
+   "region": "Europe",
+   "date": "2026-12-08",
+   "title": "NATO DIANA will fly its first space tech demos in 2027",
+   "summary": "The Silver Arrow I mission lets six companies test technology in orbit, led by Latvia's Deep Space Energy and including Sweden's BruhnBruhn Innovation. The first experiments go to the ISS in August 2027.",
+   "source": "Breaking Defense",
+   "url": "https://breakingdefense.com/2026/12/natos-diana-to-begin-first-on-orbit-space-technology-demos-in-2027/",
+   "added": "2026-12-09"
+  },
+  {
+   "pri": 4,
+   "region": "Europe",
+   "date": "2026-12-08",
+   "title": "Royal Navy ready to deploy robot submersibles against sea mines",
+   "summary": "The Royal Navy says its first autonomous system for destroying sea mines is ready to deploy worldwide, keeping sailors out of the minefield.",
+   "source": "Defence Industry Europe",
+   "url": "https://defence-industry.eu/royal-navy-ready-to-send-robot-submersibles-after-sea-mines-keeping-sailors-out-of-the-minefield/",
+   "added": "2026-12-09"
   },
   {
    "pri": 4,
@@ -358,49 +399,35 @@
    "source": "Defense News",
    "url": "https://www.defensenews.com/industry/2026/12/06/global-arms-industry-revenue-climbs-to-record-in-2025-sipri-reports/",
    "added": "2026-12-07"
-  },
-  {
-   "pri": 4,
-   "region": "Europe",
-   "date": "2026-12-06",
-   "title": "EU pays France the first EUR 2.3 bn of its SAFE defence loans",
-   "summary": "The EU paid France EUR 2.3 bn on 4 December, the first payment from its EUR 15 bn SAFE allocation. Further payments are tied to milestones. SAFE offers up to EUR 150 bn in loans, mainly for joint purchases of European-made equipment.",
-   "source": "Defence Industry Europe",
-   "url": "https://defence-industry.eu/eu-pays-france-e2-3-billion-in-first-instalment-of-e15-billion-safe-defence-loan-allocation/",
-   "added": "2026-12-07"
-  },
-  {
-   "pri": 4,
-   "region": "Europe",
-   "date": "2026-12-06",
-   "title": "French Navy creates its first naval drone flotilla",
-   "summary": "The French Navy has set up its first flotilla of naval drones, called Atlantique, to strengthen mine countermeasures. It is a sign that European navies are moving uncrewed systems into regular units.",
-   "source": "Defence Industry Europe",
-   "url": "https://defence-industry.eu/french-navy-creates-its-first-naval-drone-flotilla-to-strengthen-mine-countermeasures-capabilities/",
-   "added": "2026-12-07"
-  },
-  {
-   "pri": 4,
-   "region": "Europe",
-   "date": "2026-12-05",
-   "title": "MI6 chief warns of Russian sabotage and espionage in Europe",
-   "summary": "MI6 chief Blaise Metreweli said Russia has stepped up sabotage, assassination attempts, espionage and cyberattacks across Europe to weaken support for Ukraine. She said Russia is raising its disinformation budget and could use AI to tailor messages. She named secure supply chains, faster procurement, counter-drone, cyber and protection against disinformation as priorities.",
-   "source": "Defence Industry Europe",
-   "url": "https://defence-industry.eu/mi6-chief-warns-of-russian-sabotage-and-espionage-aimed-at-weakening-europes-support-for-ukraine/",
-   "added": "2026-12-06"
-  },
-  {
-   "pri": 4,
-   "region": "Europe",
-   "date": "2026-12-05",
-   "title": "Lockheed Martin and Rheinmetall move ahead on ATACMS production in Germany",
-   "summary": "Lockheed Martin says it is making progress with Rheinmetall on building ATACMS long-range missiles in Europe, the first time outside the US. The missiles would be made at Rheinmetall's Unterlüß plant. The two firms signed a memorandum of understanding in July toward a joint venture.",
-   "source": "Defence Industry Europe",
-   "url": "https://defence-industry.eu/lockheed-martin-says-atacms-tactical-missile-production-in-europe-with-rheinmetall-is-moving-forward/",
-   "added": "2026-12-06"
   }
  ],
  "press": [
+  {
+   "id": "fd-andoya-spaceport-state-plan",
+   "org": "FD",
+   "date": "2026-12-09",
+   "type": "Pressemelding",
+   "titleNo": "Planarbeidet for Andøya Spaceport gjennomføres som statlig reguleringsplan",
+   "title": "Andøya Spaceport zoning will be done as a state plan",
+   "summary": "The government has decided that zoning for Andøya Spaceport will be a state plan, with the Ministry of Local Government as planning authority and Forsvarsbygg drafting it. The plan will make room for a new launch pad, which the government funds in the 2027 budget. The defence minister points to the German Hansa agreement on launch, surveillance and satellite communications, and to a growing need to test missile systems from Andøya and the sea outside. The ministry has started a concept study on spaceport development, missile testing and naval exercises at Andøya, due in spring 2027.",
+   "startup": "Andøya is becoming a national test range for space launch and missiles. Inference: space, sensor and missile-test startups should follow the concept study and plan for test campaigns there.",
+   "tldr": "Andøya is being built out as a national space and missile test site.",
+   "url": "https://www.regjeringen.no/no/aktuelt/planarbeidet-for-andoya-spaceport-gjennomfores-som-statlig-reguleringsplan/id3196228/",
+   "added": "2026-12-09"
+  },
+  {
+   "id": "fd-tech-competence-strategy",
+   "org": "FD",
+   "date": "2026-12-08",
+   "type": "Nyhet",
+   "titleNo": "Ny strategi for teknologikompetanse i forsvarssektoren",
+   "title": "New strategy for technology skills in the defence sector",
+   "summary": "The defence and education ministries have launched a strategy for special skills needs in the defence sector, with 18 measures. The goal is for the Armed Forces to get the most capability out of new technology. The measures cover building skills, buying them outside the defence sector, borrowing or sharing them across sectors, and bridging today's skills to future needs. Civilian universities and industry are expected to play a bigger role.",
+   "startup": "The ministry openly says it must buy and borrow tech skills from civilian companies. Inference: startups can offer people and know-how, not only products, through partnerships with Forsvaret.",
+   "tldr": "Forsvaret will buy and borrow more tech skills from civilian companies.",
+   "url": "https://www.regjeringen.no/no/aktuelt/ny-strategi-for-teknologikompetanse-i-forsvarssektoren/id3196062/",
+   "added": "2026-12-09"
+  },
   {
    "id": "fma-standard-vessels-financial",
    "org": "FMA",
@@ -530,32 +557,6 @@
    "tldr": "Navy ship race stays Norwegian; pitch onboard tech to the bidding yards.",
    "url": "https://www.fma.no/aktuelt-og-media/2026/fma-gjennomforer-nasjonal-konkurranse-om-bygging-av-standardiserte-fartoy",
    "added": "2026-11-22"
-  },
-  {
-   "id": "fors-viking-ymer-drones",
-   "org": "Forsvaret",
-   "date": "2026-11-20",
-   "type": "Nyhet",
-   "titleNo": "Tester dronekrig under øvelse Viking Ymer",
-   "title": "Testing drone warfare in exercise Viking Ymer",
-   "summary": "The Army's battalion exercise Viking Ymer was used to test how infantry and manoeuvre units can operate on a battlefield full of drones. Several exercise goals answer research questions, tying the exercise closely to FFI. The head of the Drone School says moving supplies forward by truck is now very hard, and a driverless tracked vehicle linked to a radar and remotely controlled was tested. The Army says it watches Ukraine and translates what it learns to Norwegian terrain and climate.",
-   "startup": "The Army is openly looking for ways to resupply and evacuate without exposing soldiers, and runs exercises with FFI research goals. Inference: UGV, autonomy and counter-detection startups should ask FFI and the Army Weapons School about joining the next exercise.",
-   "tldr": "The Army wants uncrewed resupply; exercises with FFI are the way in.",
-   "url": "https://www.forsvaret.no/aktuelt-og-presse/aktuelt/ovelse-viking-ymer",
-   "added": "2026-11-26"
-  },
-  {
-   "id": "fors-noble-ai-pax-six",
-   "org": "Forsvaret",
-   "date": "2026-11-20",
-   "type": "Nyhet",
-   "titleNo": "USA hentet norsk KI-hjelp til øvelse i Stillehavet",
-   "title": "The US brought in Norwegian AI help for a Pacific exercise",
-   "summary": "A team from the Cyber Defence Force and NOBLE (Norwegian Battle Lab & Experimentation) at the joint headquarters took a Norwegian AI solution to the PAX-SIX intelligence-sharing activity in Hawaii in October. The US organisers had seen it at the multinational exercise Bold Quest in September. The solution combines language models, tools, databases and a user interface on dedicated hardware, giving AI on closed networks. One Norwegian team supported participants with AI and the other developed the database for sharing ISR data. The US National Geospatial-Intelligence Agency, which led the activity, called the Norwegian work crucial.",
-   "startup": "Forsvaret builds and fields AI on closed networks itself through NOBLE and the Cyber Defence Force. Inference: AI and data startups should approach NOBLE as a test partner, and show their tools can run offline on dedicated hardware.",
-   "tldr": "Forsvaret wants offline AI on closed networks; NOBLE is the door.",
-   "url": "https://www.forsvaret.no/aktuelt-og-presse/aktuelt/norsk-ki-hjelp-stotter-usa",
-   "added": "2026-11-29"
   }
  ],
  "toolkit": [
@@ -1632,6 +1633,19 @@
    "investors": "Expeditions",
    "url": "https://resiliencemedia.co/exclusive-zero-industries-raises-e3-2m-to-make-drones-fly-without-gps/",
    "added": "2026-12-03"
+  },
+  {
+   "company": "Arondite",
+   "country": "UK",
+   "region": "Europe",
+   "what": "Cobalt AI platform tying hardware, software and data together for command",
+   "round": "Series A",
+   "amount": "USD 30 m",
+   "usdM": 30,
+   "date": "2026-12",
+   "investors": "HV Capital; Schroders Capital, Paladin Capital Group, Index Ventures, Concept Ventures, Creator Fund",
+   "url": "https://thenextweb.com/news/arondite-series-a-30m-hv-defence-ai",
+   "added": "2026-12-09"
   }
  ],
  "roundsContext": {
@@ -3227,6 +3241,46 @@
    "what": "Swedish space computing company that expects defence to dominate space investment.",
    "url": "https://nordicdefencewatch.com/news/space/article19889857.ece",
    "added": "2026-12-08"
+  },
+  {
+   "name": "NFM Group",
+   "country": "Norway",
+   "region": "Norway",
+   "segment": "Manufacturing & components",
+   "type": "Scale-up",
+   "what": "Norwegian maker of body armour and protective equipment, now 38% owned by Swedish investor Nalka.",
+   "url": "https://nordicdefencewatch.com/news/financials/article19906522.ece",
+   "added": "2026-12-09"
+  },
+  {
+   "name": "Noctis",
+   "country": "Ukraine",
+   "region": "Europe",
+   "segment": "Counter-drone & air defence",
+   "type": "Startup",
+   "what": "Ukrainian maker of the Zirka interceptor drone, working with Saab on counter-drone technology.",
+   "url": "https://nordicdefencewatch.com/news/drones/article19905277.ece",
+   "added": "2026-12-09"
+  },
+  {
+   "name": "Perennial Autonomy",
+   "country": "Ukraine",
+   "region": "Europe",
+   "segment": "Counter-drone & air defence",
+   "type": "Startup",
+   "what": "American-Ukrainian company whose AI guidance let an interceptor drone hit a Geran-5 head-on.",
+   "url": "https://kyivindependent.com/ai-guided-drone-takes-down-geran-5-head-on-ukraine-says/",
+   "added": "2026-12-09"
+  },
+  {
+   "name": "Deep Space Energy",
+   "country": "Latvia",
+   "region": "Nordics",
+   "segment": "Space & ISR",
+   "type": "Startup",
+   "what": "Latvian space power company leading NATO DIANA's first on-orbit demo mission, Silver Arrow I.",
+   "url": "https://breakingdefense.com/2026/12/natos-diana-to-begin-first-on-orbit-space-technology-demos-in-2027/",
+   "added": "2026-12-09"
   }
  ]
 }
