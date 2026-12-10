@@ -1,18 +1,18 @@
 {
- "updatedAt": "2026-12-09T08:54:06+01:00",
+ "updatedAt": "2026-12-10T08:39:57+01:00",
  "situation": [
   {
    "region": "Norway",
    "level": "elevated",
-   "text": "The government will turn Andøya into a larger national site for space launch and missile testing, with a state zoning plan and a new launch pad in the 2027 budget. A new strategy with 18 measures aims to bring more tech skills into Forsvaret from civilian companies and universities. Russia keeps expanding military sites near the Norwegian and Finnish borders.",
+   "text": "The Army has published its concept for drones and other uncrewed systems so that industry can see what units need and help build it. FMA has received several applications to build the new standardised navy and coast guard vessels and will send out tender documents in the new year. Russia keeps expanding military sites near the Norwegian and Finnish borders.",
    "sources": [
     {
-     "label": "Regjeringen",
-     "url": "https://www.regjeringen.no/no/aktuelt/planarbeidet-for-andoya-spaceport-gjennomfores-som-statlig-reguleringsplan/id3196228/"
+     "label": "Forsvaret",
+     "url": "https://www.forsvaret.no/aktuelt-og-presse/aktuelt/haeren-legger-fram-planen-for-droner-og-ubemannede-systemer"
     },
     {
-     "label": "Regjeringen",
-     "url": "https://www.regjeringen.no/no/aktuelt/ny-strategi-for-teknologikompetanse-i-forsvarssektoren/id3196062/"
+     "label": "FMA",
+     "url": "https://www.fma.no/aktuelt-og-media/2026/viktig-milepael-i-anskaffelsen-av-nye-standardiserte-fartoy"
     },
     {
      "label": "High North News",
@@ -23,11 +23,11 @@
   {
    "region": "The Nordics",
    "level": "elevated",
-   "text": "Sweden has sent Patriot to Poland to guard the Rzeszow hub that feeds aid to Ukraine, its first operation with the system. Denmark is putting drones and counter-drone systems ahead of more tanks after studying Ukraine. Finland is finalising a EUR 341 m Ukraine package that includes new orders from Finnish industry.",
+   "text": "Sweden's new government says Ukraine support and its own military build-up will continue as planned, and Swedish Patriot units now guard the Rzeszow aid hub in Poland. Denmark is putting drones and counter-drone systems ahead of more tanks after studying Ukraine. Finland has made Saab's Combitech a strategic partner for its command and information systems.",
    "sources": [
     {
-     "label": "Kyiv Independent",
-     "url": "https://kyivindependent.com/sweden-deploys-patriot-system-to-poland-to-protect-ukrainian-logistics-hub/"
+     "label": "Breaking Defense",
+     "url": "https://breakingdefense.com/2026/12/new-swedish-cabinet-sticking-to-ukraine-support-own-military-expansion-official/"
     },
     {
      "label": "Nordic Defence Watch",
@@ -35,50 +35,86 @@
     },
     {
      "label": "Nordic Defence Watch",
-     "url": "https://nordicdefencewatch.com/news/policy/article19906276.ece"
+     "url": "https://nordicdefencewatch.com/news/policy/article19909153.ece"
     }
    ]
   },
   {
    "region": "Ukraine",
    "level": "war",
-   "text": "Russia keeps up drone and missile attacks on Ukraine's cities and energy grid. Ukraine says an AI-guided interceptor drone has shot down a jet-powered Geran-5 head-on, a step towards cheap autonomous air defence. US aid is at risk after President Trump threatened to suspend it if the government shuts down on 11 December.",
+   "text": "Russia keeps striking Ukraine's energy grid and cities, with a blackout in Ternopil and a deadly strike on a shopping centre in Chernihiv. President Zelensky says the US has sent no Patriot interceptors since September, and Starshield satellite links have been restricted. Ukrainian, US and European officials held peace talks on 9 December without Russia.",
    "sources": [
     {
      "label": "Kyiv Independent",
-     "url": "https://kyivindependent.com/ai-guided-drone-takes-down-geran-5-head-on-ukraine-says/"
+     "url": "https://kyivindependent.com/russian-attack-against-western-ukraines-ternopil-damages-critical-infrastructure-causing-blackout/"
+    },
+    {
+     "label": "Defence Industry Europe",
+     "url": "https://defence-industry.eu/zelenskyy-says-u-s-has-sent-ukraine-no-patriot-missiles-since-september-leaving-ballistic-defense-thin/"
     },
     {
      "label": "Kyiv Independent",
-     "url": "https://kyivindependent.com/christmas-gift-for-putin-republican-senator-slams-trumps-threat-to-cut-ukraine-aid-withdraw-us-troops/"
-    },
-    {
-     "label": "Kyiv Independent",
-     "url": "https://kyivindependent.com/russia-launched-150-attacks-on-ukraines-energy-infrastructure-last-week-energy-ministry-says/"
+     "url": "https://kyivindependent.com/ukraine-us-europe-to-discuss-peace-efforts-today-kyiv-says/"
     }
    ]
   },
   {
    "region": "Europe",
    "level": "elevated",
-   "text": "President Trump has threatened to pull US troops out of Europe if the US government shuts down, which would hit NATO's defence plans. Estonia's defence minister warns Europe could hold out against Russian mass drone attacks for only a week and needs far cheaper interceptors. US commanders describe Russia's hybrid attacks as a deliberate campaign to split NATO.",
+   "text": "The US government could shut down after 11 December, and President Trump has threatened to pull US troops from Europe and cut Ukraine aid if it does. The House has passed a stopgap bill, but the Senate has not agreed. Estonia warns Europe could hold out against Russian mass drone attacks for only a week and needs far cheaper interceptors.",
    "sources": [
     {
-     "label": "Kyiv Independent",
-     "url": "https://kyivindependent.com/christmas-gift-for-putin-republican-senator-slams-trumps-threat-to-cut-ukraine-aid-withdraw-us-troops/"
+     "label": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/9/us-house-passes-stopgap-funding-bill-as-government-shutdown-looms"
     },
     {
      "label": "Kyiv Independent",
      "url": "https://kyivindependent.com/europe-could-withstand-russian-air-attacks-on-scale-seen-in-ukraine-for-only-one-week-estonian-defense-minister-warns/"
-    },
-    {
-     "label": "Breaking Defense",
-     "url": "https://breakingdefense.com/2026/12/eucom-commander-hybrid-attacks-require-unified-response-from-nato-allies/"
     }
    ]
   }
  ],
  "news": [
+  {
+   "pri": 1,
+   "region": "Norway",
+   "date": "2026-12-10",
+   "title": "Several yards apply to build Norway's new standardised vessels",
+   "summary": "The prequalification deadline for the new ocean-going navy and coast guard vessels closed on 9 December, and FMA received several applications. FMA will now check who qualifies and send tender documents to them in the new year. It will not say how many applied or who they are.",
+   "source": "FMA",
+   "url": "https://www.fma.no/aktuelt-og-media/2026/viktig-milepael-i-anskaffelsen-av-nye-standardiserte-fartoy",
+   "added": "2026-12-10"
+  },
+  {
+   "pri": 1,
+   "region": "Norway",
+   "date": "2026-12-09",
+   "title": "Army publishes its plan for drones and uncrewed systems",
+   "summary": "The Army has made public its concept for uncrewed systems, which steers priorities in Droneprogram Land, a ten-year programme that also covers the Home Guard. The goal is longer reach with fewer soldiers at risk. The Army says it published the concept so industry can see what units need and help develop solutions with FMA and FFI.",
+   "source": "Forsvaret",
+   "url": "https://www.forsvaret.no/aktuelt-og-presse/aktuelt/haeren-legger-fram-planen-for-droner-og-ubemannede-systemer",
+   "added": "2026-12-10"
+  },
+  {
+   "pri": 1,
+   "region": "Norway",
+   "date": "2026-12-09",
+   "title": "FMA buys K9 artillery simulators from Hanwha for about NOK 500 m",
+   "summary": "FMA has signed a contract with South Korea's Hanwha Aerospace for four K9 VIDAR training simulators, with an option for two more. They go to Setermoen and Porsanger and should be in use in 2030-2031.",
+   "source": "FMA",
+   "url": "https://www.fma.no/aktuelt-og-media/2026/forsvaret-far-nye-simulatorer-for-k9-artillerikanoner-styrker-utdanningen-av-artillerister",
+   "added": "2026-12-10"
+  },
+  {
+   "pri": 1,
+   "region": "Norway",
+   "date": "2026-12-09",
+   "title": "Kongsberg and Vard team up to bid for the standardised vessels",
+   "summary": "Vard will be prime contractor and Kongsberg will integrate the combat systems. FMA will choose the weapon systems supplier in a separate process. Kongsberg has also agreed with Fincantieri to market Vanguard-based vessels of 60 to 100 metres abroad.",
+   "source": "Nordic Defence Watch",
+   "url": "https://nordicdefencewatch.com/news/production/article19911661.ece",
+   "added": "2026-12-10"
+  },
   {
    "pri": 1,
    "region": "Norway",
@@ -120,44 +156,24 @@
    "added": "2026-12-09"
   },
   {
-   "pri": 1,
-   "region": "Norway",
-   "date": "2026-12-07",
-   "title": "Kongsberg wins NOK 1.17 bn missile order from Australia",
-   "summary": "Kongsberg has signed a NOK 1.17 bn order with Australia for Naval Strike Missiles. The order starts local production of the missile at Kongsberg's new factory in New South Wales.",
+   "pri": 2,
+   "region": "Sweden",
+   "date": "2026-12-10",
+   "title": "Hägglunds to sign key CV90 supplier contracts by Christmas",
+   "summary": "The CEO says deals with about ten major suppliers are fully negotiated. Hägglunds is adding second sources and building partner networks in each country that buys the CV90.",
    "source": "Nordic Defence Watch",
-   "url": "https://nordicdefencewatch.com/news/financials/article19901260.ece",
-   "added": "2026-12-08"
+   "url": "https://nordicdefencewatch.com/news/production/article19897144.ece",
+   "added": "2026-12-10"
   },
   {
-   "pri": 1,
-   "region": "Norway",
-   "date": "2026-12-07",
-   "title": "FMA lowers financial bar for Norwegian yards in standard vessel competition",
-   "summary": "FMA has split the standardised ocean-going vessels into two contracts, up to 14 navy ships and up to 10 coast guard ships, to cut the financial requirements. Equity, turnover and liquidity thresholds are set lower than FMA normally requires, with ministry approval. Yards may lean on other companies or bid as groups, and ownership will pass to FMA step by step as ships are built.",
-   "source": "FMA",
-   "url": "https://www.fma.no/aktuelt-og-media/2026/standardiserte-fartoy-og-fmas-krav-til-okonomisk-kapasitet",
-   "added": "2026-12-08"
-  },
-  {
-   "pri": 1,
-   "region": "Norway",
-   "date": "2026-12-05",
-   "title": "Norwegian mask maker sues the state for NOK 287 m over stopped Ukraine order",
-   "summary": "Watchbird has sued the Ministry of Defence after a planned NOK 100 m purchase of its SAFEgaiter masks for Ukraine was stopped in January. The company claims NOK 91.8 m for the cancelled purchase and NOK 194.9 m for damage to its reputation. The case goes to Oslo District Court next week with three days set aside.",
-   "source": "Forsvarets forum",
-   "url": "https://www.forsvaretsforum.no/materiell-oslo-tingrett/staten-saksokes-etter-ukraina-maskekjop/536314",
-   "added": "2026-12-06"
-  },
-  {
-   "pri": 1,
-   "region": "Norway",
-   "date": "2026-12-04",
-   "title": "Government proposes a law to protect Norwegian defence technology",
-   "summary": "The government has sent Parliament a bill for a new defence technology law that replaces the old law on inventions important to defence. Technology of major importance to the armed forces' operational capability can be designated as protected, and the state can then set conditions on sharing it. Any export conditions will apply alongside export control licences. The minister says the law should not create needless barriers to Norwegian exports and development.",
-   "source": "Forsvarsdepartementet",
-   "url": "https://www.regjeringen.no/no/aktuelt/regjeringen-foreslar-ny-lov-om-beskyttelse-av-norsk-forsvarsteknologi/id3195780/",
-   "added": "2026-12-05"
+   "pri": 2,
+   "region": "Finland",
+   "date": "2026-12-09",
+   "title": "Saab's Combitech becomes a strategic partner of the Finnish Defence Forces",
+   "summary": "The agreement covers maintenance, development and resilience of the forces' communication, information and simulation systems, in peacetime and in crisis. Neither side has disclosed its value or length.",
+   "source": "Nordic Defence Watch",
+   "url": "https://nordicdefencewatch.com/news/policy/article19909153.ece",
+   "added": "2026-12-10"
   },
   {
    "pri": 2,
@@ -220,24 +236,44 @@
    "added": "2026-12-09"
   },
   {
-   "pri": 2,
-   "region": "Nordics",
-   "date": "2026-12-07",
-   "title": "Nordic arms makers outpace the global industry with 26% revenue growth",
-   "summary": "Nordic Defence Watch reports that Nordic arms makers grew revenue by 26%, faster than the global defence industry. The report comes as SIPRI publishes its ranking of the world's 100 largest arms companies. The full article is behind a paywall.",
-   "source": "Nordic Defence Watch",
-   "url": "https://nordicdefencewatch.com/news/financials/article19901180.ece",
-   "added": "2026-12-07"
+   "pri": 3,
+   "region": "Ukraine",
+   "date": "2026-12-10",
+   "title": "US senator presses Musk and Hegseth over Starshield limits in Ukraine",
+   "summary": "Starshield, the military version of Starlink, has been restricted in Ukraine for several weeks, most recently over Russian-occupied territory. Senator Ruben Gallego met Ukrainian officials and criticised the slowdown.",
+   "source": "Kyiv Independent",
+   "url": "https://kyivindependent.com/why-am-i-doing-your-job-us-senator-slams-elon-musk-hegseth-for-ukraines-starshield-slowdown/",
+   "added": "2026-12-10"
   },
   {
-   "pri": 2,
-   "region": "Finland",
-   "date": "2026-12-07",
-   "title": "Patria, Renk and Diehl to build a heavy unmanned tracked vehicle",
-   "summary": "Patria, Renk and Diehl Defence will develop a heavy unmanned ground vehicle based on Patria's TRACKX tracked carrier. Renk supplies a digital transmission and Diehl its PLATON autonomy suite for remote and autonomous driving. Patria is prime contractor and a prototype is due in mid-2027.",
-   "source": "Militarnyi",
-   "url": "https://militarnyi.com/en/news/heavy-ugv-finnish-trackx-apc-develop-europe/",
-   "added": "2026-12-08"
+   "pri": 3,
+   "region": "Ukraine",
+   "date": "2026-12-09",
+   "title": "Zelensky: no US Patriot interceptors since September",
+   "summary": "President Zelensky told The Telegraph that Ukraine has received no Patriot missiles from the US since September and does not know why. The gap covers both PAC-3 MSE and PAC-2 GEM-T, which Ukraine needs against ballistic missiles.",
+   "source": "Defence Industry Europe",
+   "url": "https://defence-industry.eu/zelenskyy-says-u-s-has-sent-ukraine-no-patriot-missiles-since-september-leaving-ballistic-defense-thin/",
+   "added": "2026-12-10"
+  },
+  {
+   "pri": 3,
+   "region": "Ukraine",
+   "date": "2026-12-09",
+   "title": "Ukraine has downed more than 500,000 Russian drones this year",
+   "summary": "The Ministry of Defence says about 291,000 were fixed-wing, 167,000 multirotor and 42,600 Shahed-type. Every hit is filmed, logged in the DELTA combat system and checked by Brave1.",
+   "source": "Defence Industry Europe",
+   "url": "https://defence-industry.eu/ukraine-says-it-has-taken-out-more-than-half-a-aillion-russian-drones-this-year-including-42600-shaheds/",
+   "added": "2026-12-10"
+  },
+  {
+   "pri": 3,
+   "region": "Ukraine",
+   "date": "2026-12-09",
+   "title": "Greece stops funding NATO's PURL arms purchases for Ukraine",
+   "summary": "Greece has told NATO it will not contribute more to PURL, which buys US-made weapons for Ukraine, Kathimerini reports. It comes as Ukraine runs short of Patriot interceptors.",
+   "source": "Kyiv Independent",
+   "url": "https://kyivindependent.com/greece-to-halt-contribution-to-nato-initiative-buying-arms-for-ukraine/",
+   "added": "2026-12-10"
   },
   {
    "pri": 3,
@@ -280,44 +316,34 @@
    "added": "2026-12-07"
   },
   {
-   "pri": 3,
-   "region": "Ukraine",
-   "date": "2026-12-07",
-   "title": "Pentagon drafts plan to halt all Ukraine aid if the US government shuts down",
-   "summary": "The Wall Street Journal reports a draft Pentagon memo that would suspend all US support to Ukraine, including intelligence sharing, logistics and munitions, if Congress fails to avoid a shutdown. It would also pull US troops out of Europe. President Trump made a similar warning the same day.",
-   "source": "Kyiv Independent",
-   "url": "https://kyivindependent.com/hegseth-weighs-halting-ukraine-aid-intelligence-sharing-amid-us-shutdown-threat-wsj-reports/",
-   "added": "2026-12-08"
+   "pri": 4,
+   "region": "Europe",
+   "date": "2026-12-09",
+   "title": "US House passes stopgap bill as shutdown deadline nears",
+   "summary": "The House voted 344 to 74 to fund most of the government through March. It is unclear if the Senate will pass it before the deadline at midnight on Friday 11 December. President Trump has threatened to pull troops from Europe and cut Ukraine aid if there is a shutdown.",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/9/us-house-passes-stopgap-funding-bill-as-government-shutdown-looms",
+   "added": "2026-12-10"
   },
   {
-   "pri": 3,
-   "region": "Ukraine",
-   "date": "2026-12-07",
-   "title": "Netherlands gives EUR 350 m for US weapons for Ukraine",
-   "summary": "The Dutch package goes to NATO's PURL scheme, which buys US-made weapons for Ukraine. The minister says air defence is the priority as Ukraine runs short of Patriot interceptors.",
-   "source": "Kyiv Independent",
-   "url": "https://kyivindependent.com/we-will-not-leave-ukrainians-out-in-the-cold-netherlands-to-provide-380-million-in-military-aid-to-ukraine/",
-   "added": "2026-12-08"
+   "pri": 4,
+   "region": "Europe",
+   "date": "2026-12-09",
+   "title": "France starts work on a 2,500 km conventional ballistic missile",
+   "summary": "The French procurement agency DGA has hired ArianeGroup for a two-year risk reduction study. A development contract is due in 2028 and the missile should enter service in 2035-36.",
+   "source": "Defence Industry Europe",
+   "url": "https://defence-industry.eu/france-launches-push-for-2500km-conventional-ballistic-missile-taps-arianegroup-for-initial-study/",
+   "added": "2026-12-10"
   },
   {
-   "pri": 3,
-   "region": "Ukraine",
-   "date": "2026-12-07",
-   "title": "UK to send new Storm Shadow missiles to Ukraine from January",
-   "summary": "Prime Minister Andy Burnham announced a significant package of Storm Shadow cruise missiles during President Zelensky's surprise visit to London. Deliveries start in January 2027.",
-   "source": "Kyiv Independent",
-   "url": "https://kyivindependent.com/uk-to-supply-ukraine-with-new-storm-shadow-missiles-from-january-burnham-says/",
-   "added": "2026-12-08"
-  },
-  {
-   "pri": 3,
-   "region": "Ukraine",
-   "date": "2026-12-07",
-   "title": "German intelligence to give Ukraine targets inside Russia",
-   "summary": "WDR reports that Germany's BND will provide Ukraine with coordinates of military targets in Russia under a new intelligence law from 1 January 2027. The BND has set up a dedicated targeting unit.",
-   "source": "Militarnyi",
-   "url": "https://militarnyi.com/en/news/germany-ukraine-russian-military-targets-bnd/",
-   "added": "2026-12-08"
+   "pri": 4,
+   "region": "Europe",
+   "date": "2026-12-09",
+   "title": "EU Arctic cable hub could grow to track the shadow fleet",
+   "summary": "An EU official says the planned hub to protect Arctic undersea cables could become a wider maritime and air surveillance centre. It could be funded through an open Digital Europe call that all member states can apply to.",
+   "source": "Nordic Defence Watch",
+   "url": "https://nordicdefencewatch.com/news/policy/article19906847.ece",
+   "added": "2026-12-10"
   },
   {
    "pri": 4,
@@ -369,39 +395,48 @@
    "source": "Militarnyi",
    "url": "https://militarnyi.com/en/news/quantum-systems-nato-twister-drone-purchase/",
    "added": "2026-12-08"
-  },
-  {
-   "pri": 4,
-   "region": "Europe",
-   "date": "2026-12-07",
-   "title": "US EUCOM deputy: hybrid attacks aim to split NATO",
-   "summary": "Lt. Gen. Curtis Taylor says there is a deliberate campaign to disrupt NATO unity. He wants allies to name who is responsible and then respond together.",
-   "source": "Breaking Defense",
-   "url": "https://breakingdefense.com/2026/12/eucom-commander-hybrid-attacks-require-unified-response-from-nato-allies/",
-   "added": "2026-12-08"
-  },
-  {
-   "pri": 4,
-   "region": "Europe",
-   "date": "2026-12-07",
-   "title": "Draft US Arctic strategy pushes allies to spend more in the High North",
-   "summary": "A draft Pentagon Arctic strategy, reported by the BBC, would ask Canada, the UK and other allies to take more responsibility for Arctic security. It names the Greenland-Iceland-UK gap as a key area and plans upgrades at Pituffik in Greenland.",
-   "source": "High North News",
-   "url": "https://en.highnorthnews.com/notice/1127237",
-   "added": "2026-12-08"
-  },
-  {
-   "pri": 4,
-   "region": "Europe",
-   "date": "2026-12-06",
-   "title": "SIPRI: arms company revenue hit a record USD 766 bn in 2025",
-   "summary": "SIPRI says the world's 100 largest arms makers took in a record USD 766 bn in 2025, up 7.7%. European companies in the list grew 13% to USD 182 bn, faster than US companies at 3.6%. Anduril and Palantir grew the fastest.",
-   "source": "Defense News",
-   "url": "https://www.defensenews.com/industry/2026/12/06/global-arms-industry-revenue-climbs-to-record-in-2025-sipri-reports/",
-   "added": "2026-12-07"
   }
  ],
  "press": [
+  {
+   "id": "fma-standard-vessels-pq-closed",
+   "org": "FMA",
+   "date": "2026-12-10",
+   "type": "Aktuelt",
+   "titleNo": "Viktig milepæl i anskaffelsen av nye standardiserte fartøy",
+   "title": "Key milestone in the standardised vessel procurement",
+   "summary": "The deadline to apply for prequalification to build the new ocean-going standardised vessels closed on 9 December at 10:00. FMA received several applications, so there may be several bids for both the navy contract and the coast guard contract. FMA will now evaluate the applications against the qualification requirements, and those who qualify will get the tender documents in the new year. FMA will not publish the number of applicants or their names for now. The ministry calls it a big opportunity for Norwegian yards and maritime subcontractors.",
+   "startup": "The yards that bid will need subcontractors for systems and equipment. Inference: maritime tech startups should contact likely bidders such as the Vard-Kongsberg team before tender documents go out.",
+   "tldr": "Yards are lining up; pitch your systems to the bidders now.",
+   "url": "https://www.fma.no/aktuelt-og-media/2026/viktig-milepael-i-anskaffelsen-av-nye-standardiserte-fartoy",
+   "added": "2026-12-10"
+  },
+  {
+   "id": "fma-k9-simulators",
+   "org": "FMA",
+   "date": "2026-12-09",
+   "type": "Aktuelt",
+   "titleNo": "Forsvaret får nye simulatorer for K9 artillerikanoner – styrker utdanningen av artillerister",
+   "title": "Armed Forces get new K9 artillery simulators",
+   "summary": "FMA is buying four simulators for training on the K9 VIDAR self-propelled howitzer, with an option for two more. The contract with Hanwha Aerospace is worth about NOK 500 m. Two simulators go to Setermoen and two to Porsanger, and they should be operational in 2030-2031. They let soldiers practise loading and preparing the gun and train on faults and failures. FMA expects more training, less wear on guns and lower ammunition use.",
+   "startup": "Norway is paying for simulation to cut wear and ammunition costs. Inference: training and simulation startups have a buyer, though this deal went to the gun's maker.",
+   "tldr": "Simulation-based training is a funded priority for the Army.",
+   "url": "https://www.fma.no/aktuelt-og-media/2026/forsvaret-far-nye-simulatorer-for-k9-artillerikanoner-styrker-utdanningen-av-artillerister",
+   "added": "2026-12-10"
+  },
+  {
+   "id": "fors-army-uncrewed-concept",
+   "org": "Forsvaret",
+   "date": "2026-12-09",
+   "type": "Aktuelt",
+   "titleNo": "Slik vil Hæren bruke droner og andre ubemannede systemer",
+   "title": "How the Army will use drones and other uncrewed systems",
+   "summary": "The Army Weapons School has published the Army's concept for uncrewed systems, in force from 1 December. It steers the priorities of Droneprogram Land, the Army's ten-year development and investment programme for uncrewed systems, which also covers the Home Guard. The main idea is longer tactical reach, fewer soldiers at risk and protection of costly equipment, with humans still deciding targets. The Army defines the needs, and solutions will be developed with FMA, FFI and industry. The concept is public so that industry can see what the units need, and a new version comes in twelve months.",
+   "startup": "This is the Army telling industry what it wants from drones and ground robots for the next ten years. Read the concept and map your product to its needs before talking to Droneprogram Land.",
+   "tldr": "Read the Army's drone concept; it is written for industry.",
+   "url": "https://www.forsvaret.no/aktuelt-og-presse/aktuelt/haeren-legger-fram-planen-for-droner-og-ubemannede-systemer",
+   "added": "2026-12-10"
+  },
   {
    "id": "fd-andoya-spaceport-state-plan",
    "org": "FD",
@@ -507,19 +542,6 @@
    "added": "2026-12-01"
   },
   {
-   "id": "fma-cv90-contract",
-   "org": "FMA",
-   "date": "2026-11-27",
-   "type": "Nyhet",
-   "titleNo": "Norge kjøper nye kampvogner til Hæren",
-   "title": "Norway buys new infantry fighting vehicles for the Army",
-   "summary": "Norway, Sweden, Finland, the Netherlands and Lithuania signed contracts for the same CV90 vehicle in Stockholm on 27 November. FMA is buying 70 CV9035 MkIV Nordic Edition vehicles, with an option for four more, for delivery in 2030–2034 to Brigade Nord and Finnmark Brigade. The value is just over NOK 20 bn including spares, special tools, ammunition and training material; the project also rebuilds some older CV90s and buys 120 mm mortars. BAE Systems Hägglunds will place large orders with Norwegian subcontractors. The vehicles are protected against drone attacks and get an automatic protection system against incoming drones and missiles.",
-   "startup": "Large orders will flow to Norwegian subcontractors over 2027–2034. Inference: makers of counter-drone, sensor, cyber and digital vehicle systems should approach Hägglunds' supply chain and its Norwegian partners now.",
-   "tldr": "NOK 20 bn CV90 deal opens Norwegian subcontracting work into the 2030s.",
-   "url": "https://www.fma.no/aktuelt-og-media/2026/norge-kjoper-nye-kampvogner-til-haeren",
-   "added": "2026-11-28"
-  },
-  {
    "id": "fors-framework-agreements",
    "org": "Forsvaret",
    "date": "2026-11-27",
@@ -531,32 +553,6 @@
    "tldr": "Fewer, bigger framework deals ahead: partner up or use dynamic purchasing systems.",
    "url": "https://www.forsvaret.no/aktuelt-og-presse/aktuelt/fakta-om-saken/rammeavtaler",
    "added": "2026-11-28"
-  },
-  {
-   "id": "fd-desna-delta",
-   "org": "FD",
-   "date": "2026-11-24",
-   "type": "Nyhet",
-   "titleNo": "Styrker det norsk-ukrainske sikkerhetssamarbeidet",
-   "title": "Strengthening Norwegian-Ukrainian security cooperation",
-   "summary": "Ukraine's defence minister Yevhenii Khmara visited Defence Minister Tore O. Sandvik in Oslo on 24 November. They discussed expanding DESNA, an air defence system developed by Kongsberg and a Ukrainian partner, in which cheap Ukrainian-made missiles and launchers are linked to Norwegian-donated Kongsberg fire control. Norway has bought and donated several DESNA systems in recent months, and they already protect Ukraine against drones. The government is working to expand the project to cover larger areas. The ministers also signed a letter of intent that lets Forsvaret test Delta, Ukraine's data platform for situational awareness and battle management, with no exchange of operational data.",
-   "startup": "Norway is now paying to combine cheap Ukrainian hardware with Norwegian systems, and wants to learn from Ukrainian software. Inference: Norwegian–Ukrainian teams that integrate with Kongsberg or feed data into C2 platforms like Delta have a clear buyer story.",
-   "tldr": "Cheap Ukrainian tech plus Norwegian integration is what Norway now funds.",
-   "url": "https://www.regjeringen.no/no/aktuelt/styrker-det-norsk-ukrainske-sikkerhetssamarbeidet/id3194577/",
-   "added": "2026-11-26"
-  },
-  {
-   "id": "fma-standard-vessels-national",
-   "org": "FMA",
-   "date": "2026-11-21",
-   "type": "Nyhet",
-   "titleNo": "FMA gjennomfører nasjonal konkurranse om bygging av standardiserte fartøy",
-   "title": "FMA runs a national competition to build the standardised vessels",
-   "summary": "FMA says interest in the standardised vessels is high and it will run a national competition among Norwegian suppliers. The buy is split into two contracts and financial security requirements are reduced, so more yards can compete. Key figures such as equity are not absolute minimums, and yards can meet them through joint bids or a supporting company. Hulls may be built in Norway, but there is no general requirement for it. Prequalification is now under way.",
-   "startup": "Two contracts and joint bids mean more yards in play, and each will need subsuppliers for sensors, autonomy and onboard systems. Talk to the yards that prequalify now (inference).",
-   "tldr": "Navy ship race stays Norwegian; pitch onboard tech to the bidding yards.",
-   "url": "https://www.fma.no/aktuelt-og-media/2026/fma-gjennomforer-nasjonal-konkurranse-om-bygging-av-standardiserte-fartoy",
-   "added": "2026-11-22"
   }
  ],
  "toolkit": [
@@ -599,6 +595,20 @@
    "url": null,
    "file": "The_Battle_of_Norway_Brochure___.pdf (team folder)",
    "tldr": "Norway's real gap is cheap mass defence against drones and sabotage, and Ukraine can help close it fast."
+  },
+  {
+   "title": "The Army's concept for uncrewed systems (v1.0)",
+   "publisher": "Forsvaret (Hærens våpenskole)",
+   "date": "2026-12-07",
+   "tags": [
+    "Norway",
+    "Drones",
+    "Procurement"
+   ],
+   "summary": "The Army's concept for drones and other uncrewed systems, written by Droneprogram Land and in force from 1 December 2026. It sets the priorities for the Army's ten-year programme for uncrewed systems, including the Home Guard. The Army published it so industry can see what its units need, and it will be updated through the year with FMA and FFI.",
+   "tldr": "The Army's drone shopping list for the next decade; read it before you pitch.",
+   "url": "https://www.forsvaret.no/aktuelt-og-presse/aktuelt/haeren-legger-fram-planen-for-droner-og-ubemannede-systemer/2026-12-07%20(O)%20H%C3%A6rens%20Konsept%20for%20Ubemannede%20Systemer%20-%20v1.0%20FINAL.pdf",
+   "added": "2026-12-10"
   },
   {
    "title": "Sabotage threat in Norway raised",
@@ -3281,6 +3291,16 @@
    "what": "Latvian space power company leading NATO DIANA's first on-orbit demo mission, Silver Arrow I.",
    "url": "https://breakingdefense.com/2026/12/natos-diana-to-begin-first-on-orbit-space-technology-demos-in-2027/",
    "added": "2026-12-09"
+  },
+  {
+   "name": "Vard",
+   "country": "Norway",
+   "region": "Norway",
+   "segment": "Maritime & underwater",
+   "type": "Prime",
+   "what": "Norwegian shipbuilder owned by Fincantieri, bidding as prime with Kongsberg for Norway's new standardised navy and coast guard vessels.",
+   "url": "https://www.vard.com/",
+   "added": "2026-12-10"
   }
  ]
 }
