@@ -1,18 +1,18 @@
 {
- "updatedAt": "2026-12-10T08:39:57+01:00",
+ "updatedAt": "2026-12-11T08:26:24+01:00",
  "situation": [
   {
    "region": "Norway",
    "level": "elevated",
-   "text": "The Army has published its concept for drones and other uncrewed systems so that industry can see what units need and help build it. FMA has received several applications to build the new standardised navy and coast guard vessels and will send out tender documents in the new year. Russia keeps expanding military sites near the Norwegian and Finnish borders.",
+   "text": "Four Norwegian companies are in NATO DIANA's new 2027 accelerator cohort, which starts in January. The Army has published its concept for drones and uncrewed systems, and FMA will send tender documents for the new standardised vessels in the new year. Russia keeps expanding military sites near the Norwegian and Finnish borders.",
    "sources": [
+    {
+     "label": "NATO DIANA",
+     "url": "https://www.diana.nato.int/en/news---insights/news/latest-news/nato-diana-announces-2027-innovator-cohort-as-diana-evolves-to-m"
+    },
     {
      "label": "Forsvaret",
      "url": "https://www.forsvaret.no/aktuelt-og-presse/aktuelt/haeren-legger-fram-planen-for-droner-og-ubemannede-systemer"
-    },
-    {
-     "label": "FMA",
-     "url": "https://www.fma.no/aktuelt-og-media/2026/viktig-milepael-i-anskaffelsen-av-nye-standardiserte-fartoy"
     },
     {
      "label": "High North News",
@@ -23,53 +23,57 @@
   {
    "region": "The Nordics",
    "level": "elevated",
-   "text": "Sweden's new government says Ukraine support and its own military build-up will continue as planned, and Swedish Patriot units now guard the Rzeszow aid hub in Poland. Denmark is putting drones and counter-drone systems ahead of more tanks after studying Ukraine. Finland has made Saab's Combitech a strategic partner for its command and information systems.",
+   "text": "Denmark has put its first Modrin counter-drone vehicles into service, and an expert panel wants standby deals so factories can switch to defence production in a crisis. Danish newcomers still say clearances and late buyer contact keep them out. Sweden's new government is keeping its Ukraine support and military build-up on track.",
    "sources": [
+    {
+     "label": "Nordic Defence Watch",
+     "url": "https://nordicdefencewatch.com/news/production/article19913331.ece"
+    },
+    {
+     "label": "Nordic Defence Watch",
+     "url": "https://nordicdefencewatch.com/news/policy/article19915101.ece"
+    },
     {
      "label": "Breaking Defense",
      "url": "https://breakingdefense.com/2026/12/new-swedish-cabinet-sticking-to-ukraine-support-own-military-expansion-official/"
-    },
-    {
-     "label": "Nordic Defence Watch",
-     "url": "https://nordicdefencewatch.com/news/policy/article19907755.ece"
-    },
-    {
-     "label": "Nordic Defence Watch",
-     "url": "https://nordicdefencewatch.com/news/policy/article19909153.ece"
     }
    ]
   },
   {
    "region": "Ukraine",
    "level": "war",
-   "text": "Russia keeps striking Ukraine's energy grid and cities, with a blackout in Ternopil and a deadly strike on a shopping centre in Chernihiv. President Zelensky says the US has sent no Patriot interceptors since September, and Starshield satellite links have been restricted. Ukrainian, US and European officials held peace talks on 9 December without Russia.",
+   "text": "Russia hit Kyiv with two waves of ballistic missiles on 10 December and keeps striking energy and cities. Ukraine is short of Patriot interceptors, and the anti-ballistic missile coalition, which includes Norway, meets in Paris on 16 December. Ukraine keeps striking Russian drone factories, most recently in Taganrog.",
    "sources": [
     {
      "label": "Kyiv Independent",
-     "url": "https://kyivindependent.com/russian-attack-against-western-ukraines-ternopil-damages-critical-infrastructure-causing-blackout/"
-    },
-    {
-     "label": "Defence Industry Europe",
-     "url": "https://defence-industry.eu/zelenskyy-says-u-s-has-sent-ukraine-no-patriot-missiles-since-september-leaving-ballistic-defense-thin/"
+     "url": "https://kyivindependent.com/russian-ballistic-missiles-rock-kyiv-infrastructure-facility-reportedly-hit/"
     },
     {
      "label": "Kyiv Independent",
-     "url": "https://kyivindependent.com/ukraine-us-europe-to-discuss-peace-efforts-today-kyiv-says/"
+     "url": "https://kyivindependent.com/macron-to-convene-ballistic-missile-defense-coalition-in-paris/"
+    },
+    {
+     "label": "Kyiv Independent",
+     "url": "https://kyivindependent.com/ukraine-reportedly-strikes-drone-factory-in-russias-taganrog-at-least-27-injured/"
     }
    ]
   },
   {
    "region": "Europe",
    "level": "elevated",
-   "text": "The US government could shut down after 11 December, and President Trump has threatened to pull US troops from Europe and cut Ukraine aid if it does. The House has passed a stopgap bill, but the Senate has not agreed. Estonia warns Europe could hold out against Russian mass drone attacks for only a week and needs far cheaper interceptors.",
+   "text": "Zelensky says Russia plans a new army of more than 40,000 troops in Kaliningrad, and Putin repeated nuclear threats against NATO on 10 December. US government funding runs out on 11 December, and Trump has threatened to pull troops from Europe if it shuts down. The EU agreed common military mobility rules that include Ukraine.",
    "sources": [
     {
-     "label": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/9/us-house-passes-stopgap-funding-bill-as-government-shutdown-looms"
+     "label": "Kyiv Independent",
+     "url": "https://kyivindependent.com/russia-plans-to-form-new-army-of-over-40-000-troops-in-kaliningrad-zelensky-says/"
     },
     {
      "label": "Kyiv Independent",
-     "url": "https://kyivindependent.com/europe-could-withstand-russian-air-attacks-on-scale-seen-in-ukraine-for-only-one-week-estonian-defense-minister-warns/"
+     "url": "https://kyivindependent.com/putin-uses-year-end-press-conference-to-double-down-on-war-threaten-nato-and-invoke-roman-empire/"
+    },
+    {
+     "label": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/9/us-house-passes-stopgap-funding-bill-as-government-shutdown-looms"
     }
    ]
   }
@@ -79,11 +83,31 @@
    "pri": 1,
    "region": "Norway",
    "date": "2026-12-10",
+   "title": "Four Norwegian firms join NATO DIANA's 2027 accelerator",
+   "summary": "NATO DIANA has picked 140 companies for its 2027 accelerator, which starts in January at 16 sites. The Norwegian picks are Munin Dynamics (counter-drone interceptors), Dimeq (onboard communications in degraded maritime settings), Nordiq Products (monitoring) and Pinovo (maintenance). Each gets EUR 100,000 in contract funding. DIANA will also run more fast Dynamic Challenges in 2027 and a new Ignite Challenge for early-stage technology in autumn 2027.",
+   "source": "NATO DIANA",
+   "url": "https://www.diana.nato.int/en/news---insights/news/latest-news/nato-diana-announces-2027-innovator-cohort-as-diana-evolves-to-m",
+   "added": "2026-12-11"
+  },
+  {
+   "pri": 1,
+   "region": "Norway",
+   "date": "2026-12-10",
    "title": "Several yards apply to build Norway's new standardised vessels",
    "summary": "The prequalification deadline for the new ocean-going navy and coast guard vessels closed on 9 December, and FMA received several applications. FMA will now check who qualifies and send tender documents to them in the new year. It will not say how many applied or who they are.",
    "source": "FMA",
    "url": "https://www.fma.no/aktuelt-og-media/2026/viktig-milepael-i-anskaffelsen-av-nye-standardiserte-fartoy",
    "added": "2026-12-10"
+  },
+  {
+   "pri": 1,
+   "region": "Norway",
+   "date": "2026-12-09",
+   "title": "Simula and the military medical service team up on digitalisation",
+   "summary": "The Norwegian Armed Forces Medical Services (FSAN) and Simula Research Laboratory signed a cooperation agreement. They are applying together for one of the Research Council's new centres for defence capability, focused on civil-military health preparedness in Northern Norway. Simula would lead the work on data, models and AI-based decision support.",
+   "source": "Forsvaret",
+   "url": "https://www.forsvaret.no/aktuelt-og-presse/aktuelt/simula-og-forsvarets-sanitet-samarbeider-for-okt-digitalisering",
+   "added": "2026-12-11"
   },
   {
    "pri": 1,
@@ -136,24 +160,44 @@
    "added": "2026-12-09"
   },
   {
-   "pri": 1,
-   "region": "Norway",
-   "date": "2026-12-08",
-   "title": "Swedish investor Nalka buys 38% of Norwegian body armour maker NFM",
-   "summary": "Nalka has taken a 38% stake in NFM, the Norwegian protective equipment group. NFM expects revenue above EUR 350 m this year and will use the money for more acquisitions.",
+   "pri": 2,
+   "region": "Denmark",
+   "date": "2026-12-11",
+   "title": "Expert panel wants Danish factories ready to switch to defence production",
+   "summary": "A government-appointed committee says Denmark should sign standby deals with industry so factories can make spare parts and ammunition in a crisis or war.",
    "source": "Nordic Defence Watch",
-   "url": "https://nordicdefencewatch.com/news/financials/article19906522.ece",
-   "added": "2026-12-09"
+   "url": "https://nordicdefencewatch.com/news/policy/article19915101.ece",
+   "added": "2026-12-11"
   },
   {
-   "pri": 1,
-   "region": "Norway",
-   "date": "2026-12-08",
-   "title": "Kitron expects defence sales to more than quadruple by 2030",
-   "summary": "The Norwegian contract manufacturer expects its defence revenue to grow more than fourfold from 2025 to 2030. It says European spending on new warships could come on top of that.",
+   "pri": 2,
+   "region": "Denmark",
+   "date": "2026-12-10",
+   "title": "Danish counter-drone vehicle Modrin enters service",
+   "summary": "Military Equipment Denmark builds the vehicle-mounted Modrin drone interceptor to Danish Defence requirements. The first units have been delivered. It detects, identifies and engages drones from one system.",
    "source": "Nordic Defence Watch",
-   "url": "https://nordicdefencewatch.com/news/financials/article19905852.ece",
-   "added": "2026-12-09"
+   "url": "https://nordicdefencewatch.com/news/production/article19913331.ece",
+   "added": "2026-12-11"
+  },
+  {
+   "pri": 2,
+   "region": "Denmark",
+   "date": "2026-12-10",
+   "title": "Survey: new Danish suppliers struggle to get into defence",
+   "summary": "A survey of 92 companies finds that security clearances often require a contract first, and that buyers make contact late. That leaves newer suppliers carrying the risk.",
+   "source": "Nordic Defence Watch",
+   "url": "https://nordicdefencewatch.com/news/policy/article19913211.ece",
+   "added": "2026-12-11"
+  },
+  {
+   "pri": 2,
+   "region": "Finland",
+   "date": "2026-12-10",
+   "title": "Finland and South Korea sign defence technology pact",
+   "summary": "A memorandum signed in South Korea opens research, development and innovation cooperation between the two countries' defence administrations.",
+   "source": "Nordic Defence Watch",
+   "url": "https://nordicdefencewatch.com/news/policy/article19913745.ece",
+   "added": "2026-12-11"
   },
   {
    "pri": 2,
@@ -196,44 +240,34 @@
    "added": "2026-12-09"
   },
   {
-   "pri": 2,
-   "region": "Denmark",
-   "date": "2026-12-08",
-   "title": "Danish Defence cancels warfare software tender and hands it to a new AI centre",
-   "summary": "The expected contract, which Systematic, Terma and Netcompany were in line for, is cancelled. Danish Defence will instead build the software in-house with AI-driven development.",
-   "source": "Nordic Defence Watch",
-   "url": "https://nordicdefencewatch.com/news/policy/article19905328.ece",
-   "added": "2026-12-09"
-  },
-  {
-   "pri": 2,
-   "region": "Finland",
-   "date": "2026-12-08",
-   "title": "Finland's EUR 341 m Ukraine package includes new orders from Finnish industry",
-   "summary": "Finland's 36th aid package to Ukraine mixes army stocks with new orders from Finnish suppliers, including air defence. Total Finnish deliveries now reach EUR 4.2 bn.",
-   "source": "Nordic Defence Watch",
-   "url": "https://nordicdefencewatch.com/news/policy/article19906276.ece",
-   "added": "2026-12-09"
-  },
-  {
-   "pri": 2,
-   "region": "Sweden",
-   "date": "2026-12-08",
-   "title": "Sweden deploys Patriot to Poland to guard the Ukraine aid hub",
-   "summary": "Swedish troops with Patriot have taken over air defence of the logistics hub in Rzeszow from the Netherlands. It is Sweden's first international operation with Patriot.",
+   "pri": 3,
+   "region": "Ukraine",
+   "date": "2026-12-10",
+   "title": "Russia hits Kyiv with ballistic missiles",
+   "summary": "Russia fired two waves of ballistic missiles at Kyiv on the evening of 10 December and overnight. Monitoring channels counted 12 missiles. Strikes hit near the Southern Bridge and key infrastructure, and four people were killed in the region.",
    "source": "Kyiv Independent",
-   "url": "https://kyivindependent.com/sweden-deploys-patriot-system-to-poland-to-protect-ukrainian-logistics-hub/",
-   "added": "2026-12-09"
+   "url": "https://kyivindependent.com/russian-ballistic-missiles-rock-kyiv-infrastructure-facility-reportedly-hit/",
+   "added": "2026-12-11"
   },
   {
-   "pri": 2,
-   "region": "Sweden",
-   "date": "2026-12-08",
-   "title": "Saab teams up with Ukraine's Noctis on counter-drone technology",
-   "summary": "The agreement covers the Noctis Zirka interceptor drone and draws on Ukraine's experience against mass drone attacks.",
-   "source": "Nordic Defence Watch",
-   "url": "https://nordicdefencewatch.com/news/drones/article19905277.ece",
-   "added": "2026-12-09"
+   "pri": 3,
+   "region": "Ukraine",
+   "date": "2026-12-10",
+   "title": "Ballistic missile defence coalition to meet in Paris on 16 December",
+   "summary": "Macron and Zelensky agreed to convene Ukraine's anti-ballistic missile coalition in Paris on 16 December. The coalition was set up in July by Ukraine and nine European countries, including Norway, Sweden and Denmark.",
+   "source": "Kyiv Independent",
+   "url": "https://kyivindependent.com/macron-to-convene-ballistic-missile-defense-coalition-in-paris/",
+   "added": "2026-12-11"
+  },
+  {
+   "pri": 3,
+   "region": "Ukraine",
+   "date": "2026-12-10",
+   "title": "Ukraine destroys workshops at Russian drone maker in Taganrog",
+   "summary": "Ukraine's General Staff says it hit the Atlant-Aero plant, which designs and builds Russia's Molniya strike drones. Three workshops were destroyed. Russian officials report nine dead and 78 injured in the city.",
+   "source": "Kyiv Independent",
+   "url": "https://kyivindependent.com/ukraine-reportedly-strikes-drone-factory-in-russias-taganrog-at-least-27-injured/",
+   "added": "2026-12-11"
   },
   {
    "pri": 3,
@@ -286,34 +320,44 @@
    "added": "2026-12-09"
   },
   {
-   "pri": 3,
-   "region": "Ukraine",
-   "date": "2026-12-08",
-   "title": "U-Force builds a multiplayer combat simulator for drone crews and commanders",
-   "summary": "The Kommandor simulator builds 3D terrain from satellite and drone imagery. It trains coordination between drone operators, infantry and electronic warfare teams against people or AI.",
+   "pri": 4,
+   "region": "Europe",
+   "date": "2026-12-10",
+   "title": "Russia plans a new 40,000-strong army in Kaliningrad, Zelensky says",
+   "summary": "Citing Ukrainian intelligence, Zelensky says Russia plans a new combined arms army of more than 40,000 troops in Kaliningrad, up from about 3,000 today, with more infantry and aviation. He warned Russia is preparing more destabilisation operations in Europe.",
    "source": "Kyiv Independent",
-   "url": "https://kyivindependent.com/ukrainian-company-develops-multiplayer-combat-simulator-to-train-commanders-drone-operators/",
-   "added": "2026-12-09"
+   "url": "https://kyivindependent.com/russia-plans-to-form-new-army-of-over-40-000-troops-in-kaliningrad-zelensky-says/",
+   "added": "2026-12-11"
   },
   {
-   "pri": 3,
-   "region": "Ukraine",
-   "date": "2026-12-07",
-   "title": "Intercepted Russian plans run to April 2027 and target aid to Ukraine",
-   "summary": "Ukraine's commander-in-chief Mykhailo Drapatyi says Russia will not make significant territorial gains by the end of 2026 and is shifting to strikes on the rear and critical infrastructure. An intercepted document sets a timeline to April 2027. He named three Russian aims: blocking Western military aid, hybrid pressure on European countries and breaking civilian will.",
-   "source": "Defense Express",
-   "url": "https://en.defence-ua.com/news/ukrainian_cinc_drapatiy_reveals_russias_plans_by_april_2027_shares_intelligence_details_on_attacks_against_ukraine-20669.html",
-   "added": "2026-12-07"
+   "pri": 4,
+   "region": "Europe",
+   "date": "2026-12-10",
+   "title": "UK hires Anduril for GBP 27 m loyal wingman drones for Apache",
+   "summary": "The UK signed a GBP 27 m contract with Anduril UK under Project NYX, a GBP 220 m programme. The drones will scout, find targets, strike and do electronic warfare alongside Army Apache helicopters by 2030.",
+   "source": "Defence Industry Europe",
+   "url": "https://defence-industry.eu/anduril-wins-contract-to-develop-autonomous-loyal-wingman-drones-for-british-army-apache-attack-helicopters/",
+   "added": "2026-12-11"
   },
   {
-   "pri": 3,
-   "region": "Ukraine",
-   "date": "2026-12-07",
-   "title": "Europe outlines a framework for peace talks with Russia",
-   "summary": "Politico reports that Ukraine's European allies agreed a negotiating format with working groups on territory, ceasefire monitoring, security guarantees and European security. Sanctions relief would be gradual, and the EU is developing a snapback mechanism. Russia has not agreed to the format and no date is set for the next round.",
+   "pri": 4,
+   "region": "Europe",
+   "date": "2026-12-10",
+   "title": "EU agrees military mobility rules that include Ukraine",
+   "summary": "The EU agreed one set of military transport rules to speed up troop and equipment moves across Europe. Non-EU NATO countries, Ukraine and Moldova can be treated like member states in parts of the scheme.",
    "source": "Kyiv Independent",
-   "url": "https://kyivindependent.com/europe-outlines-framework-for-russia-peace-talks-develops-sanctions-snapback-mechanism-politico-reports/",
-   "added": "2026-12-07"
+   "url": "https://kyivindependent.com/eu-agrees-on-inclusion-of-ukraine-and-moldova-in-military-mobility-plans/",
+   "added": "2026-12-11"
+  },
+  {
+   "pri": 4,
+   "region": "Europe",
+   "date": "2026-12-09",
+   "title": "Germany approves more Patriot missiles through NATO's NSPA",
+   "summary": "The Bundestag budget committee approved buying more Patriot GEM-T missiles jointly with allies through the NATO Support and Procurement Agency, plus six other projects.",
+   "source": "Defence Industry Europe",
+   "url": "https://defence-industry.eu/germanys-bundestag-budget-committee-approves-purchase-of-more-patriot-gem-t-missiles-through-nato-agency/",
+   "added": "2026-12-11"
   },
   {
    "pri": 4,
@@ -353,48 +397,7 @@
    "summary": "President Trump said on 7 December the US would withdraw troops from Europe and other regions and suspend foreign aid, including to Ukraine, if Democrats force a shutdown. Congress faces an 11 December funding deadline. Republican Senator Thom Tillis called the threat a gift to Putin.",
    "source": "Kyiv Independent",
    "url": "https://kyivindependent.com/christmas-gift-for-putin-republican-senator-slams-trumps-threat-to-cut-ukraine-aid-withdraw-us-troops/",
-   "added": "2026-12-09",
-   "breaking": true
-  },
-  {
-   "pri": 4,
-   "region": "Europe",
-   "date": "2026-12-08",
-   "title": "Estonia: Europe could hold out against Russian air attacks for only a week",
-   "summary": "Estonia's defence minister says Russia could launch 200 Shahed-type drones a day in a war. Europe relies on fighter jets firing missiles costing EUR 300,000–500,000 each, and he calls for cheaper counter-drone systems.",
-   "source": "Kyiv Independent",
-   "url": "https://kyivindependent.com/europe-could-withstand-russian-air-attacks-on-scale-seen-in-ukraine-for-only-one-week-estonian-defense-minister-warns/",
    "added": "2026-12-09"
-  },
-  {
-   "pri": 4,
-   "region": "Europe",
-   "date": "2026-12-08",
-   "title": "NATO DIANA will fly its first space tech demos in 2027",
-   "summary": "The Silver Arrow I mission lets six companies test technology in orbit, led by Latvia's Deep Space Energy and including Sweden's BruhnBruhn Innovation. The first experiments go to the ISS in August 2027.",
-   "source": "Breaking Defense",
-   "url": "https://breakingdefense.com/2026/12/natos-diana-to-begin-first-on-orbit-space-technology-demos-in-2027/",
-   "added": "2026-12-09"
-  },
-  {
-   "pri": 4,
-   "region": "Europe",
-   "date": "2026-12-08",
-   "title": "Royal Navy ready to deploy robot submersibles against sea mines",
-   "summary": "The Royal Navy says its first autonomous system for destroying sea mines is ready to deploy worldwide, keeping sailors out of the minefield.",
-   "source": "Defence Industry Europe",
-   "url": "https://defence-industry.eu/royal-navy-ready-to-send-robot-submersibles-after-sea-mines-keeping-sailors-out-of-the-minefield/",
-   "added": "2026-12-09"
-  },
-  {
-   "pri": 4,
-   "region": "Europe",
-   "date": "2026-12-07",
-   "title": "Quantum Systems wins NATO framework contract for Twister drones",
-   "summary": "Germany's Quantum Systems has a multi-year framework contract with the NATO Support and Procurement Agency for Twister reconnaissance drones. NATO members can now buy the drones and support through one NATO contract.",
-   "source": "Militarnyi",
-   "url": "https://militarnyi.com/en/news/quantum-systems-nato-twister-drone-purchase/",
-   "added": "2026-12-08"
   }
  ],
  "press": [
@@ -410,6 +413,19 @@
    "tldr": "Yards are lining up; pitch your systems to the bidders now.",
    "url": "https://www.fma.no/aktuelt-og-media/2026/viktig-milepael-i-anskaffelsen-av-nye-standardiserte-fartoy",
    "added": "2026-12-10"
+  },
+  {
+   "id": "fors-simula-fsan",
+   "org": "Forsvaret",
+   "date": "2026-12-09",
+   "type": "Aktuelt",
+   "titleNo": "Simula og Forsvarets sanitet samarbeider for økt digitalisering",
+   "title": "Simula and the Armed Forces Medical Services cooperate on digitalisation",
+   "summary": "The Armed Forces Medical Services (FSAN) and Simula Research Laboratory signed an agreement to work more closely together. It is part of the wider digital transformation of the Armed Forces towards a more data-driven defence. The head of FSAN points to a NATO ACT study showing large efficiency gains from digitalising military medicine. The two are applying together for a new Research Council centre for defence capability, security and preparedness, focused on civil-military health preparedness in Northern Norway. Simula would lead work on data, models, simulation and trustworthy AI decision support.",
+   "startup": "Military medicine wants data sharing, logistics and AI decision support. Inference: health-tech and AI startups can approach Simula about joining the centre application before the 20 January 2027 deadline.",
+   "tldr": "Military medicine is going digital; health and AI startups should get involved.",
+   "url": "https://www.forsvaret.no/aktuelt-og-presse/aktuelt/simula-og-forsvarets-sanitet-samarbeider-for-okt-digitalisering",
+   "added": "2026-12-11"
   },
   {
    "id": "fma-k9-simulators",
@@ -540,19 +556,6 @@
    "tldr": "Startups can apply alone for up to NOK 50 m from 2027.",
    "url": "https://www.regjeringen.no/no/aktuelt/norske-sma-og-mellomstore-bedrifter-vil-kunne-fa-opp-mot-50-millioner-til-ny-forsvarsteknologi/id3195117/",
    "added": "2026-12-01"
-  },
-  {
-   "id": "fors-framework-agreements",
-   "org": "Forsvaret",
-   "date": "2026-11-27",
-   "type": "Fakta om saken",
-   "titleNo": "Fakta om rammeavtaler i Forsvaret: Dette gjør vi",
-   "title": "Facts about framework agreements in Forsvaret: what we are doing",
-   "summary": "Forsvaret says missing framework agreements cause problems for units, and the Office of the Auditor General has confirmed weaknesses in how agreements are followed up. Causes include limited capacity, trouble recruiting procurement staff and poor digital tools. Forsvaret has created local purchasing units and raised local purchasing limits. FMA and Forsvaret will move to fewer, broader agreements with longer terms, and FMA and Forsvarsbygg are now responsible for signing framework agreements.",
-   "startup": "Inference: fewer, larger and longer framework agreements make it harder to get in as a small supplier, so partnering with a prime or bidding through dynamic purchasing systems matters more. Higher local purchasing limits may help small direct sales to units.",
-   "tldr": "Fewer, bigger framework deals ahead: partner up or use dynamic purchasing systems.",
-   "url": "https://www.forsvaret.no/aktuelt-og-presse/aktuelt/fakta-om-saken/rammeavtaler",
-   "added": "2026-11-28"
   }
  ],
  "toolkit": [
@@ -1292,14 +1295,14 @@
   },
   {
    "id": "diana-2027",
-   "title": "NATO DIANA challenge programme",
+   "title": "NATO DIANA Momentum Challenges",
    "funder": "NATO DIANA",
    "status": "closed",
    "deadline": null,
-   "amount": "EUR 100k Phase 1 + 200 test centres",
+   "amount": "EUR 100k in the accelerator, up to EUR 300k more in Mission Track",
    "who": "Companies registered in NATO countries",
-   "tldr": "2027 call closed 3 July 2026. Prepare now for the next call, usually mid-year.",
-   "url": "https://www.diana.nato.int/challenges.html"
+   "tldr": "The 2027 cohort of 140 was named on 10 December. Next call usually opens around June; an Ignite Challenge for early-stage tech comes in autumn 2027.",
+   "url": "https://www.diana.nato.int/en/challenges/challenges/momentum"
   },
   {
    "id": "edf-2026",
@@ -3301,6 +3304,16 @@
    "what": "Norwegian shipbuilder owned by Fincantieri, bidding as prime with Kongsberg for Norway's new standardised navy and coast guard vessels.",
    "url": "https://www.vard.com/",
    "added": "2026-12-10"
+  },
+  {
+   "name": "Munin Dynamics",
+   "country": "Norway",
+   "region": "Norway",
+   "segment": "Counter-drone & air defence",
+   "type": "Startup",
+   "what": "Builds counter-drone interceptor missiles designed for mass production; picked for the NATO DIANA 2027 cohort.",
+   "url": "https://munindynamics.com/",
+   "added": "2026-12-11"
   }
  ]
 }
