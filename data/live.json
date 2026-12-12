@@ -1,84 +1,100 @@
 {
- "updatedAt": "2026-12-11T08:26:24+01:00",
+ "updatedAt": "2026-12-12T08:50:40+01:00",
  "situation": [
   {
    "region": "Norway",
    "level": "elevated",
-   "text": "Four Norwegian companies are in NATO DIANA's new 2027 accelerator cohort, which starts in January. The Army has published its concept for drones and uncrewed systems, and FMA will send tender documents for the new standardised vessels in the new year. Russia keeps expanding military sites near the Norwegian and Finnish borders.",
+   "text": "Norwegian F-35s have scrambled at least 89 times this year to identify aircraft, more than double the 41 in all of 2025. Putin confirmed that Prime Minister Støre and Finland's president asked him to keep the war out of the Baltic Sea. He said he has no plans to widen it there, but threatened to answer attacks on Russian ships in other waters, including in the north.",
    "sources": [
     {
-     "label": "NATO DIANA",
-     "url": "https://www.diana.nato.int/en/news---insights/news/latest-news/nato-diana-announces-2027-innovator-cohort-as-diana-evolves-to-m"
+     "label": "Forsvarets forum",
+     "url": "https://www.forsvaretsforum.no/innenriks-luft-luftforsvaret/dobbelt-sa-mange-utrykninger-med-f-35-i-ar/537910"
     },
     {
-     "label": "Forsvaret",
-     "url": "https://www.forsvaret.no/aktuelt-og-presse/aktuelt/haeren-legger-fram-planen-for-droner-og-ubemannede-systemer"
-    },
-    {
-     "label": "High North News",
-     "url": "https://en.highnorthnews.com/notice/1127234"
+     "label": "Forsvarets forum",
+     "url": "https://www.forsvaretsforum.no/finland-jonas-gahr-store-norge/nevnte-samtalen-med-store-og-stubb/537596"
     }
    ]
   },
   {
    "region": "The Nordics",
    "level": "elevated",
-   "text": "Denmark has put its first Modrin counter-drone vehicles into service, and an expert panel wants standby deals so factories can switch to defence production in a crisis. Danish newcomers still say clearances and late buyer contact keep them out. Sweden's new government is keeping its Ukraine support and military build-up on track.",
+   "text": "Denmark is putting an IT division and an innovation staff directly under its Chief of Defence to speed up digital warfare. Greenland's prime minister says he is working to secure a NATO mission there. Saab has a SEK 2.9 bn order for CV90 fire control systems, with deliveries from 2028.",
    "sources": [
     {
-     "label": "Nordic Defence Watch",
-     "url": "https://nordicdefencewatch.com/news/production/article19913331.ece"
+     "label": "Nordic Defence Sector",
+     "url": "https://nordicdefencesector.com/en/article/danish-chief-of-defence-gets-it-department-and-innovation-staff"
+    },
+    {
+     "label": "High North News",
+     "url": "https://www.highnorthnews.com/notice/1127539"
     },
     {
      "label": "Nordic Defence Watch",
-     "url": "https://nordicdefencewatch.com/news/policy/article19915101.ece"
-    },
-    {
-     "label": "Breaking Defense",
-     "url": "https://breakingdefense.com/2026/12/new-swedish-cabinet-sticking-to-ukraine-support-own-military-expansion-official/"
+     "url": "https://nordicdefencewatch.com/news/production/article19917017.ece"
     }
    ]
   },
   {
    "region": "Ukraine",
    "level": "war",
-   "text": "Russia hit Kyiv with two waves of ballistic missiles on 10 December and keeps striking energy and cities. Ukraine is short of Patriot interceptors, and the anti-ballistic missile coalition, which includes Norway, meets in Paris on 16 December. Ukraine keeps striking Russian drone factories, most recently in Taganrog.",
+   "text": "Trump says Putin has agreed to short holiday ceasefires, starting with 31 December to 2 January, and to a swap of 3,404 prisoners. Until then the war goes on: Russian strikes on buses in Zaporizhzhia killed 27 people on 11 December, and a car bomb in Kyiv killed a Ukrainian general. ISW says neither side advanced that day.",
    "sources": [
     {
      "label": "Kyiv Independent",
-     "url": "https://kyivindependent.com/russian-ballistic-missiles-rock-kyiv-infrastructure-facility-reportedly-hit/"
+     "url": "https://kyivindependent.com/putin-agreed-to-holiday-ceasefire-over-new-year-and-orthodox-christmas-trump-says-despite-russias-repeated-truce-violations/"
     },
     {
      "label": "Kyiv Independent",
-     "url": "https://kyivindependent.com/macron-to-convene-ballistic-missile-defense-coalition-in-paris/"
+     "url": "https://kyivindependent.com/russian-attack-on-public-minibus-in-zaporizhzhia-kills-5-injures-7/"
     },
     {
-     "label": "Kyiv Independent",
-     "url": "https://kyivindependent.com/ukraine-reportedly-strikes-drone-factory-in-russias-taganrog-at-least-27-injured/"
+     "label": "ISW via Kyiv Post",
+     "url": "https://www.kyivpost.com/post/92759"
     }
    ]
   },
   {
    "region": "Europe",
    "level": "elevated",
-   "text": "Zelensky says Russia plans a new army of more than 40,000 troops in Kaliningrad, and Putin repeated nuclear threats against NATO on 10 December. US government funding runs out on 11 December, and Trump has threatened to pull troops from Europe if it shuts down. The EU agreed common military mobility rules that include Ukraine.",
+   "text": "A state-owned explosives plant outside Belgrade blew up early on 12 December; the cause is not known. The US Senate passed a funding bill that averts a shutdown, the trigger Trump had set for pulling troops from Europe. Zelensky says Russia plans a new army of more than 40,000 troops in Kaliningrad.",
    "sources": [
     {
      "label": "Kyiv Independent",
-     "url": "https://kyivindependent.com/russia-plans-to-form-new-army-of-over-40-000-troops-in-kaliningrad-zelensky-says/"
+     "url": "https://kyivindependent.com/massive-blasts-rock-serbias-belgrade-in-possible-factory-explosion/"
+    },
+    {
+     "label": "Breaking Defense",
+     "url": "https://breakingdefense.com/2026/12/senate-averts-shutdown-passes-funding-stopgap-with-money-for-dod-ai-shipbuilding/"
     },
     {
      "label": "Kyiv Independent",
-     "url": "https://kyivindependent.com/putin-uses-year-end-press-conference-to-double-down-on-war-threaten-nato-and-invoke-roman-empire/"
-    },
-    {
-     "label": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/9/us-house-passes-stopgap-funding-bill-as-government-shutdown-looms"
+     "url": "https://kyivindependent.com/russia-plans-to-form-new-army-of-over-40-000-troops-in-kaliningrad-zelensky-says/"
     }
    ]
   }
  ],
  "news": [
+  {
+   "pri": 1,
+   "region": "Norway",
+   "date": "2026-12-11",
+   "title": "Ulstein stays out of the race for Norway's standardised vessels",
+   "summary": "Ulstein Verft did not apply to prequalify for the new navy and coast guard vessels. CEO Gunvor Ulstein calls FMA's contract terms very unbalanced against the yards and far from market standard. NRK reports that yards were asked to show NOK 1 bn in equity and NOK 4 bn in average yearly revenue, which Ulstein cannot meet alone.",
+   "source": "NRK",
+   "url": "https://www.nrk.no/artikkel/ulstein-verft-snur-avstar-fra-historisk-milliardkontrakt-1535583",
+   "added": "2026-12-12"
+  },
+  {
+   "pri": 1,
+   "region": "Norway",
+   "date": "2026-12-11",
+   "title": "Norwegian F-35 scrambles more than double in a year",
+   "summary": "F-35s have taken off at least 89 times so far in 2026 to identify aircraft in or near Norwegian airspace, and identified 120 planes. In all of 2025 there were 41 scrambles and 53 planes. The figures were last updated on 26 November.",
+   "source": "Forsvarets forum",
+   "url": "https://www.forsvaretsforum.no/innenriks-luft-luftforsvaret/dobbelt-sa-mange-utrykninger-med-f-35-i-ar/537910",
+   "added": "2026-12-12"
+  },
   {
    "pri": 1,
    "region": "Norway",
@@ -140,24 +156,34 @@
    "added": "2026-12-10"
   },
   {
-   "pri": 1,
-   "region": "Norway",
-   "date": "2026-12-09",
-   "title": "Andøya Spaceport gets a state zoning plan",
-   "summary": "The government will run the zoning plan for Andøya Spaceport as a state plan, with Forsvarsbygg drawing it up. The plan is to make room for a new launch pad funded in the 2027 budget. The defence minister says there is a growing need to test missile systems from Andøya and the sea outside, and a concept study on spaceport, missile testing and naval exercises is due in spring 2027.",
-   "source": "Regjeringen",
-   "url": "https://www.regjeringen.no/no/aktuelt/planarbeidet-for-andoya-spaceport-gjennomfores-som-statlig-reguleringsplan/id3196228/",
-   "added": "2026-12-09"
+   "pri": 2,
+   "region": "Denmark",
+   "date": "2026-12-11",
+   "title": "Danish Chief of Defence gets his own IT division and innovation staff",
+   "summary": "Defence Minister Jeppe Bruus is moving IT and innovation closer to the soldiers. The materiel director role moves from the procurement agency to the ministry, to give work with industry more strategic weight. A defence industrial action plan is being drawn up.",
+   "source": "Nordic Defence Sector",
+   "url": "https://nordicdefencesector.com/en/article/danish-chief-of-defence-gets-it-department-and-innovation-staff",
+   "added": "2026-12-12"
   },
   {
-   "pri": 1,
-   "region": "Norway",
-   "date": "2026-12-08",
-   "title": "New strategy to bring more tech skills into the defence sector",
-   "summary": "The defence and education ministries have launched a strategy with 18 measures to give the Armed Forces better access to technology skills. It covers building skills in-house, buying them from outside the sector, and borrowing or sharing them with civilian companies and universities.",
-   "source": "Regjeringen",
-   "url": "https://www.regjeringen.no/no/aktuelt/ny-strategi-for-teknologikompetanse-i-forsvarssektoren/id3196062/",
-   "added": "2026-12-09"
+   "pri": 2,
+   "region": "Sweden",
+   "date": "2026-12-11",
+   "title": "Saab wins SEK 2.9 bn order for CV90 sights and fire control",
+   "summary": "BAE Systems ordered Saab's UTAAS sight and fire control system for the CV90. Deliveries run from 2028 to 2032. Norway is among the countries that use the CV90.",
+   "source": "Nordic Defence Watch",
+   "url": "https://nordicdefencewatch.com/news/production/article19917017.ece",
+   "added": "2026-12-12"
+  },
+  {
+   "pri": 2,
+   "region": "Finland",
+   "date": "2026-12-11",
+   "title": "Leonardo moves to raise its Avio stake after Iceye's EUR 2 bn bid",
+   "summary": "Finnish satellite company Iceye made a EUR 2 bn cash offer for Italian space and missile propulsion firm Avio. Leonardo's board has now approved a possible increase of its own stake from 18% to 29.9%. Italy is reviewing the deal under its rules for strategic companies.",
+   "source": "Defense News",
+   "url": "https://www.defensenews.com/industry/2026/12/11/italy-weighs-sovereignty-fallout-of-iceyes-bid-for-avio-leonardo-to-up-its-stake/",
+   "added": "2026-12-12"
   },
   {
    "pri": 2,
@@ -201,53 +227,74 @@
   },
   {
    "pri": 2,
-   "region": "Sweden",
-   "date": "2026-12-10",
-   "title": "Hägglunds to sign key CV90 supplier contracts by Christmas",
-   "summary": "The CEO says deals with about ten major suppliers are fully negotiated. Hägglunds is adding second sources and building partner networks in each country that buys the CV90.",
-   "source": "Nordic Defence Watch",
-   "url": "https://nordicdefencewatch.com/news/production/article19897144.ece",
-   "added": "2026-12-10"
-  },
-  {
-   "pri": 2,
-   "region": "Finland",
-   "date": "2026-12-09",
-   "title": "Saab's Combitech becomes a strategic partner of the Finnish Defence Forces",
-   "summary": "The agreement covers maintenance, development and resilience of the forces' communication, information and simulation systems, in peacetime and in crisis. Neither side has disclosed its value or length.",
-   "source": "Nordic Defence Watch",
-   "url": "https://nordicdefencewatch.com/news/policy/article19909153.ece",
-   "added": "2026-12-10"
-  },
-  {
-   "pri": 2,
-   "region": "Denmark",
-   "date": "2026-12-09",
-   "title": "Danish companies form an alliance to get into defence supply chains",
-   "summary": "A new foundation chaired by former minister Karsten Lauritzen will help Danish firms win work from foreign defence suppliers. Those suppliers owe Danish industry more than DKK 30 bn in industrial cooperation.",
-   "source": "Nordic Defence Watch",
-   "url": "https://nordicdefencewatch.com/news/policy/article19909036.ece",
-   "added": "2026-12-09"
-  },
-  {
-   "pri": 2,
    "region": "Denmark",
    "date": "2026-12-08",
-   "title": "Denmark puts drones ahead of more tanks after Ukraine review",
-   "summary": "Denmark's heavy brigade will get air and ground drones and counter-drone systems. The navy is buying Orca naval drones as a first step towards a hybrid fleet.",
-   "source": "Nordic Defence Watch",
-   "url": "https://nordicdefencewatch.com/news/policy/article19907755.ece",
-   "added": "2026-12-09"
+   "title": "Denmark puts DKK 524 m into defence research, with Kongsberg as a partner",
+   "summary": "About DKK 410 m goes to two new centres. One works on navigation without satellites and on quantum sensors, with Terma and Kongsberg among the partners. The other covers care of severely wounded soldiers. Six more projects share DKK 114 m, and the fund decides in spring 2027 how to use the remaining DKK 175 m.",
+   "source": "Nordic Defence Sector",
+   "url": "https://nordicdefencesector.com/en/article/innovation-fund-denmark-awards-dkk-524-million-to-defence-technology",
+   "added": "2026-12-12"
+  },
+  {
+   "pri": 3,
+   "region": "Ukraine",
+   "date": "2026-12-11",
+   "title": "Trump announces holiday ceasefire and a swap of 3,404 prisoners",
+   "summary": "Trump says Putin agreed to pause fighting from 31 December to 2 January and from 6 to 8 January. ISW says both sides have agreed on the New Year window but not on the Christmas dates. Russia has broken earlier truces.",
+   "source": "Kyiv Independent",
+   "url": "https://kyivindependent.com/putin-agreed-to-holiday-ceasefire-over-new-year-and-orthodox-christmas-trump-says-despite-russias-repeated-truce-violations/",
+   "added": "2026-12-12",
+   "breaking": true
+  },
+  {
+   "pri": 3,
+   "region": "Ukraine",
+   "date": "2026-12-11",
+   "title": "Ukraine uses its Klyn drone swarm in combat for the first time",
+   "summary": "The system lets one operator control a group of drones. The General Staff says it uses existing drones, works without navigation systems, resists jamming and struck its target. The next step is to spread it across the military.",
+   "source": "Kyiv Independent",
+   "url": "https://kyivindependent.com/ukraine-reports-first-successful-use-of-drone-swarm-technology-in-combat/",
+   "added": "2026-12-12"
+  },
+  {
+   "pri": 3,
+   "region": "Ukraine",
+   "date": "2026-12-11",
+   "title": "Russia plans 200 jet-powered drones a day in 2027, Ukraine says",
+   "summary": "Ukraine's military intelligence says Russia wants to launch at least 200 jet-powered attack drones daily next year. That is nearly double the 107 launched on the night of 10 to 11 December. Ukraine is already short of air defence missiles.",
+   "source": "Kyiv Independent",
+   "url": "https://kyivindependent.com/russia-plans-to-launch-at-least-200-jet-powered-drones-daily-against-ukraine-in-2027-intelligence-official-says/",
+   "added": "2026-12-12"
+  },
+  {
+   "pri": 3,
+   "region": "Ukraine",
+   "date": "2026-12-11",
+   "title": "Car bomb in Kyiv kills a Ukrainian general",
+   "summary": "Brigadier General Serhii Sirchenko and three others died in central Kyiv, a law enforcement source says. ISW says Russian agents were likely behind it, and that it would be the first time Russia has assassinated a Ukrainian general in the full-scale war.",
+   "source": "Kyiv Independent",
+   "url": "https://kyivindependent.com/deadly-car-explosion-rocks-central-kyiv-kills-4/",
+   "added": "2026-12-12"
+  },
+  {
+   "pri": 3,
+   "region": "Ukraine",
+   "date": "2026-12-11",
+   "title": "Russian strikes on buses in Zaporizhzhia kill 27",
+   "summary": "Two attacks on public transport killed 27 people, including a child, and injured 50. Zelensky said Russia knew it was hitting a city bus.",
+   "source": "Kyiv Independent",
+   "url": "https://kyivindependent.com/russian-attack-on-public-minibus-in-zaporizhzhia-kills-5-injures-7/",
+   "added": "2026-12-12"
   },
   {
    "pri": 3,
    "region": "Ukraine",
    "date": "2026-12-10",
-   "title": "Russia hits Kyiv with ballistic missiles",
-   "summary": "Russia fired two waves of ballistic missiles at Kyiv on the evening of 10 December and overnight. Monitoring channels counted 12 missiles. Strikes hit near the Southern Bridge and key infrastructure, and four people were killed in the region.",
-   "source": "Kyiv Independent",
-   "url": "https://kyivindependent.com/russian-ballistic-missiles-rock-kyiv-infrastructure-facility-reportedly-hit/",
-   "added": "2026-12-11"
+   "title": "EU gives Brave1 EUR 35 m to fund at least 175 defence tech projects",
+   "summary": "The European Commission signed a grant agreement with Brave1 on 10 December. Startups and small firms can get up to EUR 200,000 per project. The money comes from the EU's defence industry programme, EDIP.",
+   "source": "Interfax-Ukraine",
+   "url": "https://en.interfax.com.ua/news/economic/1250930.html",
+   "added": "2026-12-12"
   },
   {
    "pri": 3,
@@ -263,16 +310,6 @@
    "pri": 3,
    "region": "Ukraine",
    "date": "2026-12-10",
-   "title": "Ukraine destroys workshops at Russian drone maker in Taganrog",
-   "summary": "Ukraine's General Staff says it hit the Atlant-Aero plant, which designs and builds Russia's Molniya strike drones. Three workshops were destroyed. Russian officials report nine dead and 78 injured in the city.",
-   "source": "Kyiv Independent",
-   "url": "https://kyivindependent.com/ukraine-reportedly-strikes-drone-factory-in-russias-taganrog-at-least-27-injured/",
-   "added": "2026-12-11"
-  },
-  {
-   "pri": 3,
-   "region": "Ukraine",
-   "date": "2026-12-10",
    "title": "US senator presses Musk and Hegseth over Starshield limits in Ukraine",
    "summary": "Starshield, the military version of Starlink, has been restricted in Ukraine for several weeks, most recently over Russian-occupied territory. Senator Ruben Gallego met Ukrainian officials and criticised the slowdown.",
    "source": "Kyiv Independent",
@@ -280,44 +317,34 @@
    "added": "2026-12-10"
   },
   {
-   "pri": 3,
-   "region": "Ukraine",
-   "date": "2026-12-09",
-   "title": "Zelensky: no US Patriot interceptors since September",
-   "summary": "President Zelensky told The Telegraph that Ukraine has received no Patriot missiles from the US since September and does not know why. The gap covers both PAC-3 MSE and PAC-2 GEM-T, which Ukraine needs against ballistic missiles.",
-   "source": "Defence Industry Europe",
-   "url": "https://defence-industry.eu/zelenskyy-says-u-s-has-sent-ukraine-no-patriot-missiles-since-september-leaving-ballistic-defense-thin/",
-   "added": "2026-12-10"
-  },
-  {
-   "pri": 3,
-   "region": "Ukraine",
-   "date": "2026-12-09",
-   "title": "Ukraine has downed more than 500,000 Russian drones this year",
-   "summary": "The Ministry of Defence says about 291,000 were fixed-wing, 167,000 multirotor and 42,600 Shahed-type. Every hit is filmed, logged in the DELTA combat system and checked by Brave1.",
-   "source": "Defence Industry Europe",
-   "url": "https://defence-industry.eu/ukraine-says-it-has-taken-out-more-than-half-a-aillion-russian-drones-this-year-including-42600-shaheds/",
-   "added": "2026-12-10"
-  },
-  {
-   "pri": 3,
-   "region": "Ukraine",
-   "date": "2026-12-09",
-   "title": "Greece stops funding NATO's PURL arms purchases for Ukraine",
-   "summary": "Greece has told NATO it will not contribute more to PURL, which buys US-made weapons for Ukraine, Kathimerini reports. It comes as Ukraine runs short of Patriot interceptors.",
+   "pri": 4,
+   "region": "Europe",
+   "date": "2026-12-12",
+   "title": "Large explosion at Serbian explosives plant near Belgrade",
+   "summary": "A large blast hit the state-owned Prva Iskra plant in Baric at about 03:30 on 12 December, followed by smaller ones. Several people are reported injured and nearby homes were damaged. The cause is not yet clear.",
    "source": "Kyiv Independent",
-   "url": "https://kyivindependent.com/greece-to-halt-contribution-to-nato-initiative-buying-arms-for-ukraine/",
-   "added": "2026-12-10"
+   "url": "https://kyivindependent.com/massive-blasts-rock-serbias-belgrade-in-possible-factory-explosion/",
+   "added": "2026-12-12"
   },
   {
-   "pri": 3,
-   "region": "Ukraine",
-   "date": "2026-12-08",
-   "title": "AI-guided interceptor drone downs a jet-powered Geran-5 head-on",
-   "summary": "Ukraine says a Merops AS4 interceptor with guidance from Perennial Autonomy hit a Russian Geran-5 from the front. A head-on hit needs less speed than a chase but leaves too little time for a human to aim, so the guidance is autonomous.",
-   "source": "Kyiv Independent",
-   "url": "https://kyivindependent.com/ai-guided-drone-takes-down-geran-5-head-on-ukraine-says/",
-   "added": "2026-12-09"
+   "pri": 4,
+   "region": "Europe",
+   "date": "2026-12-11",
+   "title": "US Senate averts shutdown",
+   "summary": "The Senate voted 82 to 14 for a bill that funds the government until 19 March. It now goes to President Trump, who had threatened to pull troops from Europe and stop Ukraine aid if there was a shutdown.",
+   "source": "Breaking Defense",
+   "url": "https://breakingdefense.com/2026/12/senate-averts-shutdown-passes-funding-stopgap-with-money-for-dod-ai-shipbuilding/",
+   "added": "2026-12-12"
+  },
+  {
+   "pri": 4,
+   "region": "Europe",
+   "date": "2026-12-11",
+   "title": "Estonia picks CSG to build the first RDX explosives plant in the Baltics",
+   "summary": "Czech group CSG takes 49% of state-owned Hexest Materials. The plant will cost up to EUR 176 m, with production due to start in 2028. It will supply other ammunition makers in allied countries too.",
+   "source": "Defense News",
+   "url": "https://www.defensenews.com/global/europe/2026/12/11/estonia-selects-csg-to-build-nations-explosives-plant/",
+   "added": "2026-12-12"
   },
   {
    "pri": 4,
@@ -363,41 +390,11 @@
    "pri": 4,
    "region": "Europe",
    "date": "2026-12-09",
-   "title": "US House passes stopgap bill as shutdown deadline nears",
-   "summary": "The House voted 344 to 74 to fund most of the government through March. It is unclear if the Senate will pass it before the deadline at midnight on Friday 11 December. President Trump has threatened to pull troops from Europe and cut Ukraine aid if there is a shutdown.",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/news/2026/12/9/us-house-passes-stopgap-funding-bill-as-government-shutdown-looms",
-   "added": "2026-12-10"
-  },
-  {
-   "pri": 4,
-   "region": "Europe",
-   "date": "2026-12-09",
-   "title": "France starts work on a 2,500 km conventional ballistic missile",
-   "summary": "The French procurement agency DGA has hired ArianeGroup for a two-year risk reduction study. A development contract is due in 2028 and the missile should enter service in 2035-36.",
-   "source": "Defence Industry Europe",
-   "url": "https://defence-industry.eu/france-launches-push-for-2500km-conventional-ballistic-missile-taps-arianegroup-for-initial-study/",
-   "added": "2026-12-10"
-  },
-  {
-   "pri": 4,
-   "region": "Europe",
-   "date": "2026-12-09",
    "title": "EU Arctic cable hub could grow to track the shadow fleet",
    "summary": "An EU official says the planned hub to protect Arctic undersea cables could become a wider maritime and air surveillance centre. It could be funded through an open Digital Europe call that all member states can apply to.",
    "source": "Nordic Defence Watch",
    "url": "https://nordicdefencewatch.com/news/policy/article19906847.ece",
    "added": "2026-12-10"
-  },
-  {
-   "pri": 4,
-   "region": "Europe",
-   "date": "2026-12-08",
-   "title": "Trump threatens to pull US troops from Europe and stop Ukraine aid if the government shuts down",
-   "summary": "President Trump said on 7 December the US would withdraw troops from Europe and other regions and suspend foreign aid, including to Ukraine, if Democrats force a shutdown. Congress faces an 11 December funding deadline. Republican Senator Thom Tillis called the threat a gift to Putin.",
-   "source": "Kyiv Independent",
-   "url": "https://kyivindependent.com/christmas-gift-for-putin-republican-senator-slams-trumps-threat-to-cut-ukraine-aid-withdraw-us-troops/",
-   "added": "2026-12-09"
   }
  ],
  "press": [
@@ -796,6 +793,20 @@
    "summary": "Tracks military, financial and humanitarian aid to Ukraine by country.",
    "url": "https://www.ifw-kiel.de/topics/war-against-ukraine/ukraine-support-tracker/",
    "tldr": "Shows who funds Ukraine and how much, so you can see where the money is."
+  },
+  {
+   "title": "Nordic Defence Tech Report 2026",
+   "publisher": "Dealroom and Danske Bank Growth",
+   "date": "2026-11-16",
+   "tags": [
+    "Nordics",
+    "Data",
+    "Funding"
+   ],
+   "summary": "Maps where capital goes in Nordic defence and dual-use startups. The companies are worth a combined USD 26.3 bn, up from USD 10.3 bn in 2025. Finnish startups have raised USD 357 per inhabitant since 2025, against USD 9 in Norway. Nordic investors supplied 61% of the money in rounds up to USD 15 m. Key charts are open; the full report needs a sign-up.",
+   "tldr": "Norway lags Finland badly on defence funding; look to Nordic investors first.",
+   "url": "https://dealroom.co/reports/nordic-defence-tech-report-2026/",
+   "added": "2026-12-12"
   }
  ],
  "calendar": [
@@ -918,6 +929,20 @@
    "url": "https://nordicdefencesector.com/events/arctic-lion-defence-summit"
   },
   {
+   "id": "anti-ballistic-coalition-paris",
+   "title": "Anti-Ballistic Missile Coalition meeting",
+   "start": "2026-12-16",
+   "end": "2026-12-16",
+   "approx": false,
+   "city": "Paris",
+   "country": "France",
+   "kind": "Ministerial",
+   "org": "France and Ukraine (Norway is a founding member)",
+   "tldr": "Closed leaders' meeting on missile defence for Ukraine; watch for joint purchases and production plans.",
+   "url": "https://kyivindependent.com/macron-to-convene-ballistic-missile-defense-coalition-in-paris/",
+   "added": "2026-12-12"
+  },
+  {
    "id": "dark-drones-2027",
    "title": "Dark Drones",
    "start": "2027-01-28",
@@ -941,8 +966,8 @@
    "country": "Norway",
    "kind": "Conference",
    "org": "Norwegian Atlantic Committee (formerly Leangkollen)",
-   "tldr": "Norway's main security-policy conference, usually in the first half of February. Dates not yet announced.",
-   "url": "https://atlanterhavskomiteen.no/en/leangkollen-security-conference"
+   "tldr": "Norway's main security-policy conference, usually in early February. Venue is the Oslo University Aula; dates not yet announced.",
+   "url": "https://www.atlanterhavskomiteen.no/osc2027/"
   },
   {
    "id": "secd-day-2027",
@@ -1171,26 +1196,27 @@
    "added": "2026-12-06"
   },
   {
-   "id": "fr-iou",
-   "title": "Innovative public procurement (Innovative offentlige anskaffelser)",
-   "funder": "Research Council of Norway",
-   "status": "closed",
+   "id": "brave1-usi",
+   "title": "Ukraine Support Instrument grants via Brave1",
+   "funder": "European Commission (EDIP), run by Brave1",
+   "status": "upcoming",
    "deadline": null,
-   "amount": "Project support",
-   "who": "Public-sector buyers apply; startups join as the supplier side",
-   "tldr": "Closed on 1 December 2026. Watch for the next round and line up a public buyer early.",
-   "url": "https://www.forskningsradet.no/utlysninger/2026/innovative-offentlige-anskaffelser/"
+   "amount": "Up to EUR 200,000 per project; EUR 35 m in total",
+   "who": "Ukrainian and EU startups and SMEs, TRL 4+; Norway is not named",
+   "tldr": "Opens early 2027. Norwegian firms should ask Brave1 if they qualify, or apply through a Ukrainian or EU partner.",
+   "url": "https://eu.brave1.tech/",
+   "added": "2026-12-12"
   },
   {
    "id": "fr-naerings-phd",
    "title": "Industrial PhD (Nærings-ph.d.)",
    "funder": "Research Council of Norway",
-   "status": "closed",
+   "status": "upcoming",
    "deadline": null,
-   "amount": "NOK 145.8 m in total; 36–48 month projects",
+   "amount": "Not stated for 2027 (2026 round: NOK 145.8 m in total)",
    "who": "Norwegian companies with a PhD candidate and a university partner",
-   "tldr": "Closed 7 December. The call runs every year; plan a PhD on your core tech for the 2027 round.",
-   "url": "https://www.forskningsradet.no/utlysninger/2026/narings-phd-doktorgradsprosjekt-bedrift-2026/",
+   "tldr": "The 2027 call is announced with rolling intake, but details are not out. Line up a PhD candidate and university now.",
+   "url": "https://www.forskningsradet.no/utlysninger/2027/narings-ph.d.-doktorgradsprosjekt-bedrift/",
    "added": "2026-11-23"
   },
   {
@@ -1290,8 +1316,8 @@
    "deadline": null,
    "amount": "EUR 20 m programme",
    "who": "Ukrainian and Norwegian defence startups (drones, AI)",
-   "tldr": "The Norway–Ukraine startup programme. Watch FFI and Brave1 for the next call.",
-   "url": "https://digitalstate.gov.ua/news/tech/brave-norway-eur20m-to-boost-defense-innovation-between-ukraine-and-norway"
+   "tldr": "Calls were delayed by Ukrainian export control rules, FFI said in September. Watch FFI and Brave1 for new dates.",
+   "url": "https://nordicdefencesector.com/en/article/export-control-issues-delay-brave-norway-funding-calls"
   },
   {
    "id": "diana-2027",
@@ -1361,17 +1387,6 @@
    "tldr": "Boat builders and makers of small autonomous or crewed patrol craft should apply by 12 January.",
    "url": "https://www.doffin.no/notices/2026-118790",
    "added": "2026-12-04"
-  },
-  {
-   "id": "p1118-pq",
-   "title": "P1118 standardized vessels: prequalification",
-   "buyer": "FMA",
-   "value": "Not stated",
-   "published": "2026-11-06",
-   "deadline": null,
-   "kind": "Prequalification",
-   "tldr": "Yards bid; autonomy, sensor and C2 startups should team up with them now.",
-   "url": "https://www.doffin.no/notices/2026-117271"
   },
   {
    "id": "dps-software-licences",
@@ -1609,32 +1624,6 @@
    "added": "2026-11-26"
   },
   {
-   "company": "Pai Defence",
-   "country": "Ukraine / United Kingdom",
-   "region": "Europe",
-   "what": "Passive RF sensor network to detect drones",
-   "round": "Pre-seed",
-   "amount": "USD 5 m",
-   "usdM": 5,
-   "date": "2026-11",
-   "investors": "Gardar, UA1, D3, Green Flag, TA Ventures",
-   "url": "https://militarnyi.com/en/news/ukrainian-british-startup-pai-defence-raises-5-million-to-expand-drone-detection-network-along-the-front-line/",
-   "added": "2026-11-26"
-  },
-  {
-   "company": "HIMERA",
-   "country": "Ukraine",
-   "region": "Europe",
-   "what": "Secure military radios and communications",
-   "round": "Strategic",
-   "amount": "USD 5 m",
-   "usdM": 5,
-   "date": "2026-11",
-   "investors": "Gardar (lead), Varangians, Bulava, Green Flag VC, Superangel, Next Front Ventures",
-   "url": "https://militarnyi.com/en/news/himera-raises-5-million-in-foreign-investment-to-develop-secure-communications-for-ukraine-s-defense-forces/",
-   "added": "2026-11-27"
-  },
-  {
    "company": "Zero Industries",
    "country": "France",
    "region": "Europe",
@@ -1659,6 +1648,19 @@
    "investors": "HV Capital; Schroders Capital, Paladin Capital Group, Index Ventures, Concept Ventures, Creator Fund",
    "url": "https://thenextweb.com/news/arondite-series-a-30m-hv-defence-ai",
    "added": "2026-12-09"
+  },
+  {
+   "company": "Auterion",
+   "country": "Switzerland / USA",
+   "region": "Europe",
+   "what": "Open operating system for drones and drone swarms",
+   "round": "Series C",
+   "amount": "USD 150 m",
+   "usdM": 150,
+   "date": "2026-12",
+   "investors": "Valor Equity Partners (lead), 137 Ventures, existing investors (USD 1.75 bn valuation)",
+   "url": "https://resiliencemedia.co/auterion-the-android-of-drone-systems-confirms-a-raise-of-150m-on-a-1-75b-valuation/",
+   "added": "2026-12-12"
   }
  ],
  "roundsContext": {
@@ -1918,6 +1920,17 @@
    "note": "Only for UK companies past the startup stage; useful if you build a UK subsidiary.",
    "url": "https://www.gov.uk/government/news/new-500-million-investment-partnership-to-scale-british-defence-innovators-and-back-around-5000-jobs",
    "added": "2026-12-05"
+  },
+  {
+   "name": "Valor Equity Partners",
+   "region": "NATO",
+   "base": "USA",
+   "focus": "Technology growth investor, now leading large European defence rounds",
+   "stage": "Growth",
+   "size": "Not stated",
+   "note": "Led Auterion's Series C and co-led UFORCE's round; relevant once you have scale.",
+   "url": "https://www.valorep.com/",
+   "added": "2026-12-12"
   }
  ],
  "players": [
@@ -3314,6 +3327,26 @@
    "what": "Builds counter-drone interceptor missiles designed for mass production; picked for the NATO DIANA 2027 cohort.",
    "url": "https://munindynamics.com/",
    "added": "2026-12-11"
+  },
+  {
+   "name": "Auterion",
+   "country": "Switzerland / USA",
+   "region": "Europe",
+   "segment": "Software, AI & C2",
+   "type": "Scale-up",
+   "what": "Makes an open operating system that runs drones and drone swarms from many manufacturers.",
+   "url": "https://auterion.com/",
+   "added": "2026-12-12"
+  },
+  {
+   "name": "CSG (Czechoslovak Group)",
+   "country": "Czech Republic",
+   "region": "Europe",
+   "segment": "Primes",
+   "type": "Prime",
+   "what": "Czech defence group making ammunition, vehicles and radars; taking 49% of Estonia's planned RDX explosives plant.",
+   "url": "https://czechoslovakgroup.com/en",
+   "added": "2026-12-12"
   }
  ]
 }
