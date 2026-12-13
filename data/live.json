@@ -1,80 +1,106 @@
 {
- "updatedAt": "2026-12-12T08:50:40+01:00",
+ "updatedAt": "2026-12-13T09:52:29+01:00",
  "situation": [
   {
    "region": "Norway",
    "level": "elevated",
-   "text": "Norwegian F-35s have scrambled at least 89 times this year to identify aircraft, more than double the 41 in all of 2025. Putin confirmed that Prime Minister Støre and Finland's president asked him to keep the war out of the Baltic Sea. He said he has no plans to widen it there, but threatened to answer attacks on Russian ships in other waters, including in the north.",
+   "text": "PST, the police security service, has set up its own unit to stop sabotage, based in Oslo with people across the country. It says Russia has tried to recruit Norwegian citizens for sabotage in Norway, but no Russian sabotage has been reported here so far. Norwegian F-35s have scrambled at least 89 times this year, more than double the 41 in all of 2025.",
    "sources": [
     {
-     "label": "Forsvarets forum",
-     "url": "https://www.forsvaretsforum.no/innenriks-luft-luftforsvaret/dobbelt-sa-mange-utrykninger-med-f-35-i-ar/537910"
+     "label": "PST",
+     "url": "https://www.pst.no/pst-oppretter-ny-kontrasabotasjeenhet/"
     },
     {
      "label": "Forsvarets forum",
-     "url": "https://www.forsvaretsforum.no/finland-jonas-gahr-store-norge/nevnte-samtalen-med-store-og-stubb/537596"
+     "url": "https://www.forsvaretsforum.no/innenriks-luft-luftforsvaret/dobbelt-sa-mange-utrykninger-med-f-35-i-ar/537910"
     }
    ]
   },
   {
    "region": "The Nordics",
    "level": "elevated",
-   "text": "Denmark is putting an IT division and an innovation staff directly under its Chief of Defence to speed up digital warfare. Greenland's prime minister says he is working to secure a NATO mission there. Saab has a SEK 2.9 bn order for CV90 fire control systems, with deliveries from 2028.",
+   "text": "Denmark has run its first military exercise with AI used throughout, including a tanker sailing dark near undersea cables off Greenland and drone reports over Denmark. NATO's air operations centre in Bodø, which covers the Nordic region and the High North, is growing, and Canada will take a bigger role there.",
    "sources": [
     {
      "label": "Nordic Defence Sector",
-     "url": "https://nordicdefencesector.com/en/article/danish-chief-of-defence-gets-it-department-and-innovation-staff"
+     "url": "https://nordicdefencesector.com/en/article/danish-defence-practises-war-scenarios-with-ai"
     },
     {
      "label": "High North News",
-     "url": "https://www.highnorthnews.com/notice/1127539"
-    },
-    {
-     "label": "Nordic Defence Watch",
-     "url": "https://nordicdefencewatch.com/news/production/article19917017.ece"
+     "url": "https://en.highnorthnews.com/politics/canada-to-further-strengthen-its-role-at-the-combined-air-operations-centre-in-bodo/1127581"
     }
    ]
   },
   {
    "region": "Ukraine",
    "level": "war",
-   "text": "Trump says Putin has agreed to short holiday ceasefires, starting with 31 December to 2 January, and to a swap of 3,404 prisoners. Until then the war goes on: Russian strikes on buses in Zaporizhzhia killed 27 people on 11 December, and a car bomb in Kyiv killed a Ukrainian general. ISW says neither side advanced that day.",
+   "text": "Short ceasefires are planned for 31 December to 2 January and 6 to 8 January, but ISW says the Kremlin's negotiating position has not changed. Russia is hitting Zaporizhzhia harder from a distance after failed ground attacks, while Ukrainian forces recently advanced near Orikhiv. Ukraine says it stopped more than 8,000 Russian drones in one week.",
    "sources": [
+    {
+     "label": "ISW via Kyiv Post",
+     "url": "https://www.kyivpost.com/post/92807"
+    },
     {
      "label": "Kyiv Independent",
      "url": "https://kyivindependent.com/putin-agreed-to-holiday-ceasefire-over-new-year-and-orthodox-christmas-trump-says-despite-russias-repeated-truce-violations/"
     },
     {
      "label": "Kyiv Independent",
-     "url": "https://kyivindependent.com/russian-attack-on-public-minibus-in-zaporizhzhia-kills-5-injures-7/"
-    },
-    {
-     "label": "ISW via Kyiv Post",
-     "url": "https://www.kyivpost.com/post/92759"
+     "url": "https://kyivindependent.com/ukraine-destroyed-suppressed-over-8-000-russian-drones-in-one-week-general-staff-says/"
     }
    ]
   },
   {
    "region": "Europe",
    "level": "elevated",
-   "text": "A state-owned explosives plant outside Belgrade blew up early on 12 December; the cause is not known. The US Senate passed a funding bill that averts a shutdown, the trigger Trump had set for pulling troops from Europe. Zelensky says Russia plans a new army of more than 40,000 troops in Kaliningrad.",
+   "text": "The blast at a Serbian explosives plant near Belgrade on 12 December killed at least 11 people and injured more than 1,700. The cause is not known, and Serbia's defence minister has not ruled out sabotage. Russia flew at least 14 heavy transport planes into Kaliningrad in three days, according to an open-source analyst. Belgium's prime minister resigned, which may further delay EU money for Ukraine.",
    "sources": [
     {
      "label": "Kyiv Independent",
      "url": "https://kyivindependent.com/massive-blasts-rock-serbias-belgrade-in-possible-factory-explosion/"
     },
     {
-     "label": "Breaking Defense",
-     "url": "https://breakingdefense.com/2026/12/senate-averts-shutdown-passes-funding-stopgap-with-money-for-dod-ai-shipbuilding/"
+     "label": "Militarnyi",
+     "url": "https://militarnyi.com/en/news/russia-increase-military-transport-flights-kaliningrad-region/"
     },
     {
      "label": "Kyiv Independent",
-     "url": "https://kyivindependent.com/russia-plans-to-form-new-army-of-over-40-000-troops-in-kaliningrad-zelensky-says/"
+     "url": "https://kyivindependent.com/belgian-prime-minister-resigns-adding-to-risk-of-eu-budget-paralysis-ukraine-support-in-2027/"
     }
    ]
   }
  ],
  "news": [
+  {
+   "pri": 1,
+   "region": "Norway",
+   "date": "2026-12-11",
+   "title": "PST sets up a unit to counter Russian sabotage",
+   "summary": "The new unit will prevent, detect and counter sabotage against Norwegian targets. It is based in Oslo, has people across the country, and works with the police and the Armed Forces. PST says Russia has tried to recruit Norwegian citizens for sabotage jobs in Norway, though no Russian sabotage has been reported here.",
+   "source": "PST",
+   "url": "https://www.pst.no/pst-oppretter-ny-kontrasabotasjeenhet/",
+   "added": "2026-12-13"
+  },
+  {
+   "pri": 1,
+   "region": "Norway",
+   "date": "2026-12-11",
+   "title": "Kongsberg and Vard promote Norwegian suppliers but plan hulls in Romania",
+   "summary": "The two are bidding together for Norway's standardised navy and coast guard vessels. Kongsberg points to its 1,500 subcontractors in Norway.",
+   "source": "Nordic Defence Watch",
+   "url": "https://nordicdefencewatch.com/news/production/article19915494.ece",
+   "added": "2026-12-13"
+  },
+  {
+   "pri": 1,
+   "region": "Norway",
+   "date": "2026-12-11",
+   "title": "Canada to take a bigger role at NATO's air operations centre in Bodø",
+   "summary": "The head of Canada's air force visited the centre, which leads air operations over the Nordic region and the High North. Major investment, new infrastructure and more staff are planned in the coming years. Local media say Canada will rotate into the deputy commander post from 2028 or 2029.",
+   "source": "High North News",
+   "url": "https://en.highnorthnews.com/politics/canada-to-further-strengthen-its-role-at-the-combined-air-operations-centre-in-bodo/1127581",
+   "added": "2026-12-13"
+  },
   {
    "pri": 1,
    "region": "Norway",
@@ -119,16 +145,6 @@
    "pri": 1,
    "region": "Norway",
    "date": "2026-12-09",
-   "title": "Simula and the military medical service team up on digitalisation",
-   "summary": "The Norwegian Armed Forces Medical Services (FSAN) and Simula Research Laboratory signed a cooperation agreement. They are applying together for one of the Research Council's new centres for defence capability, focused on civil-military health preparedness in Northern Norway. Simula would lead the work on data, models and AI-based decision support.",
-   "source": "Forsvaret",
-   "url": "https://www.forsvaret.no/aktuelt-og-presse/aktuelt/simula-og-forsvarets-sanitet-samarbeider-for-okt-digitalisering",
-   "added": "2026-12-11"
-  },
-  {
-   "pri": 1,
-   "region": "Norway",
-   "date": "2026-12-09",
    "title": "Army publishes its plan for drones and uncrewed systems",
    "summary": "The Army has made public its concept for uncrewed systems, which steers priorities in Droneprogram Land, a ten-year programme that also covers the Home Guard. The goal is longer reach with fewer soldiers at risk. The Army says it published the concept so industry can see what units need and help develop solutions with FMA and FFI.",
    "source": "Forsvaret",
@@ -136,24 +152,24 @@
    "added": "2026-12-10"
   },
   {
-   "pri": 1,
-   "region": "Norway",
-   "date": "2026-12-09",
-   "title": "FMA buys K9 artillery simulators from Hanwha for about NOK 500 m",
-   "summary": "FMA has signed a contract with South Korea's Hanwha Aerospace for four K9 VIDAR training simulators, with an option for two more. They go to Setermoen and Porsanger and should be in use in 2030-2031.",
-   "source": "FMA",
-   "url": "https://www.fma.no/aktuelt-og-media/2026/forsvaret-far-nye-simulatorer-for-k9-artillerikanoner-styrker-utdanningen-av-artillerister",
-   "added": "2026-12-10"
+   "pri": 2,
+   "region": "Nordics",
+   "date": "2026-12-12",
+   "title": "18 Nordic companies make NATO DIANA's 2027 round",
+   "summary": "Sweden has seven, its most ever, Denmark five, Norway four and Finland two. They include Sweden's Monava, which finds drones by sound, Finland's Metaktik, which builds a portable communication system, and Denmark's Triton Depth, which uses hydrophones and AI to watch harbours and cables.",
+   "source": "Nordic Defence Sector",
+   "url": "https://nordicdefencesector.com/en/article/more-nordic-companies-join-natos-diana-programme",
+   "added": "2026-12-13"
   },
   {
-   "pri": 1,
-   "region": "Norway",
-   "date": "2026-12-09",
-   "title": "Kongsberg and Vard team up to bid for the standardised vessels",
-   "summary": "Vard will be prime contractor and Kongsberg will integrate the combat systems. FMA will choose the weapon systems supplier in a separate process. Kongsberg has also agreed with Fincantieri to market Vanguard-based vessels of 60 to 100 metres abroad.",
-   "source": "Nordic Defence Watch",
-   "url": "https://nordicdefencewatch.com/news/production/article19911661.ece",
-   "added": "2026-12-10"
+   "pri": 2,
+   "region": "Denmark",
+   "date": "2026-12-12",
+   "title": "Danish forces use AI through a whole exercise for the first time",
+   "summary": "The exercise, Arkona Sense, was the first major one at the Danish Defence's new AI centre. AI built a picture of ship traffic near undersea cables, sorted citizens' drone reports and supported a brigade staff. A follow-up series, Arkona Forge, will test whether single tools work in operational scenarios.",
+   "source": "Nordic Defence Sector",
+   "url": "https://nordicdefencesector.com/en/article/danish-defence-practises-war-scenarios-with-ai",
+   "added": "2026-12-13"
   },
   {
    "pri": 2,
@@ -216,24 +232,34 @@
    "added": "2026-12-11"
   },
   {
-   "pri": 2,
-   "region": "Finland",
-   "date": "2026-12-10",
-   "title": "Finland and South Korea sign defence technology pact",
-   "summary": "A memorandum signed in South Korea opens research, development and innovation cooperation between the two countries' defence administrations.",
-   "source": "Nordic Defence Watch",
-   "url": "https://nordicdefencewatch.com/news/policy/article19913745.ece",
-   "added": "2026-12-11"
+   "pri": 3,
+   "region": "Ukraine",
+   "date": "2026-12-12",
+   "title": "TerMIT ground robots go into production in Germany with a 2,000-unit order",
+   "summary": "A joint venture between Germany's Quantum Systems and Ukraine's TENCORE has started building the tracked robots in Lower Saxony. They carry supplies and evacuate wounded soldiers. Germany's defence ministry pays for the German production.",
+   "source": "Defence Industry Europe",
+   "url": "https://defence-industry.eu/ukraines-battle-tested-termit-ground-robot-goes-into-production-in-germany-under-2000-unit-order/",
+   "added": "2026-12-13"
   },
   {
-   "pri": 2,
-   "region": "Denmark",
-   "date": "2026-12-08",
-   "title": "Denmark puts DKK 524 m into defence research, with Kongsberg as a partner",
-   "summary": "About DKK 410 m goes to two new centres. One works on navigation without satellites and on quantum sensors, with Terma and Kongsberg among the partners. The other covers care of severely wounded soldiers. Six more projects share DKK 114 m, and the fund decides in spring 2027 how to use the remaining DKK 175 m.",
-   "source": "Nordic Defence Sector",
-   "url": "https://nordicdefencesector.com/en/article/innovation-fund-denmark-awards-dkk-524-million-to-defence-technology",
-   "added": "2026-12-12"
+   "pri": 3,
+   "region": "Ukraine",
+   "date": "2026-12-12",
+   "title": "Ukraine says it stopped over 8,000 Russian drones in a week",
+   "summary": "The figures cover 5 to 11 December and include drones shot down or jammed. Russia sent 1,738 drones at cities and infrastructure, nearly two-thirds of them jet-powered, and Ukraine says it stopped 77% of the jet-powered ones. Another 7,200 were used at the front.",
+   "source": "Kyiv Independent",
+   "url": "https://kyivindependent.com/ukraine-destroyed-suppressed-over-8-000-russian-drones-in-one-week-general-staff-says/",
+   "added": "2026-12-13"
+  },
+  {
+   "pri": 3,
+   "region": "Ukraine",
+   "date": "2026-12-12",
+   "title": "Ukraine hits a plant that makes parts for Iskander and Kinzhal missiles",
+   "summary": "The General Staff confirmed a strike on OKB-Planeta in Veliky Novgorod, with explosions and a fire. The plant makes electronic modules and circuit boards for the missiles.",
+   "source": "Kyiv Independent",
+   "url": "https://kyivindependent.com/ukraine-reportedly-strikes-russian-chemical-semiconductor-plants-in-attack-on-several-regions/",
+   "added": "2026-12-13"
   },
   {
    "pri": 3,
@@ -270,16 +296,6 @@
    "pri": 3,
    "region": "Ukraine",
    "date": "2026-12-11",
-   "title": "Car bomb in Kyiv kills a Ukrainian general",
-   "summary": "Brigadier General Serhii Sirchenko and three others died in central Kyiv, a law enforcement source says. ISW says Russian agents were likely behind it, and that it would be the first time Russia has assassinated a Ukrainian general in the full-scale war.",
-   "source": "Kyiv Independent",
-   "url": "https://kyivindependent.com/deadly-car-explosion-rocks-central-kyiv-kills-4/",
-   "added": "2026-12-12"
-  },
-  {
-   "pri": 3,
-   "region": "Ukraine",
-   "date": "2026-12-11",
    "title": "Russian strikes on buses in Zaporizhzhia kill 27",
    "summary": "Two attacks on public transport killed 27 people, including a child, and injured 50. Zelensky said Russia knew it was hitting a city bus.",
    "source": "Kyiv Independent",
@@ -297,31 +313,41 @@
    "added": "2026-12-12"
   },
   {
-   "pri": 3,
-   "region": "Ukraine",
-   "date": "2026-12-10",
-   "title": "Ballistic missile defence coalition to meet in Paris on 16 December",
-   "summary": "Macron and Zelensky agreed to convene Ukraine's anti-ballistic missile coalition in Paris on 16 December. The coalition was set up in July by Ukraine and nine European countries, including Norway, Sweden and Denmark.",
-   "source": "Kyiv Independent",
-   "url": "https://kyivindependent.com/macron-to-convene-ballistic-missile-defense-coalition-in-paris/",
-   "added": "2026-12-11"
-  },
-  {
-   "pri": 3,
-   "region": "Ukraine",
-   "date": "2026-12-10",
-   "title": "US senator presses Musk and Hegseth over Starshield limits in Ukraine",
-   "summary": "Starshield, the military version of Starlink, has been restricted in Ukraine for several weeks, most recently over Russian-occupied territory. Senator Ruben Gallego met Ukrainian officials and criticised the slowdown.",
-   "source": "Kyiv Independent",
-   "url": "https://kyivindependent.com/why-am-i-doing-your-job-us-senator-slams-elon-musk-hegseth-for-ukraines-starshield-slowdown/",
-   "added": "2026-12-10"
+   "pri": 4,
+   "region": "Europe",
+   "date": "2026-12-13",
+   "title": "Poland orders Vector AI reconnaissance drones from Quantum Systems",
+   "summary": "Poland's Armament Agency signed for several dozen systems. It did not give the exact number, price or delivery dates.",
+   "source": "Militarnyi",
+   "url": "https://militarnyi.com/en/news/poland-orders-german-vector-ai-drones-tested-in-ukraine/",
+   "added": "2026-12-13"
   },
   {
    "pri": 4,
    "region": "Europe",
    "date": "2026-12-12",
-   "title": "Large explosion at Serbian explosives plant near Belgrade",
-   "summary": "A large blast hit the state-owned Prva Iskra plant in Baric at about 03:30 on 12 December, followed by smaller ones. Several people are reported injured and nearby homes were damaged. The cause is not yet clear.",
+   "title": "Belgian prime minister resigns, adding risk to EU budget and Ukraine loan",
+   "summary": "Bart De Wever resigned on 12 December and elections may follow early in 2027. The EU's 2028-34 budget and a EUR 45 bn loan for Ukraine had already slipped because of Spain's caretaker government.",
+   "source": "Kyiv Independent",
+   "url": "https://kyivindependent.com/belgian-prime-minister-resigns-adding-to-risk-of-eu-budget-paralysis-ukraine-support-in-2027/",
+   "added": "2026-12-13"
+  },
+  {
+   "pri": 4,
+   "region": "Europe",
+   "date": "2026-12-12",
+   "title": "Russia steps up military transport flights to Kaliningrad",
+   "summary": "An open-source analyst counted at least 14 Il-76 planes arriving between 9 and 11 December, with six on one day, twice the earlier record. Zelensky says Russia plans a new army of more than 40,000 troops there.",
+   "source": "Militarnyi",
+   "url": "https://militarnyi.com/en/news/russia-increase-military-transport-flights-kaliningrad-region/",
+   "added": "2026-12-13"
+  },
+  {
+   "pri": 4,
+   "region": "Europe",
+   "date": "2026-12-12",
+   "title": "Blast at Serbian explosives plant kills at least 11",
+   "summary": "Explosions hit the state-owned Prva Iskra plant in Baric near Belgrade at about 03:30 on 12 December. At least 11 people were killed and 1,772 injured, and homes nearby were damaged. The defence minister has not ruled out sabotage. The plant makes high explosives.",
    "source": "Kyiv Independent",
    "url": "https://kyivindependent.com/massive-blasts-rock-serbias-belgrade-in-possible-factory-explosion/",
    "added": "2026-12-12"
@@ -330,11 +356,21 @@
    "pri": 4,
    "region": "Europe",
    "date": "2026-12-11",
-   "title": "US Senate averts shutdown",
-   "summary": "The Senate voted 82 to 14 for a bill that funds the government until 19 March. It now goes to President Trump, who had threatened to pull troops from Europe and stop Ukraine aid if there was a shutdown.",
-   "source": "Breaking Defense",
-   "url": "https://breakingdefense.com/2026/12/senate-averts-shutdown-passes-funding-stopgap-with-money-for-dod-ai-shipbuilding/",
-   "added": "2026-12-12"
+   "title": "US moves Typhon missile battalion from Europe plans to the Pacific",
+   "summary": "The battalion had been due to deploy to Germany in 2026. It operates HIMARS and the Typhon launcher, which fires Tomahawk and SM-6 missiles with a range of about 1,600 km.",
+   "source": "Militarnyi",
+   "url": "https://militarnyi.com/en/news/us-not-deploy-typhon-missile-system-europe/",
+   "added": "2026-12-13"
+  },
+  {
+   "pri": 4,
+   "region": "Europe",
+   "date": "2026-12-11",
+   "title": "Germany clears about EUR 3 bn in purchases, mostly Patriot missiles",
+   "summary": "The budget committee approved more GEM-T interceptors through NATO's procurement agency, worth about EUR 2.4 bn according to trade publication Hartpunkt. It also cleared guided bombs, a rail transport contract and longer Heron TP drone flights in Germany.",
+   "source": "Defense News",
+   "url": "https://www.defensenews.com/global/europe/2026/12/11/german-parliament-approves-e3-billion-in-military-purchases-mostly-patriot-missiles/",
+   "added": "2026-12-13"
   },
   {
    "pri": 4,
@@ -350,51 +386,11 @@
    "pri": 4,
    "region": "Europe",
    "date": "2026-12-10",
-   "title": "Russia plans a new 40,000-strong army in Kaliningrad, Zelensky says",
-   "summary": "Citing Ukrainian intelligence, Zelensky says Russia plans a new combined arms army of more than 40,000 troops in Kaliningrad, up from about 3,000 today, with more infantry and aviation. He warned Russia is preparing more destabilisation operations in Europe.",
-   "source": "Kyiv Independent",
-   "url": "https://kyivindependent.com/russia-plans-to-form-new-army-of-over-40-000-troops-in-kaliningrad-zelensky-says/",
-   "added": "2026-12-11"
-  },
-  {
-   "pri": 4,
-   "region": "Europe",
-   "date": "2026-12-10",
    "title": "UK hires Anduril for GBP 27 m loyal wingman drones for Apache",
    "summary": "The UK signed a GBP 27 m contract with Anduril UK under Project NYX, a GBP 220 m programme. The drones will scout, find targets, strike and do electronic warfare alongside Army Apache helicopters by 2030.",
    "source": "Defence Industry Europe",
    "url": "https://defence-industry.eu/anduril-wins-contract-to-develop-autonomous-loyal-wingman-drones-for-british-army-apache-attack-helicopters/",
    "added": "2026-12-11"
-  },
-  {
-   "pri": 4,
-   "region": "Europe",
-   "date": "2026-12-10",
-   "title": "EU agrees military mobility rules that include Ukraine",
-   "summary": "The EU agreed one set of military transport rules to speed up troop and equipment moves across Europe. Non-EU NATO countries, Ukraine and Moldova can be treated like member states in parts of the scheme.",
-   "source": "Kyiv Independent",
-   "url": "https://kyivindependent.com/eu-agrees-on-inclusion-of-ukraine-and-moldova-in-military-mobility-plans/",
-   "added": "2026-12-11"
-  },
-  {
-   "pri": 4,
-   "region": "Europe",
-   "date": "2026-12-09",
-   "title": "Germany approves more Patriot missiles through NATO's NSPA",
-   "summary": "The Bundestag budget committee approved buying more Patriot GEM-T missiles jointly with allies through the NATO Support and Procurement Agency, plus six other projects.",
-   "source": "Defence Industry Europe",
-   "url": "https://defence-industry.eu/germanys-bundestag-budget-committee-approves-purchase-of-more-patriot-gem-t-missiles-through-nato-agency/",
-   "added": "2026-12-11"
-  },
-  {
-   "pri": 4,
-   "region": "Europe",
-   "date": "2026-12-09",
-   "title": "EU Arctic cable hub could grow to track the shadow fleet",
-   "summary": "An EU official says the planned hub to protect Arctic undersea cables could become a wider maritime and air surveillance centre. It could be funded through an open Digital Europe call that all member states can apply to.",
-   "source": "Nordic Defence Watch",
-   "url": "https://nordicdefencewatch.com/news/policy/article19906847.ece",
-   "added": "2026-12-10"
   }
  ],
  "press": [
@@ -943,6 +939,20 @@
    "added": "2026-12-12"
   },
   {
+   "id": "european-council-dec-2026",
+   "title": "EU leaders' meeting",
+   "start": "2026-12-17",
+   "end": "2026-12-17",
+   "approx": false,
+   "city": "Brussels",
+   "country": "Belgium",
+   "kind": "Summit",
+   "org": "European Council",
+   "tldr": "Closed meeting; Zelensky is invited to Brussels that day. The long-term EU budget has slipped to January.",
+   "url": "https://kyivindependent.com/european-council-president-invites-zelensky-to-brussels-for-talks-with-eu-leaders-2/",
+   "added": "2026-12-13"
+  },
+  {
    "id": "dark-drones-2027",
    "title": "Dark Drones",
    "start": "2027-01-28",
@@ -1188,11 +1198,11 @@
    "title": "BraveTech EU DefTech Forges (new cycle)",
    "funder": "BraveTech EU (EU, Brave1, EDA)",
    "status": "open",
-   "deadline": "2027-01-10",
+   "deadline": "2027-01-08",
    "amount": "EUR 120,000 per winning team, more in later phases",
    "who": "Defence and dual-use developers from the EU, Norway and Ukraine",
-   "tldr": "Hands-on testing with soldiers in Italy and Ukraine. Apply by 10 January if you work on C-UAS, GNSS-denied nav, sensors or swarms.",
-   "url": "https://mod.gov.ua/en/news/bravetech-eu-deftech-forges-applications",
+   "tldr": "Hands-on testing with soldiers in Italy and Ukraine. Apply by 8 January, the date on the organiser's site.",
+   "url": "https://bravetecheu-deftechforges.eu/",
    "added": "2026-12-06"
   },
   {
@@ -1279,11 +1289,11 @@
    "id": "fr-centres",
    "title": "Centres for defence capability, security and preparedness",
    "funder": "Research Council of Norway",
-   "status": "upcoming",
-   "deadline": null,
-   "amount": "Up to NOK 450 m for 5–9 centres",
-   "who": "Only applicants who sent a sketch by 5 June 2026",
-   "tldr": "Main call deadline is planned for 20 January 2027. Only sketch applicants can lead; join a consortium now.",
+   "status": "open",
+   "deadline": "2027-01-20",
+   "amount": "NOK 40–100 m per centre; NOK 450 m in total",
+   "who": "Research organisations; the bid must build on a sketch sent by 5 June 2026",
+   "tldr": "Open until 20 January 2027. Startups cannot lead; contact a sketch owner now to join as a partner.",
    "url": "https://www.forskningsradet.no/utlysninger/2026/senter-forsvarsevne-sikkerhet-beredskap/"
   },
   {
@@ -1624,19 +1634,6 @@
    "added": "2026-11-26"
   },
   {
-   "company": "Zero Industries",
-   "country": "France",
-   "region": "Europe",
-   "what": "GPS-free visual AI navigation for drones",
-   "round": "Seed",
-   "amount": "EUR 3.2 m",
-   "usdM": 3.7,
-   "date": "2026-12",
-   "investors": "Expeditions",
-   "url": "https://resiliencemedia.co/exclusive-zero-industries-raises-e3-2m-to-make-drones-fly-without-gps/",
-   "added": "2026-12-03"
-  },
-  {
    "company": "Arondite",
    "country": "UK",
    "region": "Europe",
@@ -1661,6 +1658,32 @@
    "investors": "Valor Equity Partners (lead), 137 Ventures, existing investors (USD 1.75 bn valuation)",
    "url": "https://resiliencemedia.co/auterion-the-android-of-drone-systems-confirms-a-raise-of-150m-on-a-1-75b-valuation/",
    "added": "2026-12-12"
+  },
+  {
+   "company": "Sky Spy",
+   "country": "Estonia / USA",
+   "region": "Nordics",
+   "what": "Airborne signals intelligence payloads that find radio emitters",
+   "round": "Seed",
+   "amount": "USD 6.7 m",
+   "usdM": 6.7,
+   "date": "2026-12",
+   "investors": "Expeditions and Tech Horizons (co-leads), HENSOLDT (strategic), Superangel, Robin Capital, Freedom Fund and others",
+   "url": "https://resiliencemedia.co/sky-spy-raises-6-7m-to-scale-ukraine-tested-signals-intelligence-systems/",
+   "added": "2026-12-13"
+  },
+  {
+   "company": "RXTX",
+   "country": "Bulgaria",
+   "region": "Europe",
+   "what": "Distributed early-warning radar with cheap, replaceable transmitters",
+   "round": "Pre-seed",
+   "amount": "EUR 3.2 m",
+   "usdM": 3.5,
+   "date": "2026-12",
+   "investors": "NATO Innovation Fund and NovaCapital (co-leads), Underline Ventures",
+   "url": "https://www.vestbee.com/insights/articles/rxtx-lands-3-2-m",
+   "added": "2026-12-13"
   }
  ],
  "roundsContext": {
@@ -1865,7 +1888,7 @@
    "focus": "Deep tech for defence and security across NATO",
    "stage": "Seed to growth",
    "size": "EUR 1.1 bn+",
-   "note": "Canada joined as the 25th nation in November 2026. Pitch any time.",
+   "note": "Co-led radar startup RXTX's pre-seed in December 2026, its first deal in Bulgaria. Pitch any time.",
    "url": "https://www.nif.fund/"
   },
   {
@@ -2399,7 +2422,7 @@
    "region": "Europe",
    "segment": "Drones",
    "type": "Scale-up",
-   "what": "Reconnaissance drones used widely in Ukraine.",
+   "what": "Reconnaissance drones used widely in Ukraine; also builds TerMIT ground robots in Germany with TENCORE.",
    "url": "https://quantum-systems.com/"
   },
   {
@@ -3214,7 +3237,7 @@
    "region": "Europe",
    "segment": "Land systems & robotics",
    "type": "Startup",
-   "what": "Ukrainian maker of TerMIT ground robots and an AI navigation kit used in combat.",
+   "what": "Ukrainian maker of TerMIT ground robots, now also built in Germany with Quantum Systems under a first order for 2,000.",
    "url": "https://militarnyi.com/en/news/achilles-fighters-test-ai-kit-in-combat-world-s-first-ai-controlled-ugv-mission/",
    "added": "2026-12-03"
   },
@@ -3347,6 +3370,16 @@
    "what": "Czech defence group making ammunition, vehicles and radars; taking 49% of Estonia's planned RDX explosives plant.",
    "url": "https://czechoslovakgroup.com/en",
    "added": "2026-12-12"
+  },
+  {
+   "name": "Sky Spy",
+   "country": "Estonia",
+   "region": "Nordics",
+   "segment": "Comms & EW",
+   "type": "Startup",
+   "what": "US-Estonian maker of airborne signals intelligence payloads for drones, used on more than 150 combat missions in Ukraine.",
+   "url": "https://resiliencemedia.co/sky-spy-raises-6-7m-to-scale-ukraine-tested-signals-intelligence-systems/",
+   "added": "2026-12-13"
   }
  ]
 }
