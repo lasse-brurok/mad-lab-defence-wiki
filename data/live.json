@@ -1,71 +1,71 @@
 {
- "updatedAt": "2026-12-13T09:52:29+01:00",
+ "updatedAt": "2026-12-14T09:08:37+01:00",
  "situation": [
   {
    "region": "Norway",
    "level": "elevated",
-   "text": "PST, the police security service, has set up its own unit to stop sabotage, based in Oslo with people across the country. It says Russia has tried to recruit Norwegian citizens for sabotage in Norway, but no Russian sabotage has been reported here so far. Norwegian F-35s have scrambled at least 89 times this year, more than double the 41 in all of 2025.",
+   "text": "The Air Force has put out sensors in Kirkenes to spot drones near the Russian border, and the air bases at Evenes and Ørland now have counter-drone defences. Its chief says the force is ready to fight but could not keep it up for long enough. PST, the police security service, has a new unit to stop sabotage and says Russia has tried to recruit Norwegians for it.",
    "sources": [
+    {
+     "label": "Forsvaret",
+     "url": "https://www.forsvaret.no/soldater-og-ansatte/ansatt/status/status-67"
+    },
     {
      "label": "PST",
      "url": "https://www.pst.no/pst-oppretter-ny-kontrasabotasjeenhet/"
-    },
-    {
-     "label": "Forsvarets forum",
-     "url": "https://www.forsvaretsforum.no/innenriks-luft-luftforsvaret/dobbelt-sa-mange-utrykninger-med-f-35-i-ar/537910"
     }
    ]
   },
   {
    "region": "The Nordics",
    "level": "elevated",
-   "text": "Denmark has run its first military exercise with AI used throughout, including a tanker sailing dark near undersea cables off Greenland and drone reports over Denmark. NATO's air operations centre in Bodø, which covers the Nordic region and the High North, is growing, and Canada will take a bigger role there.",
+   "text": "Denmark is putting about DKK 410 m into two defence research centres, one of them working on navigation when satellite signals are disrupted. Danish forces have also run their first exercise with AI used throughout, including a tanker sailing dark near undersea cables off Greenland.",
    "sources": [
     {
      "label": "Nordic Defence Sector",
-     "url": "https://nordicdefencesector.com/en/article/danish-defence-practises-war-scenarios-with-ai"
+     "url": "https://nordicdefencesector.com/en/article/innovation-fund-denmark-awards-dkk-524-million-to-defence-technology"
     },
     {
-     "label": "High North News",
-     "url": "https://en.highnorthnews.com/politics/canada-to-further-strengthen-its-role-at-the-combined-air-operations-centre-in-bodo/1127581"
+     "label": "Nordic Defence Sector",
+     "url": "https://nordicdefencesector.com/en/article/danish-defence-practises-war-scenarios-with-ai"
     }
    ]
   },
   {
    "region": "Ukraine",
    "level": "war",
-   "text": "Short ceasefires are planned for 31 December to 2 January and 6 to 8 January, but ISW says the Kremlin's negotiating position has not changed. Russia is hitting Zaporizhzhia harder from a distance after failed ground attacks, while Ukrainian forces recently advanced near Orikhiv. Ukraine says it stopped more than 8,000 Russian drones in one week.",
+   "text": "Most regions had planned power cuts on 13 December after Russian attacks on the energy system. Ukrainian drones hit Taganrog in Russia overnight to 14 December, with fires reported near an airfield and an aircraft plant. Trump has announced short holiday ceasefires, but Moscow still rejects a full ceasefire.",
    "sources": [
     {
-     "label": "ISW via Kyiv Post",
-     "url": "https://www.kyivpost.com/post/92807"
+     "label": "Kyiv Independent",
+     "url": "https://kyivindependent.com/ukraine-faces-widespread-power-outages-as-russia-continues-targeting-energy-infrastructure/"
     },
     {
      "label": "Kyiv Independent",
-     "url": "https://kyivindependent.com/putin-agreed-to-holiday-ceasefire-over-new-year-and-orthodox-christmas-trump-says-despite-russias-repeated-truce-violations/"
+     "url": "https://kyivindependent.com/large-fire-reported-in-russias-taganrog-amid-ukrainian-drone-attack/"
     },
     {
      "label": "Kyiv Independent",
-     "url": "https://kyivindependent.com/ukraine-destroyed-suppressed-over-8-000-russian-drones-in-one-week-general-staff-says/"
+     "url": "https://kyivindependent.com/trump-claims-putin-wants-peace-deal-more-than-zelensky-despite-moscow-rejecting-ceasefire/"
     }
    ]
   },
   {
    "region": "Europe",
    "level": "elevated",
-   "text": "The blast at a Serbian explosives plant near Belgrade on 12 December killed at least 11 people and injured more than 1,700. The cause is not known, and Serbia's defence minister has not ruled out sabotage. Russia flew at least 14 heavy transport planes into Kaliningrad in three days, according to an open-source analyst. Belgium's prime minister resigned, which may further delay EU money for Ukraine.",
+   "text": "Open-source data suggests 20 heavy Russian transport planes flew into Kaliningrad from 9 to 12 December. ISW says the cargo is unknown and that Moscow is also using the build-up to scare Europe off helping Ukraine. Poland wants allies to agree to shoot down Russian missiles and drones heading its way while they are still over Ukraine. The explosives plant blast in Serbia has now killed 14 people, and the cause is still unknown.",
    "sources": [
     {
-     "label": "Kyiv Independent",
-     "url": "https://kyivindependent.com/massive-blasts-rock-serbias-belgrade-in-possible-factory-explosion/"
-    },
-    {
-     "label": "Militarnyi",
-     "url": "https://militarnyi.com/en/news/russia-increase-military-transport-flights-kaliningrad-region/"
+     "label": "ISW",
+     "url": "https://understandingwar.org/research/russia-ukraine/russian-offensive-campaign-assessment-december-13-2026/"
     },
     {
      "label": "Kyiv Independent",
-     "url": "https://kyivindependent.com/belgian-prime-minister-resigns-adding-to-risk-of-eu-budget-paralysis-ukraine-support-in-2027/"
+     "url": "https://kyivindependent.com/before-someone-dies-poland-presses-nato-to-intercept-russian-missiles-drones-over-ukraine/"
+    },
+    {
+     "label": "Kyiv Independent",
+     "url": "https://kyivindependent.com/serbia-begins-3-days-of-mourning-as-more-victims-reported-killed-in-massive-blast/"
     }
    ]
   }
@@ -124,6 +124,16 @@
   {
    "pri": 1,
    "region": "Norway",
+   "date": "2026-12-11",
+   "title": "Air Force puts drone sensors at the Russian border",
+   "summary": "Sensors in Kirkenes will detect drones in the border area, and both Evenes and Ørland air bases have received counter-drone defences. NASAMS IV is delivered and the P-8 patrol aircraft are fully operational. The Air Force chief says endurance is too low and that stocks must now be filled.",
+   "source": "Forsvaret",
+   "url": "https://www.forsvaret.no/soldater-og-ansatte/ansatt/status/status-67",
+   "added": "2026-12-14"
+  },
+  {
+   "pri": 1,
+   "region": "Norway",
    "date": "2026-12-10",
    "title": "Four Norwegian firms join NATO DIANA's 2027 accelerator",
    "summary": "NATO DIANA has picked 140 companies for its 2027 accelerator, which starts in January at 16 sites. The Norwegian picks are Munin Dynamics (counter-drone interceptors), Dimeq (onboard communications in degraded maritime settings), Nordiq Products (monitoring) and Pinovo (maintenance). Each gets EUR 100,000 in contract funding. DIANA will also run more fast Dynamic Challenges in 2027 and a new Ignite Challenge for early-stage technology in autumn 2027.",
@@ -142,14 +152,24 @@
    "added": "2026-12-10"
   },
   {
-   "pri": 1,
-   "region": "Norway",
-   "date": "2026-12-09",
-   "title": "Army publishes its plan for drones and uncrewed systems",
-   "summary": "The Army has made public its concept for uncrewed systems, which steers priorities in Droneprogram Land, a ten-year programme that also covers the Home Guard. The goal is longer reach with fewer soldiers at risk. The Army says it published the concept so industry can see what units need and help develop solutions with FMA and FFI.",
-   "source": "Forsvaret",
-   "url": "https://www.forsvaret.no/aktuelt-og-presse/aktuelt/haeren-legger-fram-planen-for-droner-og-ubemannede-systemer",
-   "added": "2026-12-10"
+   "pri": 2,
+   "region": "Sweden",
+   "date": "2026-12-14",
+   "title": "Defensor signs five-year deal with Nordan AI and buys a stake",
+   "summary": "Swedish defence group Defensor will use Nordan AI's software to build signals intelligence, electronic warfare and counter-drone systems. The licence is worth a double-digit SEK million amount. Defensor also takes a minority stake, which needs approval from the authorities.",
+   "source": "Shifter",
+   "url": "https://www.shifter.no/nyheter/defensor-kjoper-seg-inn-i-evelina-anttilas-forsvars-ai/485797",
+   "added": "2026-12-14"
+  },
+  {
+   "pri": 2,
+   "region": "Denmark",
+   "date": "2026-12-13",
+   "title": "Danish innovation fund puts DKK 524 m into defence technology",
+   "summary": "About DKK 235 m goes to a centre for quantum sensors and navigation without satellite signals, with Kongsberg and Terma as partners. Another DKK 175 m goes to a centre for treating wounded soldiers. Six more projects, in areas such as sensors and autonomous systems, share DKK 114 m. The board decides in spring 2027 how to use the remaining DKK 175 m.",
+   "source": "Nordic Defence Sector",
+   "url": "https://nordicdefencesector.com/en/article/innovation-fund-denmark-awards-dkk-524-million-to-defence-technology",
+   "added": "2026-12-14"
   },
   {
    "pri": 2,
@@ -170,6 +190,16 @@
    "source": "Nordic Defence Sector",
    "url": "https://nordicdefencesector.com/en/article/danish-defence-practises-war-scenarios-with-ai",
    "added": "2026-12-13"
+  },
+  {
+   "pri": 2,
+   "region": "Finland",
+   "date": "2026-12-12",
+   "title": "Patria, RENK and Diehl to build an uncrewed TRACKX armoured vehicle",
+   "summary": "A working prototype is due in mid-2027. Patria leads and supplies the tracked vehicle, RENK handles vehicle controls and Diehl adds its PLATON autonomy technology. The deal was announced on 7 December.",
+   "source": "Defence Industry Europe",
+   "url": "https://defence-industry.eu/patria-renk-and-diehl-defence-agree-to-develop-an-uncrewed-prototype-of-the-trackx-armoured-vehicle/",
+   "added": "2026-12-14"
   },
   {
    "pri": 2,
@@ -202,34 +232,24 @@
    "added": "2026-12-12"
   },
   {
-   "pri": 2,
-   "region": "Denmark",
-   "date": "2026-12-11",
-   "title": "Expert panel wants Danish factories ready to switch to defence production",
-   "summary": "A government-appointed committee says Denmark should sign standby deals with industry so factories can make spare parts and ammunition in a crisis or war.",
-   "source": "Nordic Defence Watch",
-   "url": "https://nordicdefencewatch.com/news/policy/article19915101.ece",
-   "added": "2026-12-11"
+   "pri": 3,
+   "region": "Ukraine",
+   "date": "2026-12-14",
+   "title": "Ukrainian drones hit Taganrog, fires reported near aircraft plant",
+   "summary": "Videos show fires near the Taganrog-Yuzhny airfield and the Beriev plant, which reportedly modernises Russian military aircraft. The Kyiv Independent could not verify the reports, and the damage is not clear.",
+   "source": "Kyiv Independent",
+   "url": "https://kyivindependent.com/large-fire-reported-in-russias-taganrog-amid-ukrainian-drone-attack/",
+   "added": "2026-12-14"
   },
   {
-   "pri": 2,
-   "region": "Denmark",
-   "date": "2026-12-10",
-   "title": "Danish counter-drone vehicle Modrin enters service",
-   "summary": "Military Equipment Denmark builds the vehicle-mounted Modrin drone interceptor to Danish Defence requirements. The first units have been delivered. It detects, identifies and engages drones from one system.",
-   "source": "Nordic Defence Watch",
-   "url": "https://nordicdefencewatch.com/news/production/article19913331.ece",
-   "added": "2026-12-11"
-  },
-  {
-   "pri": 2,
-   "region": "Denmark",
-   "date": "2026-12-10",
-   "title": "Survey: new Danish suppliers struggle to get into defence",
-   "summary": "A survey of 92 companies finds that security clearances often require a contract first, and that buyers make contact late. That leaves newer suppliers carrying the risk.",
-   "source": "Nordic Defence Watch",
-   "url": "https://nordicdefencewatch.com/news/policy/article19913211.ece",
-   "added": "2026-12-11"
+   "pri": 3,
+   "region": "Ukraine",
+   "date": "2026-12-13",
+   "title": "Ukraine's AI ground robots drive supply runs mostly on their own",
+   "summary": "The defence ministry says a ground robot covered more than 90% of a 20 km supply route without operator control in October. A combat test in August lasted 17 hours. The aim is to keep robots moving when the radio link drops.",
+   "source": "Defence Industry Europe",
+   "url": "https://defence-industry.eu/ukraines-defence-ministry-says-ai-enabled-ground-robots-completed-frontline-missions-in-a-world-first/",
+   "added": "2026-12-14"
   },
   {
    "pri": 3,
@@ -264,13 +284,22 @@
   {
    "pri": 3,
    "region": "Ukraine",
+   "date": "2026-12-12",
+   "title": "Ukraine wants to give arms makers a year to settle import payments",
+   "summary": "The government recommends that the central bank extend the limit from 180 to 365 days for certain imports by defence companies. Some foreign components take six to nine months to make. This matters to anyone selling parts to Ukrainian manufacturers.",
+   "source": "Ukraine's Ministry of Defence",
+   "url": "https://mod.gov.ua/en/news/foreign-currency-settlement-deadline-defense-industry",
+   "added": "2026-12-14"
+  },
+  {
+   "pri": 3,
+   "region": "Ukraine",
    "date": "2026-12-11",
    "title": "Trump announces holiday ceasefire and a swap of 3,404 prisoners",
    "summary": "Trump says Putin agreed to pause fighting from 31 December to 2 January and from 6 to 8 January. ISW says both sides have agreed on the New Year window but not on the Christmas dates. Russia has broken earlier truces.",
    "source": "Kyiv Independent",
    "url": "https://kyivindependent.com/putin-agreed-to-holiday-ceasefire-over-new-year-and-orthodox-christmas-trump-says-despite-russias-repeated-truce-violations/",
-   "added": "2026-12-12",
-   "breaking": true
+   "added": "2026-12-12"
   },
   {
    "pri": 3,
@@ -280,36 +309,6 @@
    "summary": "The system lets one operator control a group of drones. The General Staff says it uses existing drones, works without navigation systems, resists jamming and struck its target. The next step is to spread it across the military.",
    "source": "Kyiv Independent",
    "url": "https://kyivindependent.com/ukraine-reports-first-successful-use-of-drone-swarm-technology-in-combat/",
-   "added": "2026-12-12"
-  },
-  {
-   "pri": 3,
-   "region": "Ukraine",
-   "date": "2026-12-11",
-   "title": "Russia plans 200 jet-powered drones a day in 2027, Ukraine says",
-   "summary": "Ukraine's military intelligence says Russia wants to launch at least 200 jet-powered attack drones daily next year. That is nearly double the 107 launched on the night of 10 to 11 December. Ukraine is already short of air defence missiles.",
-   "source": "Kyiv Independent",
-   "url": "https://kyivindependent.com/russia-plans-to-launch-at-least-200-jet-powered-drones-daily-against-ukraine-in-2027-intelligence-official-says/",
-   "added": "2026-12-12"
-  },
-  {
-   "pri": 3,
-   "region": "Ukraine",
-   "date": "2026-12-11",
-   "title": "Russian strikes on buses in Zaporizhzhia kill 27",
-   "summary": "Two attacks on public transport killed 27 people, including a child, and injured 50. Zelensky said Russia knew it was hitting a city bus.",
-   "source": "Kyiv Independent",
-   "url": "https://kyivindependent.com/russian-attack-on-public-minibus-in-zaporizhzhia-kills-5-injures-7/",
-   "added": "2026-12-12"
-  },
-  {
-   "pri": 3,
-   "region": "Ukraine",
-   "date": "2026-12-10",
-   "title": "EU gives Brave1 EUR 35 m to fund at least 175 defence tech projects",
-   "summary": "The European Commission signed a grant agreement with Brave1 on 10 December. Startups and small firms can get up to EUR 200,000 per project. The money comes from the EU's defence industry programme, EDIP.",
-   "source": "Interfax-Ukraine",
-   "url": "https://en.interfax.com.ua/news/economic/1250930.html",
    "added": "2026-12-12"
   },
   {
@@ -325,32 +324,42 @@
   {
    "pri": 4,
    "region": "Europe",
+   "date": "2026-12-13",
+   "title": "Russia steps up military transport flights to Kaliningrad",
+   "summary": "Open-source data suggests 20 Il-76 and An-124 planes arrived between 9 and 12 December. The earlier daily peak was three flights. ISW says the cargo cannot be seen from open sources. Zelensky says Russia plans a new army of about 40,000 troops there.",
+   "source": "ISW",
+   "url": "https://understandingwar.org/research/russia-ukraine/russian-offensive-campaign-assessment-december-13-2026/",
+   "added": "2026-12-13"
+  },
+  {
+   "pri": 4,
+   "region": "Europe",
+   "date": "2026-12-13",
+   "title": "Blast at Serbian explosives plant kills 14 and hits Europe's TNT supply",
+   "summary": "Explosions destroyed the Prva Iskra plant in Baric near Belgrade on 12 December, killing 14 people and injuring nearly 1,800. It was one of Europe's few large TNT producers. Defence Industry Europe says Poland's Nitro-Chem is now the key large source, which creates a bottleneck for artillery and rocket ammunition. The cause is not known.",
+   "source": "Defence Industry Europe, Kyiv Independent",
+   "url": "https://defence-industry.eu/explosions-in-serbia-destroy-one-of-europes-few-large-tnt-producers-killing-13-people/",
+   "added": "2026-12-12"
+  },
+  {
+   "pri": 4,
+   "region": "Europe",
+   "date": "2026-12-13",
+   "title": "Poland asks allies to back shooting down Russian drones over Ukraine",
+   "summary": "Foreign minister Radoslaw Sikorski calls it self-defence when missiles and drones are heading for Poland. NATO chief Mark Rutte said on 1 December that there is no consensus. The Kremlin has said it would respond in kind.",
+   "source": "Kyiv Independent",
+   "url": "https://kyivindependent.com/before-someone-dies-poland-presses-nato-to-intercept-russian-missiles-drones-over-ukraine/",
+   "added": "2026-12-14"
+  },
+  {
+   "pri": 4,
+   "region": "Europe",
    "date": "2026-12-12",
    "title": "Belgian prime minister resigns, adding risk to EU budget and Ukraine loan",
    "summary": "Bart De Wever resigned on 12 December and elections may follow early in 2027. The EU's 2028-34 budget and a EUR 45 bn loan for Ukraine had already slipped because of Spain's caretaker government.",
    "source": "Kyiv Independent",
    "url": "https://kyivindependent.com/belgian-prime-minister-resigns-adding-to-risk-of-eu-budget-paralysis-ukraine-support-in-2027/",
    "added": "2026-12-13"
-  },
-  {
-   "pri": 4,
-   "region": "Europe",
-   "date": "2026-12-12",
-   "title": "Russia steps up military transport flights to Kaliningrad",
-   "summary": "An open-source analyst counted at least 14 Il-76 planes arriving between 9 and 11 December, with six on one day, twice the earlier record. Zelensky says Russia plans a new army of more than 40,000 troops there.",
-   "source": "Militarnyi",
-   "url": "https://militarnyi.com/en/news/russia-increase-military-transport-flights-kaliningrad-region/",
-   "added": "2026-12-13"
-  },
-  {
-   "pri": 4,
-   "region": "Europe",
-   "date": "2026-12-12",
-   "title": "Blast at Serbian explosives plant kills at least 11",
-   "summary": "Explosions hit the state-owned Prva Iskra plant in Baric near Belgrade at about 03:30 on 12 December. At least 11 people were killed and 1,772 injured, and homes nearby were damaged. The defence minister has not ruled out sabotage. The plant makes high explosives.",
-   "source": "Kyiv Independent",
-   "url": "https://kyivindependent.com/massive-blasts-rock-serbias-belgrade-in-possible-factory-explosion/",
-   "added": "2026-12-12"
   },
   {
    "pri": 4,
@@ -381,19 +390,22 @@
    "source": "Defense News",
    "url": "https://www.defensenews.com/global/europe/2026/12/11/estonia-selects-csg-to-build-nations-explosives-plant/",
    "added": "2026-12-12"
-  },
-  {
-   "pri": 4,
-   "region": "Europe",
-   "date": "2026-12-10",
-   "title": "UK hires Anduril for GBP 27 m loyal wingman drones for Apache",
-   "summary": "The UK signed a GBP 27 m contract with Anduril UK under Project NYX, a GBP 220 m programme. The drones will scout, find targets, strike and do electronic warfare alongside Army Apache helicopters by 2030.",
-   "source": "Defence Industry Europe",
-   "url": "https://defence-industry.eu/anduril-wins-contract-to-develop-autonomous-loyal-wingman-drones-for-british-army-apache-attack-helicopters/",
-   "added": "2026-12-11"
   }
  ],
  "press": [
+  {
+   "id": "fors-air-force-2026",
+   "org": "Forsvaret",
+   "date": "2026-12-11",
+   "type": "Aktuelt",
+   "titleNo": "Status: Et luftforsvar i utvikling",
+   "title": "Status: an Air Force in development",
+   "summary": "The head of the Air Force, Major General Øivind Gunnerud, sums up 2026. The P-8 Poseidon maritime patrol aircraft have reached full operational capability, and their new facilities at Evenes are ready. NASAMS IV is delivered, air defence at Ørland has been modernised, and both Evenes and Ørland have received counter-drone defences. Sensors in Kirkenes will detect drones in the border area. Gunnerud says many of the assumptions behind the long-term plan have already changed a lot. He says endurance is too low today, so the Air Force must prioritise hard and fill its stocks.",
+   "startup": "Air base protection and drone detection in the north are now in use, not just planned. Inference: sensor and counter-drone startups that work in Arctic conditions have a clear user to talk to in the Air Force.",
+   "tldr": "Drone detection in the north is live; endurance is the next gap.",
+   "url": "https://www.forsvaret.no/soldater-og-ansatte/ansatt/status/status-67",
+   "added": "2026-12-14"
+  },
   {
    "id": "fma-standard-vessels-pq-closed",
    "org": "FMA",
@@ -536,19 +548,6 @@
    "tldr": "Data and AI startups can win defence research money as consortium partners.",
    "url": "https://www.regjeringen.no/no/aktuelt/79-millioner-kroner-til-forskning-for-et-mer-datadrevet-forsvar/id3195485/",
    "added": "2026-12-02"
-  },
-  {
-   "id": "fd-agile-sme-funding",
-   "org": "FD",
-   "date": "2026-11-30",
-   "type": "Nyhet",
-   "titleNo": "Norske små og mellomstore bedrifter vil kunne få opp mot 50 millioner til ny forsvarsteknologi",
-   "title": "Norwegian SMEs can get up to NOK 50 m for new defence technology",
-   "summary": "The Ministry of Defence and the Ministry of Trade and Industry say Norwegian startups developing drones, AI tools or other defence technology can apply for funding from the EU programme AGILE from next year. The government has decided on Norwegian participation and will put it to the Storting in spring 2027. AGILE aims to award grants within four months and get technology to end users within one to three years, covering up to 100% of project costs with up to about NOK 50 m per project. The EU plans a first call early in 2027 with a EUR 115 m budget for 20–30 projects, open to companies in the EU, Norway and Ukraine. A company can apply alone, without partners in other countries.",
-   "startup": "This is one of the few defence grants a Norwegian startup can win alone and at full cost coverage. Inference: founders should scope a project that can reach users within three years and prepare before the call opens early in 2027.",
-   "tldr": "Startups can apply alone for up to NOK 50 m from 2027.",
-   "url": "https://www.regjeringen.no/no/aktuelt/norske-sma-og-mellomstore-bedrifter-vil-kunne-fa-opp-mot-50-millioner-til-ny-forsvarsteknologi/id3195117/",
-   "added": "2026-12-01"
   }
  ],
  "toolkit": [
@@ -605,6 +604,20 @@
    "tldr": "The Army's drone shopping list for the next decade; read it before you pitch.",
    "url": "https://www.forsvaret.no/aktuelt-og-presse/aktuelt/haeren-legger-fram-planen-for-droner-og-ubemannede-systemer/2026-12-07%20(O)%20H%C3%A6rens%20Konsept%20for%20Ubemannede%20Systemer%20-%20v1.0%20FINAL.pdf",
    "added": "2026-12-10"
+  },
+  {
+   "title": "Design the competition, don't pick the winner",
+   "publisher": "Stratagem",
+   "date": "2026-12-03",
+   "tags": [
+    "Norway",
+    "Drones",
+    "Procurement"
+   ],
+   "summary": "An opinion article in Norwegian that proposes a new way for Forsvaret to buy drones. Two units meet as red and blue in repeated rounds, results give points, and the points buy better drones directly from makers through a marketplace. It borrows from Ukraine's Brave1 Market and suggests a small pilot with a handful of approved suppliers. It also argues that financial requirements should match order size so new companies are not shut out.",
+   "tldr": "A concrete proposal to let units buy drones directly from makers.",
+   "url": "https://www.stratagem.no/design-konkurransen-ikke-velg-vinneren/",
+   "added": "2026-12-14"
   },
   {
    "title": "Sabotage threat in Norway raised",
@@ -753,18 +766,6 @@
    "summary": "The ReArm Europe plan, up to EUR 800 bn, and the SAFE loan instrument. Explains where EU defence money flows.",
    "url": "https://defence-industry-space.ec.europa.eu/eu-defence-industry/introducing-white-paper-european-defence-and-rearm-europe-plan-readiness-2030_en",
    "tldr": "Up to EUR 800 bn in EU defence money; SAFE loans favour European suppliers."
-  },
-  {
-   "title": "Defence spending: who is doing what? (July 2026)",
-   "publisher": "ICDS",
-   "date": "2026-07-09",
-   "tags": [
-    "NATO",
-    "Data"
-   ],
-   "summary": "Country-by-country analysis of NATO's 2026 figures and the path to the Hague 3.5% + 1.5% target.",
-   "url": "https://icds.ee/en/defence-spending-who-is-doing-what-july-2026/",
-   "tldr": "Spending is rising everywhere, fastest on the eastern flank and in the Nordics."
   },
   {
    "title": "Russia's hybrid warfare campaign in Europe",
@@ -967,6 +968,20 @@
    "added": "2026-11-19"
   },
   {
+   "id": "urc-2027",
+   "title": "Ukraine Recovery Conference 2027 (URC27)",
+   "start": "2027-01-28",
+   "end": "2027-01-29",
+   "approx": false,
+   "city": "Tallinn",
+   "country": "Estonia",
+   "kind": "Conference",
+   "org": "Governments of Estonia and Ukraine with the Nordic-Baltic Eight",
+   "tldr": "Security, defence and cyber are on the agenda, with a business fair for meeting Ukrainian partners. NUCC will attend.",
+   "url": "https://www.nucc.no/events/ukraine-recovery-conference-2027-urc27",
+   "added": "2026-12-14"
+  },
+  {
    "id": "osc-2027",
    "title": "Oslo Security Conference 2027",
    "start": "2027-02-01",
@@ -1044,6 +1059,20 @@
    "org": "NürnbergMesse",
    "tldr": "Germany's fair for internal and external security. Fast-growing defence and drone halls.",
    "url": "https://www.enforcetac.com/en"
+  },
+  {
+   "id": "combat-engineer-logistics-2027",
+   "title": "Combat Engineer & Logistics 2027",
+   "start": "2027-03-02",
+   "end": "2027-03-04",
+   "approx": false,
+   "city": "Kraków",
+   "country": "Poland",
+   "kind": "Conference",
+   "org": "Defence Leaders",
+   "tldr": "Military engineers and logistics planners on mobility and gap crossing; useful for ground robot and logistics startups.",
+   "url": "https://defenceleaders.com/combat-engineer-logistics-overview/",
+   "added": "2026-12-14"
   },
   {
    "id": "dsei-germany-2027",
@@ -2215,7 +2244,7 @@
    "region": "Nordics",
    "segment": "Land systems & robotics",
    "type": "Prime",
-   "what": "Armoured vehicles and mortar systems; co-owner of Nammo.",
+   "what": "Armoured vehicles and mortar systems; co-owner of Nammo; leads an uncrewed TRACKX prototype due in mid-2027.",
    "url": "https://www.patriagroup.com/"
   },
   {
@@ -3027,7 +3056,7 @@
    "region": "Europe",
    "segment": "Land systems & robotics",
    "type": "Scale-up",
-   "what": "GEREON ground robots, the first connected to the British Army's ASGARD targeting network.",
+   "what": "GEREON ground robots, linked to the British Army's ASGARD targeting network; several dozen ordered by Poland in December 2026.",
    "url": "https://defence-industry.eu/arx-robotics-says-gereon-is-first-ground-robot-to-join-british-army-targeting-network/",
    "added": "2026-11-26"
   },
