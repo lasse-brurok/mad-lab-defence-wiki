@@ -1,84 +1,135 @@
 {
- "updatedAt": "2026-12-16T08:59:06+01:00",
+ "updatedAt": "2026-12-17T08:47:21+01:00",
  "situation": [
   {
    "region": "Norway",
    "level": "elevated",
-   "text": "Forsvarets forum reports that expired framework agreements now lead to bans on using some vehicles and equipment, as workshops run out of oil and parts. FLO and the Armed Forces Medical Services merge into a new Operational Support Command (FOSK) from 1 January. Fjord Defence has signed a NOK 140 m framework deal with a large European NATO country.",
+   "text": "Norway opens a grant scheme on 1 January for defence firms that expand production, with NOK 515 m set aside in 2027 for it, rocket motors and explosives. FMA signed a NOK 2.4 bn JSM missile deal with Kongsberg for Denmark, and the Army got 24 Danish recon drones 82 days after ordering them through Nordic joint buying. Forsvarets forum reports that expired framework deals still leave soldiers without kit such as active hearing protection.",
    "sources": [
     {
-     "label": "Forsvarets forum",
-     "url": "https://www.forsvaretsforum.no/anskaffelser-forsvaret-forsvarets-verksteder/vitner-om-total-svikt/536509"
+     "label": "Forsvarsdepartementet",
+     "url": "https://www.regjeringen.no/no/aktuelt/ny-tilskuddsordning-for-okt-produksjonskapasitet-i-norsk-forsvarsindustri/id3197643/"
+    },
+    {
+     "label": "Forsvarsmateriell",
+     "url": "https://www.fma.no/aktuelt-og-media/2026/forsvarsmateriell-kjoper-jsm-missiler-for-danmark"
     },
     {
      "label": "Forsvarets forum",
-     "url": "https://www.forsvaretsforum.no/akershus-festning-eirik-kristoffersen-flo/markerte-opprettelsen-av-ny-avdeling/538883"
-    },
-    {
-     "label": "Nordic Defence Sector",
-     "url": "https://nordicdefencesector.com/en/article/fjord-defence-signs-framework-agreement-with-nato-country"
+     "url": "https://www.forsvaretsforum.no/brigade-nord-haeren-ingeniorbataljonen/store-utstyrsmangler-i-forsvaret/536178"
     }
    ]
   },
   {
    "region": "The Nordics",
    "level": "elevated",
-   "text": "Sweden joins Germany, the Netherlands and Spain in a EUR 2.42 bn Patriot GEM-T missile order through NATO's procurement agency. Finland's defence ministry says the country will need more than 4% of GDP for defence and wants the next government to buy Finnish where possible. A Danish firm will map GNSS jamming and spoofing at sea, which Baltic and North Sea states call a security threat.",
+   "text": "Denmark plans a DKK 4.9 bn aid package to help Ukraine shoot down Russian jet-powered drones. Eighteen Nordic companies are in NATO DIANA's 2027 cohort, four of them Norwegian. Sweden has started testing the first of 36 new CB90 combat boats built for crewed and uncrewed missions.",
    "sources": [
     {
      "label": "Nordic Defence Sector",
-     "url": "https://nordicdefencesector.com/en/article/fmv-buys-more-patriot-robots-for-sek-16-billion"
+     "url": "https://nordicdefencesector.com/en/article/denmark-strengthens-ukraines-air-defence"
     },
     {
-     "label": "Nordic Defence Watch",
-     "url": "https://nordicdefencewatch.com/news/policy/article19929180.ece"
+     "label": "Nordic Defence Sector",
+     "url": "https://nordicdefencesector.com/en/article/more-nordic-companies-join-natos-diana-programme"
     },
     {
-     "label": "Nordic Defence Watch",
-     "url": "https://nordicdefencewatch.com/news/space/article19926499.ece"
+     "label": "Nordic Defence Sector",
+     "url": "https://nordicdefencesector.com/en/article/fmv-tests-new-combat-boat-90"
     }
    ]
   },
   {
    "region": "Ukraine",
    "level": "war",
-   "text": "Russian ballistic missiles killed at least seven people in Kyiv on 15 December, as the largest prisoner exchange of the war began in Belarus. The swap is part of a deal on three short holiday ceasefires, but Russia has broken earlier truces. A gunpowder plant in Russia's Perm was reportedly hit overnight on 16 December.",
+   "text": "Russian daytime strikes on Kharkiv killed at least four people on 16 December, while the largest prisoner swap of the war brought 1,002 Ukrainians home over two days. Ukraine and 13 partners, Norway among them, will launch the Freyja anti-ballistic missile project in 2027 as US interceptor deliveries lag. Ukrainian drones hit Ryazan overnight on 17 December.",
    "sources": [
     {
      "label": "Kyiv Independent",
-     "url": "https://kyivindependent.com/russian-ballistic-missiles-slam-kyiv-in-massive-attack-as-prisoner-exchange-underway/"
-    },
-    {
-     "label": "Forsvarets forum",
-     "url": "https://www.forsvaretsforum.no/belarus-russland-ukraina/russland-og-ukraina-har-startet-fangeutveksling/539000"
+     "url": "https://kyivindependent.com/russia-launches-daytime-missile-drone-attacks-on-kharkiv-killing-at-least-2-injuring-over-20/"
     },
     {
      "label": "Kyiv Independent",
-     "url": "https://kyivindependent.com/5-injured-in-attack-on-russias-perm-gunpowder-factory-reportedly-on-fire/"
+     "url": "https://kyivindependent.com/ukrainian-european-air-defense-initiative-freyja-to-launch-in-2027-zelensky-says/"
+    },
+    {
+     "label": "Kyiv Independent",
+     "url": "https://kyivindependent.com/fires-burn-in-ryazan-after-ukrainian-forces-launch-drone-strikes/"
     }
    ]
   },
   {
    "region": "Europe",
    "level": "elevated",
-   "text": "Four European NATO countries have ordered Patriot interceptors worth EUR 2.42 bn, to be made at a new plant in Germany. Leonardo has unveiled a combined counter-drone and short-range air defence system as the first layer of its Michelangelo Dome. The UK's defence chief expects Russia to step up sabotage, cyber and other hybrid attacks in 2027.",
+   "text": "EU leaders backed opening Ukraine's last accession clusters by the end of the year, with Hungary and Slovakia still holding out. The EU paid EUR 2.1 bn in SAFE defence loans to Romania, Lithuania and Latvia. Air defence orders keep coming, with Rheinmetall selling Skyranger 35 to a new customer.",
    "sources": [
     {
-     "label": "Forsvarets forum",
-     "url": "https://www.forsvaretsforum.no/materiell-nederland-patriot/fire-land-enige-om-avtale-for-patriot-missiler/538824"
+     "label": "Kyiv Independent",
+     "url": "https://kyivindependent.com/european-leaders-agree-to-open-ukraines-final-accession-clusters-by-end-of-year-eu-council-says/"
     },
     {
      "label": "Defence Industry Europe",
-     "url": "https://defence-industry.eu/leonardo-unveils-falcon-shield-er-the-counter-drone-layer-of-the-michelangelo-dome-air-defence-architecture/"
+     "url": "https://defence-industry.eu/eu-releases-over-e2-1-billion-in-safe-defence-loans-to-latvia-lithuania-and-romania/"
     },
     {
-     "label": "Kyiv Independent",
-     "url": "https://kyivindependent.com/moscow-will-likely-escalate-hybrid-attacks-in-europe-next-year-uk-defense-chief-warns/"
+     "label": "Defence Industry Europe",
+     "url": "https://defence-industry.eu/rheinmetall-says-international-customer-orders-skyranger-35-air-defence-systems-deliveries-from-late-2027/"
     }
    ]
   }
  ],
  "news": [
+  {
+   "pri": 1,
+   "region": "Norway",
+   "date": "2026-12-17",
+   "title": "New state grants for defence firms that expand production",
+   "summary": "A new grant scheme for more production capacity in Norwegian defence industry starts on 1 January 2027. FMA will run it. Grants start at NOK 30 m per project, cover up to 50% of costs and suit projects of up to three years. In 2027 NOK 515 m is set aside for rocket motors, military explosives and the new scheme. Grants can also fund Norway's share of EU EDIP projects.",
+   "source": "Forsvarsdepartementet",
+   "url": "https://www.regjeringen.no/no/aktuelt/ny-tilskuddsordning-for-okt-produksjonskapasitet-i-norsk-forsvarsindustri/id3197643/",
+   "added": "2026-12-17",
+   "breaking": true
+  },
+  {
+   "pri": 1,
+   "region": "Norway",
+   "date": "2026-12-17",
+   "title": "Kongsberg sonar picked for Canada's uncrewed minehunter",
+   "summary": "Kongsberg will supply sonar to Dominion Dynamics for a Canadian mine countermeasures system. The first contract is worth about NOK 119 m, but Kongsberg's share is not clear.",
+   "source": "Nordic Defence Watch",
+   "url": "https://nordicdefencewatch.com/news/financials/article19935296.ece",
+   "added": "2026-12-17"
+  },
+  {
+   "pri": 1,
+   "region": "Norway",
+   "date": "2026-12-16",
+   "title": "FMA signs NOK 2.4 bn JSM missile deal for Denmark",
+   "summary": "FMA has signed a contract with Kongsberg for Joint Strike Missiles on Denmark's behalf, worth about NOK 2.4 bn. Denmark is the seventh nation to buy JSM and the second, after Germany, to buy it through FMA. FMA says it can now help more allies buy the missile.",
+   "source": "Forsvarsmateriell",
+   "url": "https://www.fma.no/aktuelt-og-media/2026/forsvarsmateriell-kjoper-jsm-missiler-for-danmark",
+   "added": "2026-12-17"
+  },
+  {
+   "pri": 1,
+   "region": "Norway",
+   "date": "2026-12-16",
+   "title": "Army gets 24 Danish recon drones 82 days after the order",
+   "summary": "The Army has taken delivery of 24 RQ-35 Heidrun reconnaissance drones from Danish Sky-Watch. The order was given on 18 September and the drones arrived at Rena on 9 December, through joint buying with Denmark and Sweden in NORDEFCO. The minister says a new national drone programme starts in 2027.",
+   "source": "Forsvaret",
+   "url": "https://www.forsvaret.no/aktuelt-og-presse/aktuelt/nordisk-samarbeid-sikrer-rask-levering-droner",
+   "added": "2026-12-17"
+  },
+  {
+   "pri": 1,
+   "region": "Norway",
+   "date": "2026-12-16",
+   "title": "Armed Forces get NOK 200 m of new medical kit",
+   "summary": "FMA has bought about NOK 200 m of new medical equipment, mostly for the Home Guard. It covers everything from vest pouches to medic bags, field treatment modules and mass casualty kits. Most of it is already delivered.",
+   "source": "Forsvarsmateriell",
+   "url": "https://www.fma.no/aktuelt-og-media/2026/forsvaret-far-nytt-sanitetsmateriell",
+   "added": "2026-12-17"
+  },
   {
    "pri": 1,
    "region": "Norway",
@@ -110,54 +161,14 @@
    "added": "2026-12-16"
   },
   {
-   "pri": 1,
-   "region": "Norway",
-   "date": "2026-12-14",
-   "title": "Finnish yard Kewatec wins Norway's new navy training vessels",
-   "summary": "FMA awarded Oy Kewatec Aluboat a contract for two training vessels, with an option for two more. The first two are worth about NOK 120 m and the first is due in the second quarter of 2028. Kongsberg Maritime supplies the navigation system and Nogva the main engines.",
-   "source": "FMA",
-   "url": "https://www.fma.no/aktuelt-og-media/2026/forsvarsmateriell-tildeler-kontrakt-om-sjoforsvarets-nye-skolefartoy",
-   "added": "2026-12-15"
-  },
-  {
-   "pri": 1,
-   "region": "Norway",
-   "date": "2026-12-14",
-   "title": "Expired framework agreements push military buyers to break procurement law",
-   "summary": "Forsvarets forum says eight of the 14 military buyers it interviewed have broken the law to get goods. Without a valid framework agreement, Home Guard buyers have NOK 1.3 m a year per product group. A buyer says the unit that trains Ukrainian soldiers must also break the rules. Inference: new framework agreements are needed, which opens doors for suppliers.",
-   "source": "Forsvarets forum",
-   "url": "https://www.forsvaretsforum.no/flo-forsvarsmateriell-haakonsvern/pa-ramme-alvor/536202",
-   "added": "2026-12-15"
-  },
-  {
-   "pri": 1,
-   "region": "Norway",
-   "date": "2026-12-14",
-   "title": "Army wants to buy cheap drones in bulk, like ammunition",
-   "summary": "Nordic Defence Watch reads the Army's new concept for uncrewed systems as a plan to buy its cheapest drones in bulk, use them up in battle and reorder them. That points to steady volume orders rather than one-off buys.",
-   "source": "Nordic Defence Watch",
-   "url": "https://nordicdefencewatch.com/news/drones/article19924942.ece",
-   "added": "2026-12-15"
-  },
-  {
-   "pri": 1,
-   "region": "Norway",
-   "date": "2026-12-11",
-   "title": "PST sets up a unit to counter Russian sabotage",
-   "summary": "The new unit will prevent, detect and counter sabotage against Norwegian targets. It is based in Oslo, has people across the country, and works with the police and the Armed Forces. PST says Russia has tried to recruit Norwegian citizens for sabotage jobs in Norway, though no Russian sabotage has been reported here.",
-   "source": "PST",
-   "url": "https://www.pst.no/pst-oppretter-ny-kontrasabotasjeenhet/",
-   "added": "2026-12-13"
-  },
-  {
-   "pri": 1,
-   "region": "Norway",
-   "date": "2026-12-11",
-   "title": "Kongsberg and Vard promote Norwegian suppliers but plan hulls in Romania",
-   "summary": "The two are bidding together for Norway's standardised navy and coast guard vessels. Kongsberg points to its 1,500 subcontractors in Norway.",
-   "source": "Nordic Defence Watch",
-   "url": "https://nordicdefencewatch.com/news/production/article19915494.ece",
-   "added": "2026-12-13"
+   "pri": 2,
+   "region": "Denmark",
+   "date": "2026-12-17",
+   "title": "Denmark plans DKK 4.9 bn Ukraine package focused on air defence",
+   "summary": "Denmark's government has consulted parliament on a new military aid package for Ukraine worth about DKK 4.9 bn. It aims to help Ukraine shoot down Russian jet-powered drones. It also includes Ukrainian-made drones, surveillance and satellite communications kit, and training facilities in Ukraine.",
+   "source": "Nordic Defence Sector",
+   "url": "https://nordicdefencesector.com/en/article/denmark-strengthens-ukraines-air-defence",
+   "added": "2026-12-17"
   },
   {
    "pri": 2,
@@ -201,6 +212,16 @@
   },
   {
    "pri": 2,
+   "region": "Sweden",
+   "date": "2026-12-14",
+   "title": "Sweden starts testing the first of 36 new CB90 combat boats",
+   "summary": "FMV has received the first of 36 ordered Combat Boat 90 CX from Saab and begins testing. The new model is larger, carries more and is built for both crewed and uncrewed missions, with autonomous navigation.",
+   "source": "Nordic Defence Sector",
+   "url": "https://nordicdefencesector.com/en/article/fmv-tests-new-combat-boat-90",
+   "added": "2026-12-17"
+  },
+  {
+   "pri": 2,
    "region": "Denmark",
    "date": "2026-12-14",
    "title": "Denmark buys new Home Guard vessels with counter-drone systems",
@@ -220,24 +241,44 @@
    "added": "2026-12-15"
   },
   {
-   "pri": 2,
-   "region": "Denmark",
-   "date": "2026-12-14",
-   "title": "Denmark seeks a partner to make explosives at home",
-   "summary": "Denmark's defence procurement agency has opened a market survey on the EU's tender site for companies willing to set up explosives production in Denmark. It asks for technical concepts and a short business model, and the deal could become a framework agreement or a strategic partnership.",
-   "source": "Nordic Defence Watch",
-   "url": "https://nordicdefencewatch.com/news/production/article19922390.ece",
-   "added": "2026-12-15"
+   "pri": 3,
+   "region": "Ukraine",
+   "date": "2026-12-17",
+   "title": "Ukrainian drones hit Ryazan overnight",
+   "summary": "Ukraine launched a large drone attack on Ryazan, about 180 km southeast of Moscow, overnight on 17 December. The governor reported a fire at an industrial site and five injured. OSINT reports suggest a power substation was hit.",
+   "source": "Kyiv Independent",
+   "url": "https://kyivindependent.com/fires-burn-in-ryazan-after-ukrainian-forces-launch-drone-strikes/",
+   "added": "2026-12-17"
   },
   {
-   "pri": 2,
-   "region": "Sweden",
-   "date": "2026-12-14",
-   "title": "Swedish startup TERASi launches a battlefield network that skips satellites",
-   "summary": "The system, Synode, lets forces build their own wireless network between ground and airborne platforms without satellites or help from the supplier. It uses millimetre-wave links, and first deliveries are due in the first quarter of 2027.",
-   "source": "Resilience Media",
-   "url": "https://resiliencemedia.co/beyond-starlink-swedens-terasi-offers-europe-a-different-route-to-sovereign-battlefield-connectivity/",
-   "added": "2026-12-15"
+   "pri": 3,
+   "region": "Ukraine",
+   "date": "2026-12-16",
+   "title": "Freyja anti-ballistic missile project to launch in 2027, Norway included",
+   "summary": "Zelensky says Ukraine and its partners will launch Freyja in 2027. It pairs a Ukrainian interceptor and launcher with European radar and guidance, as an alternative to Patriot. The coalition has 13 countries, Norway among them, and 12 companies including Fire Point, Safran, Thales and Saab. A coordination office will be set up in Denmark.",
+   "source": "Kyiv Independent",
+   "url": "https://kyivindependent.com/ukrainian-european-air-defense-initiative-freyja-to-launch-in-2027-zelensky-says/",
+   "added": "2026-12-17"
+  },
+  {
+   "pri": 3,
+   "region": "Ukraine",
+   "date": "2026-12-16",
+   "title": "Daytime Russian strikes on Kharkiv kill at least four",
+   "summary": "Russian missiles and drones hit five districts of Kharkiv during the day on 16 December. At least four people were killed and 28 injured. Missiles hit an industrial area and badly damaged a factory.",
+   "source": "Kyiv Independent",
+   "url": "https://kyivindependent.com/russia-launches-daytime-missile-drone-attacks-on-kharkiv-killing-at-least-2-injuring-over-20/",
+   "added": "2026-12-17"
+  },
+  {
+   "pri": 3,
+   "region": "Ukraine",
+   "date": "2026-12-16",
+   "title": "Ukraine brings home 1,002 POWs in two days",
+   "summary": "Ukraine got 502 prisoners of war back on 16 December, the second day of the largest swap of the war, for 1,002 in total. US envoys Witkoff and Kushner were at the border. Zelensky says more phases will follow.",
+   "source": "Kyiv Independent",
+   "url": "https://kyivindependent.com/ukraine-war-latest-ukraine-returns-1002-pows-over-2-days-in-the-biggest-prisoner-exchange-of-russias-war/",
+   "added": "2026-12-17"
   },
   {
    "pri": 3,
@@ -248,16 +289,6 @@
    "source": "Kyiv Independent",
    "url": "https://kyivindependent.com/5-injured-in-attack-on-russias-perm-gunpowder-factory-reportedly-on-fire/",
    "added": "2026-12-16"
-  },
-  {
-   "pri": 3,
-   "region": "Ukraine",
-   "date": "2026-12-15",
-   "title": "Firebolt's jet-powered interceptor downs two Geran-4 drones",
-   "summary": "The Ukrainian-UK startup says its Griffen interceptor, which flies above 500 km/h, hit two jet-powered Geran-4 drones in combat. Ukraine's armed forces confirmed it, and Firebolt has a new order. It did not say how many systems were ordered.",
-   "source": "Resilience Media",
-   "url": "https://resiliencemedia.co/firebolt-jet-powered-c-uas-intercepts-2-geran-4-drones-in-combat/",
-   "added": "2026-12-15"
   },
   {
    "pri": 3,
@@ -290,35 +321,44 @@
    "added": "2026-12-16"
   },
   {
-   "pri": 3,
-   "region": "Ukraine",
-   "date": "2026-12-14",
-   "title": "Russia confirms three holiday ceasefires",
-   "breaking": true,
-   "summary": "Russia's defence ministry says it will halt strikes from 23 to 25 December, 30 December to 1 January and 5 to 7 January. Moscow has broken earlier truces and warned it will respond to any Ukrainian strike in Russia.",
-   "source": "Kyiv Independent",
-   "url": "https://kyivindependent.com/russia-confirms-ceasefire-for-christmas-new-year-holidays/",
-   "added": "2026-12-15"
-  },
-  {
-   "pri": 3,
-   "region": "Ukraine",
-   "date": "2026-12-14",
-   "title": "Zelensky says US NASAMS and Patriot interceptor deliveries are delayed",
-   "summary": "Ukraine was told that software problems in the US hold up agreed NASAMS interceptors until January. Kyiv has waited months for Pentagon approval of Patriot interceptors. NASAMS is built by Kongsberg with RTX.",
-   "source": "Kyiv Independent",
-   "url": "https://kyivindependent.com/ukraine-faces-delays-in-us-deliveries-of-nasams-not-just-patriot-interceptors-zelensky-says/",
-   "added": "2026-12-15"
-  },
-  {
-   "pri": 3,
-   "region": "Ukraine",
-   "date": "2026-12-14",
-   "title": "Ukraine can make over 10 million drones a year, says deputy minister",
-   "summary": "Deputy Defence Minister Anna Gvozdiar says output in 2027 depends on how much money there is to buy them. The industry employs about 300,000 people. She wants more exports and joint ventures with foreign partners.",
+   "pri": 4,
+   "region": "Europe",
+   "date": "2026-12-16",
+   "title": "EU pays out EUR 2.1 bn in SAFE defence loans to three countries",
+   "summary": "Romania, Lithuania and Latvia have received more than EUR 2.1 bn in SAFE defence loans. Romania got almost EUR 995 m, Lithuania EUR 876.5 m and Latvia EUR 232.4 m. The money funds joint buys of key capabilities.",
    "source": "Defence Industry Europe",
-   "url": "https://defence-industry.eu/ukraines-defence-industry-can-produce-over-10-million-drones-a-year-deputy-defence-minister-says/",
-   "added": "2026-12-15"
+   "url": "https://defence-industry.eu/eu-releases-over-e2-1-billion-in-safe-defence-loans-to-latvia-lithuania-and-romania/",
+   "added": "2026-12-17"
+  },
+  {
+   "pri": 4,
+   "region": "Europe",
+   "date": "2026-12-16",
+   "title": "EU leaders back opening Ukraine's last accession clusters this year",
+   "summary": "European leaders meeting in Brussels on 16 December supported opening the final two accession clusters for Ukraine and Moldova by the end of 2026. Hungary and Slovakia are the last holdouts. Zelensky attended.",
+   "source": "Kyiv Independent",
+   "url": "https://kyivindependent.com/european-leaders-agree-to-open-ukraines-final-accession-clusters-by-end-of-year-eu-council-says/",
+   "added": "2026-12-17"
+  },
+  {
+   "pri": 4,
+   "region": "Europe",
+   "date": "2026-12-16",
+   "title": "Diehl's RAAVEN strike drone flies 550 km in tests",
+   "summary": "Diehl Defence says its RAAVEN strike effector flew more than 550 km in November tests in gusts of up to 160 km/h. It went from concept to first flight in nine months and is meant to fly in swarms. Pilot production is planned for 2027.",
+   "source": "Defence Industry Europe",
+   "url": "https://defence-industry.eu/diehl-defence-says-raaven-swarm-effector-flew-over-550-km-in-160-km-h-gusts-pilot-production-due-in-2027/",
+   "added": "2026-12-17"
+  },
+  {
+   "pri": 4,
+   "region": "Europe",
+   "date": "2026-12-16",
+   "title": "Rheinmetall wins Skyranger 35 order from an unnamed customer",
+   "summary": "Rheinmetall has an order worth a high double-digit million euro sum for Skyranger 35 air defence systems from an unnamed international customer. Deliveries start at the end of 2027. Six European countries already buy the Skyranger.",
+   "source": "Defence Industry Europe",
+   "url": "https://defence-industry.eu/rheinmetall-says-international-customer-orders-skyranger-35-air-defence-systems-deliveries-from-late-2027/",
+   "added": "2026-12-17"
   },
   {
    "pri": 4,
@@ -359,49 +399,48 @@
    "source": "Defence Industry Europe",
    "url": "https://defence-industry.eu/czech-cv90-deliveries-delayed-by-months-after-vehicles-fail-first-real-world-mine-and-ied-blast-tests/",
    "added": "2026-12-15"
-  },
-  {
-   "pri": 4,
-   "region": "Europe",
-   "date": "2026-12-13",
-   "title": "Poland orders Vector AI reconnaissance drones from Quantum Systems",
-   "summary": "Poland's Armament Agency signed for several dozen systems. It did not give the exact number, price or delivery dates.",
-   "source": "Militarnyi",
-   "url": "https://militarnyi.com/en/news/poland-orders-german-vector-ai-drones-tested-in-ukraine/",
-   "added": "2026-12-13"
-  },
-  {
-   "pri": 4,
-   "region": "Europe",
-   "date": "2026-12-13",
-   "title": "Russia steps up military transport flights to Kaliningrad",
-   "summary": "Open-source data suggests 20 Il-76 and An-124 planes arrived between 9 and 12 December. The earlier daily peak was three flights. ISW says the cargo cannot be seen from open sources. Zelensky says Russia plans a new army of about 40,000 troops there.",
-   "source": "ISW",
-   "url": "https://understandingwar.org/research/russia-ukraine/russian-offensive-campaign-assessment-december-13-2026/",
-   "added": "2026-12-13"
-  },
-  {
-   "pri": 4,
-   "region": "Europe",
-   "date": "2026-12-13",
-   "title": "Blast at Serbian explosives plant kills 14 and hits Europe's TNT supply",
-   "summary": "Explosions destroyed the Prva Iskra plant in Baric near Belgrade on 12 December, killing 14 people and injuring nearly 1,800. It was one of Europe's few large TNT producers. Defence Industry Europe says Poland's Nitro-Chem is now the key large source, which creates a bottleneck for artillery and rocket ammunition. The cause is not known.",
-   "source": "Defence Industry Europe, Kyiv Independent",
-   "url": "https://defence-industry.eu/explosions-in-serbia-destroy-one-of-europes-few-large-tnt-producers-killing-13-people/",
-   "added": "2026-12-12"
-  },
-  {
-   "pri": 4,
-   "region": "Europe",
-   "date": "2026-12-13",
-   "title": "Poland asks allies to back shooting down Russian drones over Ukraine",
-   "summary": "Foreign minister Radoslaw Sikorski calls it self-defence when missiles and drones are heading for Poland. NATO chief Mark Rutte said on 1 December that there is no consensus. The Kremlin has said it would respond in kind.",
-   "source": "Kyiv Independent",
-   "url": "https://kyivindependent.com/before-someone-dies-poland-presses-nato-to-intercept-russian-missiles-drones-over-ukraine/",
-   "added": "2026-12-14"
   }
  ],
  "press": [
+  {
+   "id": "fd-production-capacity-grants",
+   "org": "FD",
+   "date": "2026-12-17",
+   "type": "Nyhet",
+   "titleNo": "Ny tilskuddsordning for økt produksjonskapasitet i norsk forsvarsindustri",
+   "title": "New grant scheme for more production capacity in Norwegian defence industry",
+   "summary": "A new grant scheme for more production capacity takes effect on 1 January 2027 and is set out in regulations. FMA will manage it. Grants start at NOK 30 m per project, for time-limited projects of up to three years, and public support can cover up to 50% of costs, more in special cases. For 2027 the government has set aside NOK 515 m for rocket motor capacity, advanced military explosives and the new scheme. The scheme is part of a NOK 8.4 bn industry effort to 2036 and can fund Norway's co-financing in EU EDIP projects.",
+   "startup": "The NOK 30 m floor means this is for firms building real factories, not early R&D. Inference: scale-ups with proven products, or startups partnering with a manufacturer, can use it to fund a production line, also as co-funding for EDIP bids.",
+   "tldr": "Big production grants from 1 January; for scale-ups ready to build factories.",
+   "url": "https://www.regjeringen.no/no/aktuelt/ny-tilskuddsordning-for-okt-produksjonskapasitet-i-norsk-forsvarsindustri/id3197643/",
+   "added": "2026-12-17"
+  },
+  {
+   "id": "fma-jsm-denmark",
+   "org": "FMA",
+   "date": "2026-12-16",
+   "type": "Aktuelt",
+   "titleNo": "Forsvarsmateriell kjøper JSM-missiler for Danmark",
+   "title": "FMA buys JSM missiles for Denmark",
+   "summary": "FMA and Kongsberg signed a contract on Wednesday for Joint Strike Missiles for Denmark, worth about NOK 2.4 bn including support equipment and services. Denmark is the seventh nation to buy the missile, which is made for the F-35. It is the second nation, after Germany, to buy JSM from Kongsberg through FMA under an MoU. JSM was developed by Kongsberg, FMA and FFI. FMA says it has built up its ability to run government-to-government missile sales and can now help more allies buy JSM.",
+   "startup": "FMA now acts as a buyer for allies, which widens the market for Norwegian systems. Inference: subsuppliers to Kongsberg's missile lines gain volume, and startups with export-ready products can ask FMA about government-to-government sales.",
+   "tldr": "FMA sells Norwegian missiles to allies; Kongsberg's supply chain grows.",
+   "url": "https://www.fma.no/aktuelt-og-media/2026/forsvarsmateriell-kjoper-jsm-missiler-for-danmark",
+   "added": "2026-12-17"
+  },
+  {
+   "id": "fors-rq35-heidrun-drones",
+   "org": "Forsvaret",
+   "date": "2026-12-16",
+   "type": "Aktuelt",
+   "titleNo": "Nordisk samarbeid sikrer rask levering av nye droner til Hæren",
+   "title": "Nordic cooperation brings the Army new drones fast",
+   "summary": "The Army is taking 24 RQ-35 Heidrun surveillance and reconnaissance drones into use. The task was given on 18 September and the drones were delivered at Rena on 9 December, 82 days later, through close work between FMA, the Army, Denmark's FMI and Sweden's FMV in NORDEFCO. The RQ-35 is an unarmed fixed-wing electric drone from Danish Sky-Watch, used in Ukraine since 2022 and tested in Arctic conditions. The minister says a new national drone programme will be set up in 2027.",
+   "startup": "Fast buys go to systems already proven in Ukraine and already bought by a Nordic neighbour. Inference: get combat or Arctic test data and a first Nordic customer, then pitch for joint Nordic buys.",
+   "tldr": "Proven, Nordic-bought drones get ordered in weeks; get Ukraine-tested first.",
+   "url": "https://www.forsvaret.no/aktuelt-og-presse/aktuelt/nordisk-samarbeid-sikrer-rask-levering-droner",
+   "added": "2026-12-17"
+  },
   {
    "id": "fma-kewatec-training-vessels",
    "org": "FMA",
@@ -518,45 +557,6 @@
    "tldr": "FMA is easing financial hurdles so more Norwegian yards can bid.",
    "url": "https://www.fma.no/aktuelt-og-media/2026/standardiserte-fartoy-og-fmas-krav-til-okonomisk-kapasitet",
    "added": "2026-12-08"
-  },
-  {
-   "id": "fd-defence-tech-law",
-   "org": "FD",
-   "date": "2026-12-04",
-   "type": "Nyhet",
-   "titleNo": "Regjeringen foreslår ny lov om beskyttelse av norsk forsvarsteknologi",
-   "title": "Government proposes new law to protect Norwegian defence technology",
-   "summary": "The government has put forward a bill for a law on the protection of Norwegian defence technology, replacing the law on inventions important to defence. The aim is to secure the armed forces enough access to and control over defence technology of major importance to their operational capability. Such technology can be designated as protected, and the state can then set conditions, for example on sharing it. Export conditions under the law would apply in parallel with any licence required under export control rules. The minister says the law should not create unnecessary obstacles for Norwegian exports and technology development.",
-   "startup": "If your product becomes critical to Forsvaret, it could be designated as protected, with conditions on sharing, foreign ownership deals or exports. Inference: founders planning foreign investors or exits should follow the bill in Parliament and factor it into term sheets.",
-   "tldr": "Critical defence tech may get state conditions on sharing and export.",
-   "url": "https://www.regjeringen.no/no/aktuelt/regjeringen-foreslar-ny-lov-om-beskyttelse-av-norsk-forsvarsteknologi/id3195780/",
-   "added": "2026-12-05"
-  },
-  {
-   "id": "fd-cspo-space-summit",
-   "org": "FD",
-   "date": "2026-12-04",
-   "type": "Nyhet",
-   "titleNo": "Samlet i Oslo til toppmøte om sikkerheten i verdensrommet",
-   "title": "Allies gather in Oslo for a summit on space security",
-   "summary": "Defence leaders from ten allied and partner countries met in Oslo for the annual Combined Space Operations (CSpO) Principals' Board, the first one hosted by Norway. CSpO coordinates military space activity among Australia, Canada, France, Germany, Italy, Japan, New Zealand, Norway, the UK and the US. Norway used the meeting to raise the importance of the High North. The Norwegian Intelligence Service runs military space activity in Norway, and its chief warns that more states are building capabilities to strike satellites. He says Norway must build space capacity both nationally and with allies.",
-   "startup": "Space, satellite ISR and space situational awareness startups have a buyer that is building capacity: the Intelligence Service. Inference: Arctic coverage and resilient satellite services are the angle to pitch.",
-   "tldr": "Norway will build more military space capacity, with Arctic focus.",
-   "url": "https://www.regjeringen.no/no/aktuelt/samlet-i-oslo-til-toppmote-om-sikkerheten-i-verdensrommet/id3195664/",
-   "added": "2026-12-05"
-  },
-  {
-   "id": "fd-uk-lunna-programmes",
-   "org": "FD",
-   "date": "2026-12-03",
-   "type": "Nyhet",
-   "titleNo": "Norge og Storbritannia utvider forsvarssamarbeidet",
-   "title": "Norway and the United Kingdom expand defence cooperation",
-   "summary": "Defence Minister Tore O. Sandvik and UK Defence Secretary Wes Streeting marked one year of the Lunna House agreement on Shetland and launched six cooperation programmes. The UK commits to substantial and lasting Norwegian industry participation in maintaining, upgrading and modernising the Type 26 frigates, backed by access to technology and IP. Under hybrid naval defence, the UK will bring Norwegian maritime industry into its Atlantic Bastion concept and its undersea capabilities, with UK-funded industrial work expected to start in the first half of 2027. The other programmes cover space (building on ASBM Next/NORTHLINK), military communications, a planned joint Norwegian-British research and innovation centre, and future air defence upgrades on the Type 26. Norway will also buy AW101 anti-submarine helicopters for the new frigates, subject to contract negotiations.",
-   "startup": "Undersea sensing, maritime autonomy, comms and space startups get a new route into UK programmes through Norwegian industry participation. Inference: the hybrid naval defence track is the most open one for small firms, so talk to the Norwegian primes and FMA early in 2027.",
-   "tldr": "UK opens undersea, space and comms work to Norwegian firms from 2027.",
-   "url": "https://www.regjeringen.no/no/aktuelt/norge-og-storbritannia-utvider-forsvarssamarbeidet/id3195735/",
-   "added": "2026-12-04"
   }
  ],
  "toolkit": [
@@ -938,15 +938,15 @@
   {
    "id": "european-council-dec-2026",
    "title": "EU leaders' meeting",
-   "start": "2026-12-17",
-   "end": "2026-12-17",
+   "start": "2026-12-16",
+   "end": "2026-12-16",
    "approx": false,
    "city": "Brussels",
    "country": "Belgium",
    "kind": "Summit",
    "org": "European Council",
-   "tldr": "Closed meeting; Zelensky is invited to Brussels that day. The long-term EU budget has slipped to January.",
-   "url": "https://kyivindependent.com/european-council-president-invites-zelensky-to-brussels-for-talks-with-eu-leaders-2/",
+   "tldr": "Leaders backed opening Ukraine's last EU accession clusters by year end; Zelensky attended.",
+   "url": "https://kyivindependent.com/european-leaders-agree-to-open-ukraines-final-accession-clusters-by-end-of-year-eu-council-says/",
    "added": "2026-12-13"
   },
   {
@@ -1207,6 +1207,18 @@
  ],
  "funding": [
   {
+   "id": "fma-production-capacity",
+   "title": "Grants for more defence production capacity",
+   "funder": "Forsvarsmateriell (FMA)",
+   "status": "upcoming",
+   "deadline": null,
+   "amount": "From NOK 30 m per project, up to 50% of costs",
+   "who": "Norwegian defence companies expanding production; projects up to 3 years",
+   "tldr": "Starts 1 January 2027. Only for large production projects; also usable as EDIP co-funding. Watch FMA for how to apply.",
+   "url": "https://www.regjeringen.no/no/aktuelt/ny-tilskuddsordning-for-okt-produksjonskapasitet-i-norsk-forsvarsindustri/id3197643/",
+   "added": "2026-12-17"
+  },
+  {
    "id": "eu-agile",
    "title": "AGILE: EU programme for agile and rapid defence innovation",
    "funder": "European Commission (Norway joining)",
@@ -1295,7 +1307,7 @@
    "deadline": null,
    "amount": "Advice",
    "who": "Norwegian companies preparing EU defence bids",
-   "tldr": "Free help to get ready for the 2027 EDF calls. Start now; consortia take months.",
+   "tldr": "Free help to get ready for the 2027 EDF calls, whose work programme is due soon. Start now; consortia take months.",
    "url": "https://www.innovasjonnorge.no/tjeneste/det-europeiske-forsvarsfondet-(edf)"
   },
   {
@@ -1364,17 +1376,6 @@
    "who": "Companies registered in NATO countries",
    "tldr": "The 2027 cohort of 140 was named on 10 December. Next call usually opens around June; an Ignite Challenge for early-stage tech comes in autumn 2027.",
    "url": "https://www.diana.nato.int/en/challenges/challenges/momentum"
-  },
-  {
-   "id": "edf-2026",
-   "title": "European Defence Fund (EDF) 2026 calls",
-   "funder": "European Commission",
-   "status": "closed",
-   "deadline": null,
-   "amount": "EU grants, mostly consortia",
-   "who": "EU and EEA companies, Norway included",
-   "tldr": "2026 calls closed 29 September. The 2027 work programme comes next.",
-   "url": "https://eudis.europa.eu/eudis-tracks/disruptive-technologies_en"
   },
   {
    "id": "in-linc",
