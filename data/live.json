@@ -1,84 +1,94 @@
 {
- "updatedAt": "2026-12-17T08:47:21+01:00",
+ "updatedAt": "2026-12-18T09:29:04+01:00",
  "situation": [
   {
    "region": "Norway",
    "level": "elevated",
-   "text": "Norway opens a grant scheme on 1 January for defence firms that expand production, with NOK 515 m set aside in 2027 for it, rocket motors and explosives. FMA signed a NOK 2.4 bn JSM missile deal with Kongsberg for Denmark, and the Army got 24 Danish recon drones 82 days after ordering them through Nordic joint buying. Forsvarets forum reports that expired framework deals still leave soldiers without kit such as active hearing protection.",
+   "text": "Norway's new grant scheme for defence production capacity opens on 1 January. Norwegian firms Ritek and CHSnor won CV90 production work worth about NOK 1 bn each. The government also proposed a law that lets the state screen and stop foreign investments in defence and dual-use companies.",
    "sources": [
+    {
+     "label": "Forsvarets forum",
+     "url": "https://www.forsvaretsforum.no/cv90-materiell-norge/har-inngatt-kontrakt-for-cv90-produksjon/539407"
+    },
+    {
+     "label": "Regjeringen",
+     "url": "https://www.regjeringen.no/no/aktuelt/regjeringen-foreslar-ny-lov-om-investeringskontroll/id3197559/"
+    },
     {
      "label": "Forsvarsdepartementet",
      "url": "https://www.regjeringen.no/no/aktuelt/ny-tilskuddsordning-for-okt-produksjonskapasitet-i-norsk-forsvarsindustri/id3197643/"
-    },
-    {
-     "label": "Forsvarsmateriell",
-     "url": "https://www.fma.no/aktuelt-og-media/2026/forsvarsmateriell-kjoper-jsm-missiler-for-danmark"
-    },
-    {
-     "label": "Forsvarets forum",
-     "url": "https://www.forsvaretsforum.no/brigade-nord-haeren-ingeniorbataljonen/store-utstyrsmangler-i-forsvaret/536178"
     }
    ]
   },
   {
    "region": "The Nordics",
    "level": "elevated",
-   "text": "Denmark plans a DKK 4.9 bn aid package to help Ukraine shoot down Russian jet-powered drones. Eighteen Nordic companies are in NATO DIANA's 2027 cohort, four of them Norwegian. Sweden has started testing the first of 36 new CB90 combat boats built for crewed and uncrewed missions.",
+   "text": "Finland's security service warns that Russian services are trying to hijack Signal accounts of officials. Sweden plans to let Finnish air and naval units repel violations of Swedish territory in 2027, and its 2027 budget raises procurement by SEK 10.1 bn. MBDA will build Aster 30 missiles in Denmark, and Saab, Kongsberg and Weibel join the Freyja anti-ballistic project.",
    "sources": [
     {
-     "label": "Nordic Defence Sector",
-     "url": "https://nordicdefencesector.com/en/article/denmark-strengthens-ukraines-air-defence"
+     "label": "Forsvarets forum",
+     "url": "https://www.forsvaretsforum.no/finland-hacking-hybride-angrep/ser-okning-i-russisk-etterretningsvirksomhet/539423"
     },
     {
      "label": "Nordic Defence Sector",
-     "url": "https://nordicdefencesector.com/en/article/more-nordic-companies-join-natos-diana-programme"
+     "url": "https://nordicdefencesector.com/en/article/finland-to-be-able-to-assert-swedish-territory"
     },
     {
      "label": "Nordic Defence Sector",
-     "url": "https://nordicdefencesector.com/en/article/fmv-tests-new-combat-boat-90"
+     "url": "https://nordicdefencesector.com/en/article/saab-kongsberg-and-weibel-develop-freyja"
     }
    ]
   },
   {
    "region": "Ukraine",
    "level": "war",
-   "text": "Russian daytime strikes on Kharkiv killed at least four people on 16 December, while the largest prisoner swap of the war brought 1,002 Ukrainians home over two days. Ukraine and 13 partners, Norway among them, will launch the Freyja anti-ballistic missile project in 2027 as US interceptor deliveries lag. Ukrainian drones hit Ryazan overnight on 17 December.",
+   "text": "Ukraine struck the Crimean Bridge again overnight on 18 December and says an earlier strike halted a plant making Iskander missiles for months. Zelensky says Russia is not ready for real talks before spring and wants to break Ukraine this winter. Russia spent about 54% more on its military in 2026 than budgeted.",
    "sources": [
     {
      "label": "Kyiv Independent",
-     "url": "https://kyivindependent.com/russia-launches-daytime-missile-drone-attacks-on-kharkiv-killing-at-least-2-injuring-over-20/"
+     "url": "https://kyivindependent.com/explosions-heard-near-crimean-bridge-as-ukraine-reportedly-targets-key-crossing-again/"
     },
     {
      "label": "Kyiv Independent",
-     "url": "https://kyivindependent.com/ukrainian-european-air-defense-initiative-freyja-to-launch-in-2027-zelensky-says/"
+     "url": "https://kyivindependent.com/russia-wants-to-keep-the-war-going-peace-talks-should-not-be-put-off-until-april-zelensky-says/"
     },
     {
      "label": "Kyiv Independent",
-     "url": "https://kyivindependent.com/fires-burn-in-ryazan-after-ukrainian-forces-launch-drone-strikes/"
+     "url": "https://kyivindependent.com/russia-overspends-on-military-by-54-in-2026-reuters-reports/"
     }
    ]
   },
   {
    "region": "Europe",
    "level": "elevated",
-   "text": "EU leaders backed opening Ukraine's last accession clusters by the end of the year, with Hungary and Slovakia still holding out. The EU paid EUR 2.1 bn in SAFE defence loans to Romania, Lithuania and Latvia. Air defence orders keep coming, with Rheinmetall selling Skyranger 35 to a new customer.",
+   "text": "The EU's 22nd sanctions package against Russia took effect on 17 December. The Commission adopted a EUR 1 bn European Defence Fund programme for 2027, including autonomous mine countermeasures. Germany placed large orders for Israeli missiles, mobile Patriot units, artillery shells and early-warning satellites.",
    "sources": [
     {
      "label": "Kyiv Independent",
-     "url": "https://kyivindependent.com/european-leaders-agree-to-open-ukraines-final-accession-clusters-by-end-of-year-eu-council-says/"
+     "url": "https://kyivindependent.com/eu-passes-new-russia-sanctions-package-but-the-system-is-showing-signs-of-fatigue/"
+    },
+    {
+     "label": "Nordic Defence Sector",
+     "url": "https://nordicdefencesector.com/en/article/over-one-billion-euros-for-the-eu-defence-fund-in-2027"
     },
     {
      "label": "Defence Industry Europe",
-     "url": "https://defence-industry.eu/eu-releases-over-e2-1-billion-in-safe-defence-loans-to-latvia-lithuania-and-romania/"
-    },
-    {
-     "label": "Defence Industry Europe",
-     "url": "https://defence-industry.eu/rheinmetall-says-international-customer-orders-skyranger-35-air-defence-systems-deliveries-from-late-2027/"
+     "url": "https://defence-industry.eu/israels-elbit-systems-wins-largest-deal-in-its-history-with-4-9-billion-missile-contracts-from-germany/"
     }
    ]
   }
  ],
  "news": [
+  {
+   "pri": 1,
+   "region": "Norway",
+   "date": "2026-12-18",
+   "title": "Andøya Space in advanced launch talks with South Korea's Hanwha",
+   "summary": "Andøya Space confirmed it is in advanced talks with Hanwha about a launch deal after media reports. No agreement has been finalised.",
+   "source": "NordicDefenceWatch",
+   "url": "https://nordicdefencewatch.com/news/space/article19938217.ece",
+   "added": "2026-12-18"
+  },
   {
    "pri": 1,
    "region": "Norway",
@@ -99,6 +109,16 @@
    "source": "Nordic Defence Watch",
    "url": "https://nordicdefencewatch.com/news/financials/article19935296.ece",
    "added": "2026-12-17"
+  },
+  {
+   "pri": 1,
+   "region": "Norway",
+   "date": "2026-12-17",
+   "title": "Ritek and CHSnor win CV90 production work worth about NOK 1 bn each",
+   "summary": "BAE Systems Hägglunds has signed contracts with the Norwegian firms Ritek and CHSnor for the joint Nordic-Dutch-Lithuanian CV90 buy. CHSnor will build turrets and finish complete vehicles, and Ritek will assemble part of the hulls. Each contract is worth around NOK 1 bn.",
+   "source": "Forsvarets forum",
+   "url": "https://www.forsvaretsforum.no/cv90-materiell-norge/har-inngatt-kontrakt-for-cv90-produksjon/539407",
+   "added": "2026-12-18"
   },
   {
    "pri": 1,
@@ -141,24 +161,14 @@
    "added": "2026-12-16"
   },
   {
-   "pri": 1,
-   "region": "Norway",
-   "date": "2026-12-16",
-   "title": "FLO and medical services merge into a new support command",
-   "summary": "The Armed Forces' logistics organisation (FLO) and medical services (FSAN) become the Operational Support Command (FOSK) on 1 January 2027. Major General Anders Jernberg, head of FLO, will lead it. The aim is to strengthen endurance and draw on civilian health, food, industry and transport resources in war.",
-   "source": "Forsvarets forum",
-   "url": "https://www.forsvaretsforum.no/akershus-festning-eirik-kristoffersen-flo/markerte-opprettelsen-av-ny-avdeling/538883",
-   "added": "2026-12-16"
-  },
-  {
-   "pri": 1,
-   "region": "Norway",
-   "date": "2026-12-15",
-   "title": "Fjord Defence signs NOK 140 m framework deal with a large NATO country",
-   "summary": "Fjord Defence AS has a seven-year framework agreement worth up to NOK 140 m with one of Europe's largest NATO countries. It covers almost its whole product range. The first call-off is NOK 10 m, for delivery in early 2027. The customer and products are not named.",
-   "source": "Nordic Defence Sector",
-   "url": "https://nordicdefencesector.com/en/article/fjord-defence-signs-framework-agreement-with-nato-country",
-   "added": "2026-12-16"
+   "pri": 2,
+   "region": "Denmark",
+   "date": "2026-12-18",
+   "title": "MBDA to build Aster 30 missiles in Denmark",
+   "summary": "MBDA will set up production of Aster 30 air defence missiles in Denmark, TV2 reports. Denmark is also set to buy a third SAMP/T system, and France will fund the new plant through an offset deal.",
+   "source": "NordicDefenceWatch",
+   "url": "https://nordicdefencewatch.com/news/policy/article19939608.ece",
+   "added": "2026-12-18"
   },
   {
    "pri": 2,
@@ -172,6 +182,56 @@
   },
   {
    "pri": 2,
+   "region": "Sweden",
+   "date": "2026-12-17",
+   "title": "Sweden's 2027 budget lifts materiel spending by SEK 10.1 bn",
+   "summary": "The Riksdag approved a caretaker budget for 2027 that raises procurement by SEK 10.1 bn, so materiel now takes more than spending on units. SEK 40 bn is set aside for Ukraine.",
+   "source": "NordicDefenceWatch",
+   "url": "https://nordicdefencewatch.com/news/policy/article19936164.ece",
+   "added": "2026-12-18"
+  },
+  {
+   "pri": 2,
+   "region": "Denmark",
+   "date": "2026-12-17",
+   "title": "Danish Industry Foundation gives DKK 80 m to defence supplier projects",
+   "summary": "Eleven projects share DKK 80 m. They aim to bring more companies, including small suppliers, into the defence sector and shorten the road from prototype to contract.",
+   "source": "NordicDefenceWatch",
+   "url": "https://nordicdefencewatch.com/news/financials/article19935763.ece",
+   "added": "2026-12-18"
+  },
+  {
+   "pri": 2,
+   "region": "Sweden",
+   "date": "2026-12-17",
+   "title": "Swedish institute launches a mobile drone test lab for industry",
+   "summary": "A Swedish research institute will roll out a mobile test laboratory for drones from January 2027. It is meant to help defence makers test autonomous systems faster.",
+   "source": "NordicDefenceWatch",
+   "url": "https://nordicdefencewatch.com/news/drones/article19936596.ece",
+   "added": "2026-12-18"
+  },
+  {
+   "pri": 2,
+   "region": "Finland",
+   "date": "2026-12-17",
+   "title": "Finnish intelligence warns of Russian hacking of officials' Signal accounts",
+   "summary": "Finland's security service SUPO says Russian services are trying to take over Signal accounts of government staff working on foreign and security policy. Private sector targets of interest to foreign intelligence have also been hit.",
+   "source": "Forsvarets forum",
+   "url": "https://www.forsvaretsforum.no/finland-hacking-hybride-angrep/ser-okning-i-russisk-etterretningsvirksomhet/539423",
+   "added": "2026-12-18"
+  },
+  {
+   "pri": 2,
+   "region": "Sweden",
+   "date": "2026-12-17",
+   "title": "Defensor buys majority of electronic warfare firm Novator",
+   "summary": "Swedish Defensor will take a majority stake in Novator, an electronic warfare specialist, through a directed share issue paid with cash. It is building a Nordic defence group.",
+   "source": "NordicDefenceWatch",
+   "url": "https://nordicdefencewatch.com/news/financials/article19935740.ece",
+   "added": "2026-12-18"
+  },
+  {
+   "pri": 2,
    "region": "Denmark",
    "date": "2026-12-16",
    "title": "Ukrainian drone maker Skyfall to set up production in Denmark",
@@ -181,64 +241,14 @@
    "added": "2026-12-16"
   },
   {
-   "pri": 2,
-   "region": "Sweden",
-   "date": "2026-12-15",
-   "title": "Sweden joins EUR 2.42 bn Patriot missile order",
-   "summary": "Sweden's FMV has ordered Patriot GEM-T missiles and spares worth SEK 1.6 bn, together with Germany, the Netherlands and Spain. NATO's agency NSPA awarded the EUR 2.42 bn contract to Comlog, owned by MBDA Deutschland and Raytheon. It is the first order under a new five-year framework, and the missiles will be made in Schrobenhausen, Germany.",
-   "source": "Nordic Defence Sector",
-   "url": "https://nordicdefencesector.com/en/article/fmv-buys-more-patriot-robots-for-sek-16-billion",
-   "added": "2026-12-16"
-  },
-  {
-   "pri": 2,
-   "region": "Finland",
-   "date": "2026-12-15",
-   "title": "Finland's defence ministry: buy Finnish and spend over 4% of GDP",
-   "summary": "In its first policy outlook, the ministry asks the next government to favour domestic defence companies where possible and support exports. It says Finland will need more than 4% of GDP for defence in the next decade. Finnish defence exports rose 241% last year. Land defence is the top priority.",
-   "source": "Nordic Defence Watch",
-   "url": "https://nordicdefencewatch.com/news/policy/article19929180.ece",
-   "added": "2026-12-16"
-  },
-  {
-   "pri": 2,
-   "region": "Denmark",
-   "date": "2026-12-15",
-   "title": "Danish startup to build an open map of GPS jamming at sea",
-   "summary": "Worldwide AIS Network has joined ESA's business incubator in Denmark. From January 2027 its Norn project will build a free map of GNSS jamming and spoofing at sea from coastal AIS and GNSS stations. Funding is not disclosed. Baltic and North Sea states call such interference a security threat.",
-   "source": "Nordic Defence Watch",
-   "url": "https://nordicdefencewatch.com/news/space/article19926499.ece",
-   "added": "2026-12-16"
-  },
-  {
-   "pri": 2,
-   "region": "Sweden",
-   "date": "2026-12-14",
-   "title": "Sweden starts testing the first of 36 new CB90 combat boats",
-   "summary": "FMV has received the first of 36 ordered Combat Boat 90 CX from Saab and begins testing. The new model is larger, carries more and is built for both crewed and uncrewed missions, with autonomous navigation.",
-   "source": "Nordic Defence Sector",
-   "url": "https://nordicdefencesector.com/en/article/fmv-tests-new-combat-boat-90",
-   "added": "2026-12-17"
-  },
-  {
-   "pri": 2,
-   "region": "Denmark",
-   "date": "2026-12-14",
-   "title": "Denmark buys new Home Guard vessels with counter-drone systems",
-   "summary": "Denmark will buy five to eight faster vessels for the Naval Home Guard, which more and more often tracks foreign ships in Danish waters. They will carry systems to detect and counter drones and can watch critical infrastructure. The fleet is renewed in stages, with about four years of evaluation before further buys.",
-   "source": "Nordic Defence Sector",
-   "url": "https://nordicdefencesector.com/en/article/denmark-buys-new-vessels-for-the-marinehjemmevaernet",
-   "added": "2026-12-15"
-  },
-  {
-   "pri": 2,
-   "region": "Denmark",
-   "date": "2026-12-14",
-   "title": "Terma completes purchase of satellite maker Space Inventor",
-   "summary": "The deal makes Terma a full satellite provider, combining Space Inventor's platforms with Terma's ground systems and mission control. The combined space unit will have more than 500 specialists.",
-   "source": "Nordic Defence Watch",
-   "url": "https://nordicdefencewatch.com/news/space/article19922991.ece",
-   "added": "2026-12-15"
+   "pri": 3,
+   "region": "Ukraine",
+   "date": "2026-12-18",
+   "title": "Ukraine strikes the Crimean Bridge again",
+   "summary": "Ukrainian forces targeted the Crimean Bridge overnight on 18 December, weeks after a strike collapsed a section. The occupation head confirmed a hit and traffic was suspended.",
+   "source": "Kyiv Independent",
+   "url": "https://kyivindependent.com/explosions-heard-near-crimean-bridge-as-ukraine-reportedly-targets-key-crossing-again/",
+   "added": "2026-12-18"
   },
   {
    "pri": 3,
@@ -249,6 +259,26 @@
    "source": "Kyiv Independent",
    "url": "https://kyivindependent.com/fires-burn-in-ryazan-after-ukrainian-forces-launch-drone-strikes/",
    "added": "2026-12-17"
+  },
+  {
+   "pri": 3,
+   "region": "Ukraine",
+   "date": "2026-12-17",
+   "title": "Strike on Russian plant disrupts order for 250 Iskander missiles",
+   "summary": "Ukraine's General Staff says a 1 December strike on the Morozov plant in Leningrad Oblast halted output for about four months. It disrupted an order for 250 Iskander ballistic missiles and all planned Yars missiles.",
+   "source": "Kyiv Independent",
+   "url": "https://kyivindependent.com/ukrainian-strike-disrupts-russian-defense-order-for-250-iskander-missiles-all-yars-missiles-general-staff-says/",
+   "added": "2026-12-18"
+  },
+  {
+   "pri": 3,
+   "region": "Ukraine",
+   "date": "2026-12-17",
+   "title": "Russia overspends its 2026 military budget by 54%",
+   "summary": "Reuters calculates from Russian defence ministry figures that Moscow spent about USD 223 bn on the military in 2026, against USD 145 bn budgeted. That is about 8% of GDP.",
+   "source": "Kyiv Independent",
+   "url": "https://kyivindependent.com/russia-overspends-on-military-by-54-in-2026-reuters-reports/",
+   "added": "2026-12-18"
   },
   {
    "pri": 3,
@@ -291,34 +321,34 @@
    "added": "2026-12-16"
   },
   {
-   "pri": 3,
-   "region": "Ukraine",
-   "date": "2026-12-15",
-   "title": "Russian ballistic missiles kill seven in Kyiv during prisoner swap",
-   "summary": "Ballistic missiles hit Kyiv on the evening of 15 December, damaging critical infrastructure and killing at least seven people. The attack came as a prisoner exchange was under way at the Belarus border. It shows again the need for interceptors against ballistic missiles.",
-   "source": "Kyiv Independent",
-   "url": "https://kyivindependent.com/russian-ballistic-missiles-slam-kyiv-in-massive-attack-as-prisoner-exchange-underway/",
-   "added": "2026-12-16"
-  },
-  {
-   "pri": 3,
-   "region": "Ukraine",
-   "date": "2026-12-15",
-   "title": "Largest prisoner exchange of the war starts in Belarus",
-   "summary": "Russia and Ukraine are to hand over 1,702 prisoners each over two days, according to Belarusian media. The swap is part of the deal on three short holiday ceasefires. US envoys are expected at the border.",
-   "source": "Forsvarets forum",
-   "url": "https://www.forsvaretsforum.no/belarus-russland-ukraina/russland-og-ukraina-har-startet-fangeutveksling/539000",
-   "added": "2026-12-16"
-  },
-  {
-   "pri": 3,
-   "region": "Ukraine",
-   "date": "2026-12-15",
-   "title": "German-Ukrainian JV finishes 10,000 Linza drones and plans five times more",
-   "summary": "Quantum Frontline Industries, a joint venture of Quantum Systems and Frontline Robotics, built all 10,000 Linza 3.0 drones of its first order within ten months in Germany. It plans to grow capacity fivefold in 2027. The next order is for Ukraine's National Guard.",
+   "pri": 4,
+   "region": "Europe",
+   "date": "2026-12-17",
+   "title": "Elbit wins USD 4.9 bn German missile deal and will produce in Germany",
+   "summary": "Elbit Systems will supply precision surface-to-surface missiles to the Bundeswehr and help set up missile production in Germany with Diehl Defence. It is the largest deal in Elbit's history.",
    "source": "Defence Industry Europe",
-   "url": "https://defence-industry.eu/quantum-frontline-industries-builds-10000-linza-drones-for-ukraine-and-plans-to-quintuple-capacity/",
-   "added": "2026-12-16"
+   "url": "https://defence-industry.eu/israels-elbit-systems-wins-largest-deal-in-its-history-with-4-9-billion-missile-contracts-from-germany/",
+   "added": "2026-12-18"
+  },
+  {
+   "pri": 4,
+   "region": "Europe",
+   "date": "2026-12-17",
+   "title": "Germany orders two missile early-warning satellites from Airbus",
+   "summary": "The Bundeswehr ordered two geostationary infrared satellites to detect ballistic missile launches. Airbus is prime and OHB subcontractor, with first capability expected in the early 2030s.",
+   "source": "Defence Industry Europe",
+   "url": "https://defence-industry.eu/airbus-wins-bundeswehr-contract-for-two-infrared-satellites-to-detect-ballistic-missiles-from-space/",
+   "added": "2026-12-18"
+  },
+  {
+   "pri": 4,
+   "region": "Europe",
+   "date": "2026-12-17",
+   "title": "Germany orders more mobile Patriot units and EUR 1 bn of shells",
+   "summary": "Raytheon won a USD 1.9 bn contract for truck-mounted Patriot fire units for Germany, designed with lessons from Ukraine. Rheinmetall separately got a 155 mm ammunition order worth more than EUR 1 bn, for delivery by 2029.",
+   "source": "Defence Industry Europe",
+   "url": "https://defence-industry.eu/raytheon-wins-1-9-billion-deal-for-more-mobile-truck-mounted-patriot-air-defense-units-for-germany/",
+   "added": "2026-12-18"
   },
   {
    "pri": 4,
@@ -363,42 +393,12 @@
   {
    "pri": 4,
    "region": "Europe",
-   "date": "2026-12-15",
-   "title": "Leonardo unveils a gun-based counter-drone system",
-   "summary": "Falcon Shield ER combines guns and non-kinetic countermeasures with short-range air defence in an open architecture. One C2 system fuses data from several sensors. Leonardo says gun-based defence keeps the cost per intercept down against mass drone attacks.",
-   "source": "Defence Industry Europe",
-   "url": "https://defence-industry.eu/leonardo-unveils-falcon-shield-er-the-counter-drone-layer-of-the-michelangelo-dome-air-defence-architecture/",
-   "added": "2026-12-16"
-  },
-  {
-   "pri": 4,
-   "region": "Europe",
-   "date": "2026-12-14",
-   "title": "EU defence chief says air defence output is too little, too slow",
-   "summary": "Andrius Kubilius says about 30% of contracts under the EU's EUR 90 bn Ukraine loan go to European air defence makers, but most deliveries are for 2028 and 2029. An EU official says SAMP/T NG missiles bought for EUR 1.8 bn could take two years to arrive.",
-   "source": "Kyiv Independent",
-   "url": "https://kyivindependent.com/eu-defense-commissioner-worried-air-defense-industry-produces-too-little-and-too-slow/",
-   "added": "2026-12-15"
-  },
-  {
-   "pri": 4,
-   "region": "Europe",
-   "date": "2026-12-14",
-   "title": "UK defence chief expects more Russian hybrid attacks in 2027",
-   "summary": "Richard Knighton says Russia will likely step up sabotage, cyber attacks and disinformation against NATO countries. A UK intelligence assessment says Russian short-range ballistic missile attacks on Ukraine are up 42% on last year.",
-   "source": "Kyiv Independent, Forsvarets forum",
-   "url": "https://kyivindependent.com/moscow-will-likely-escalate-hybrid-attacks-in-europe-next-year-uk-defense-chief-warns/",
-   "added": "2026-12-15"
-  },
-  {
-   "pri": 4,
-   "region": "Europe",
-   "date": "2026-12-13",
-   "title": "Czech CV90 deliveries slip after failed mine and blast tests",
-   "summary": "The vehicles fell short in the first real-world tests of protection against mines and IEDs, run to NATO standards. First deliveries of the 246 vehicles, due in November, are now expected at least six months late. Norway also uses the CV90.",
-   "source": "Defence Industry Europe",
-   "url": "https://defence-industry.eu/czech-cv90-deliveries-delayed-by-months-after-vehicles-fail-first-real-world-mine-and-ied-blast-tests/",
-   "added": "2026-12-15"
+   "date": "2026-12-16",
+   "title": "EU adopts a EUR 1 bn European Defence Fund work programme for 2027",
+   "summary": "The Commission adopted the 2027 EDF work programme, with EUR 723.4 m for capability development and EUR 299.8 m for research across 29 areas. EUR 55 m goes to a prototype naval mine countermeasures system using autonomous vessels. Radio technology for Arctic conditions is also included.",
+   "source": "Nordic Defence Sector",
+   "url": "https://nordicdefencesector.com/en/article/over-one-billion-euros-for-the-eu-defence-fund-in-2027",
+   "added": "2026-12-18"
   }
  ],
  "press": [
@@ -3175,7 +3175,7 @@
    "region": "Norway",
    "segment": "Land systems & robotics",
    "type": "Scale-up",
-   "what": "Levanger workshop that assembles Norway's new Leopard tanks and seeks a role in the CV90 programme.",
+   "what": "Levanger workshop that assembles Norway's new Leopard tanks and won about NOK 1 bn of CV90 hull assembly work from BAE Systems.",
    "url": "https://www.ritek.no/",
    "added": "2026-12-01"
   },
@@ -3185,7 +3185,7 @@
    "region": "Norway",
    "segment": "Land systems & robotics",
    "type": "Scale-up",
-   "what": "Norwegian supplier of services to Forsvaret that seeks a role in the CV90 programme.",
+   "what": "Norwegian supplier that won about NOK 1 bn of CV90 work from BAE Systems: turret production and final vehicle assembly.",
    "url": "https://www.chsnor.no/",
    "added": "2026-12-01"
   },
