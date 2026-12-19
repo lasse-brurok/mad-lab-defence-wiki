@@ -1,79 +1,79 @@
 {
- "updatedAt": "2026-12-18T09:29:04+01:00",
+ "updatedAt": "2026-12-19T09:20:51+01:00",
  "situation": [
   {
    "region": "Norway",
    "level": "elevated",
-   "text": "Norway's new grant scheme for defence production capacity opens on 1 January. Norwegian firms Ritek and CHSnor won CV90 production work worth about NOK 1 bn each. The government also proposed a law that lets the state screen and stop foreign investments in defence and dual-use companies.",
+   "text": "A new state grant scheme for defence production capacity opens on 1 January, and Norwegian firms Ritek and CHSnor won CV90 production work. Forsvaret will set common rules for vehicles on military areas after rental cars recorded soldiers and gate codes. Its battle lab NOBLE is preparing Arctic trials of uncrewed systems in February.",
    "sources": [
-    {
-     "label": "Forsvarets forum",
-     "url": "https://www.forsvaretsforum.no/cv90-materiell-norge/har-inngatt-kontrakt-for-cv90-produksjon/539407"
-    },
-    {
-     "label": "Regjeringen",
-     "url": "https://www.regjeringen.no/no/aktuelt/regjeringen-foreslar-ny-lov-om-investeringskontroll/id3197559/"
-    },
     {
      "label": "Forsvarsdepartementet",
      "url": "https://www.regjeringen.no/no/aktuelt/ny-tilskuddsordning-for-okt-produksjonskapasitet-i-norsk-forsvarsindustri/id3197643/"
+    },
+    {
+     "label": "Forsvarets forum",
+     "url": "https://www.forsvaretsforum.no/forsvaret-heimevernet-sikkerhet/varsler-nye-regler-for-biler-pa-militaere-omrader/539522"
+    },
+    {
+     "label": "Forsvaret",
+     "url": "https://www.forsvaret.no/aktuelt-og-presse/aktuelt/noble"
     }
    ]
   },
   {
    "region": "The Nordics",
    "level": "elevated",
-   "text": "Finland's security service warns that Russian services are trying to hijack Signal accounts of officials. Sweden plans to let Finnish air and naval units repel violations of Swedish territory in 2027, and its 2027 budget raises procurement by SEK 10.1 bn. MBDA will build Aster 30 missiles in Denmark, and Saab, Kongsberg and Weibel join the Freyja anti-ballistic project.",
+   "text": "Denmark drops its plan to buy tanks and will buy more drones and counter-drone systems instead, and adds about DKK 8 bn of SAMP/T air defence. Sweden bought about 2,000 mesh radios through NSPA in under three weeks and pledged SEK 715 m more for Ukraine. Finnish intelligence warns of Russian attempts to hijack officials' Signal accounts.",
    "sources": [
     {
      "label": "Forsvarets forum",
-     "url": "https://www.forsvaretsforum.no/finland-hacking-hybride-angrep/ser-okning-i-russisk-etterretningsvirksomhet/539423"
+     "url": "https://www.forsvaretsforum.no/anskaffelser-danmark-droner/velger-flere-droner-fremfor-stridsvogner/537847"
     },
     {
      "label": "Nordic Defence Sector",
-     "url": "https://nordicdefencesector.com/en/article/finland-to-be-able-to-assert-swedish-territory"
+     "url": "https://nordicdefencesector.com/en/article/denmark-buys-more-air-defence-and-begins-missile-cooperation-with-france"
     },
     {
      "label": "Nordic Defence Sector",
-     "url": "https://nordicdefencesector.com/en/article/saab-kongsberg-and-weibel-develop-freyja"
+     "url": "https://nordicdefencesector.com/en/article/fmv-signs-contract-for-2000-communication-systems-for-the-navy"
     }
    ]
   },
   {
    "region": "Ukraine",
    "level": "war",
-   "text": "Ukraine struck the Crimean Bridge again overnight on 18 December and says an earlier strike halted a plant making Iskander missiles for months. Zelensky says Russia is not ready for real talks before spring and wants to break Ukraine this winter. Russia spent about 54% more on its military in 2026 than budgeted.",
+   "text": "Fighting continues, with Ukrainian drone strikes on Russian military industry, most recently near the Rostvertol helicopter plant on 19 December. Russia has agreed to short holiday pauses from 24 December to 7 January, and Kyiv is asking to extend them. Putin raised the army's authorised size again on 18 December.",
    "sources": [
     {
      "label": "Kyiv Independent",
-     "url": "https://kyivindependent.com/explosions-heard-near-crimean-bridge-as-ukraine-reportedly-targets-key-crossing-again/"
+     "url": "https://kyivindependent.com/smoke-seen-near-aviation-plant-in-russias-rostov-oblast-amid-ukrainian-attack/"
     },
     {
      "label": "Kyiv Independent",
-     "url": "https://kyivindependent.com/russia-wants-to-keep-the-war-going-peace-talks-should-not-be-put-off-until-april-zelensky-says/"
+     "url": "https://kyivindependent.com/ukraine-proposes-extending-holiday-ceasefires-with-russia-to-prevent-war-from-resuming-zelensky-says/"
     },
     {
      "label": "Kyiv Independent",
-     "url": "https://kyivindependent.com/russia-overspends-on-military-by-54-in-2026-reuters-reports/"
+     "url": "https://kyivindependent.com/putin-increases-size-of-russian-army-for-5th-time-in-2026/"
     }
    ]
   },
   {
    "region": "Europe",
    "level": "elevated",
-   "text": "The EU's 22nd sanctions package against Russia took effect on 17 December. The Commission adopted a EUR 1 bn European Defence Fund programme for 2027, including autonomous mine countermeasures. Germany placed large orders for Israeli missiles, mobile Patriot units, artillery shells and early-warning satellites.",
+   "text": "Drones struck three ships off Romania's Black Sea coast on 18 December, and Romania blamed Russia's war. The EU and Ukraine signed a defence industrial partnership to scale up counter-drone production, and the EU gave EUR 100 m to a European hypersonic interceptor project. The EU's 22nd sanctions package now also bans glycerin exports to Russia.",
    "sources": [
     {
      "label": "Kyiv Independent",
-     "url": "https://kyivindependent.com/eu-passes-new-russia-sanctions-package-but-the-system-is-showing-signs-of-fatigue/"
-    },
-    {
-     "label": "Nordic Defence Sector",
-     "url": "https://nordicdefencesector.com/en/article/over-one-billion-euros-for-the-eu-defence-fund-in-2027"
+     "url": "https://kyivindependent.com/drones-strike-3-ships-off-romanias-black-sea-coast/"
     },
     {
      "label": "Defence Industry Europe",
-     "url": "https://defence-industry.eu/israels-elbit-systems-wins-largest-deal-in-its-history-with-4-9-billion-missile-contracts-from-germany/"
+     "url": "https://defence-industry.eu/eu-and-ukraine-sign-defence-industrial-partnership-to-scale-up-production-of-battle-proven-counter-drone-systems/"
+    },
+    {
+     "label": "Defence Industry Europe",
+     "url": "https://defence-industry.eu/mbda-says-hydis2-europes-largest-counter-hypersonic-consortium-wins-e100-million-eu-grant/"
     }
    ]
   }
@@ -88,6 +88,26 @@
    "source": "NordicDefenceWatch",
    "url": "https://nordicdefencewatch.com/news/space/article19938217.ece",
    "added": "2026-12-18"
+  },
+  {
+   "pri": 1,
+   "region": "Norway",
+   "date": "2026-12-18",
+   "title": "Forsvaret's battle lab NOBLE marks 25 years and plans Arctic drone trials",
+   "summary": "NOBLE, the Armed Forces' experimentation unit, led the work that made small drones standard kit in manoeuvre battalions. It is now working on AI agents for staff work and on exercise Heimdall in February 2027, an arena for testing uncrewed and autonomous systems in Arctic conditions.",
+   "source": "Forsvaret",
+   "url": "https://www.forsvaret.no/aktuelt-og-presse/aktuelt/noble",
+   "added": "2026-12-19"
+  },
+  {
+   "pri": 1,
+   "region": "Norway",
+   "date": "2026-12-18",
+   "title": "Forsvaret will set common rules for which vehicles may enter military areas",
+   "summary": "After soldiers found Chinese-owned rental cars had stored video of them and of gate codes, Forsvaret will write common rules for vehicles on military areas. The sensors a vehicle carries will count. The defence minister rejected a full ban on Chinese cars.",
+   "source": "Forsvarets forum",
+   "url": "https://www.forsvaretsforum.no/forsvaret-heimevernet-sikkerhet/varsler-nye-regler-for-biler-pa-militaere-omrader/539522",
+   "added": "2026-12-19"
   },
   {
    "pri": 1,
@@ -141,24 +161,14 @@
    "added": "2026-12-17"
   },
   {
-   "pri": 1,
-   "region": "Norway",
-   "date": "2026-12-16",
-   "title": "Armed Forces get NOK 200 m of new medical kit",
-   "summary": "FMA has bought about NOK 200 m of new medical equipment, mostly for the Home Guard. It covers everything from vest pouches to medic bags, field treatment modules and mass casualty kits. Most of it is already delivered.",
-   "source": "Forsvarsmateriell",
-   "url": "https://www.fma.no/aktuelt-og-media/2026/forsvaret-far-nytt-sanitetsmateriell",
-   "added": "2026-12-17"
-  },
-  {
-   "pri": 1,
-   "region": "Norway",
-   "date": "2026-12-16",
-   "title": "Expired framework deals now ground some military vehicles",
-   "summary": "Forsvarets forum reports that missing framework agreements for oil, lubricants, tyres and maintenance hit the Armed Forces' workshops. The workshop at Porsangmoen ran out of oil this autumn and bought outside the agreement. When supplies run out, vehicles can be banned from use in training. A procurement expert calls it a total failure.",
+   "pri": 2,
+   "region": "Denmark",
+   "date": "2026-12-19",
+   "title": "Denmark drops tank plans and buys more drones and counter-drone systems instead",
+   "summary": "Citing lessons from Ukraine, the Danish Armed Forces will no longer buy main battle tanks. The Army and Navy will get more drones and counter-drone capacity on land, at sea and in the air.",
    "source": "Forsvarets forum",
-   "url": "https://www.forsvaretsforum.no/anskaffelser-forsvaret-forsvarets-verksteder/vitner-om-total-svikt/536509",
-   "added": "2026-12-16"
+   "url": "https://www.forsvaretsforum.no/anskaffelser-danmark-droner/velger-flere-droner-fremfor-stridsvogner/537847",
+   "added": "2026-12-19"
   },
   {
    "pri": 2,
@@ -169,6 +179,46 @@
    "source": "NordicDefenceWatch",
    "url": "https://nordicdefencewatch.com/news/policy/article19939608.ece",
    "added": "2026-12-18"
+  },
+  {
+   "pri": 2,
+   "region": "Denmark",
+   "date": "2026-12-18",
+   "title": "Denmark buys more SAMP/T air defence for about DKK 8 bn",
+   "summary": "Denmark will buy more SAMP/T long-range air defence systems and missiles from Eurosam to widen its cover against ballistic missiles. Denmark and France also aim to set up production and maintenance of French air defence missiles in Denmark.",
+   "source": "Nordic Defence Sector",
+   "url": "https://nordicdefencesector.com/en/article/denmark-buys-more-air-defence-and-begins-missile-cooperation-with-france",
+   "added": "2026-12-19"
+  },
+  {
+   "pri": 2,
+   "region": "Sweden",
+   "date": "2026-12-18",
+   "title": "FMV buys about 2,000 MPU5 mesh radios for the Navy in under three weeks",
+   "summary": "FMV signed a SEK 400 m deal for close to 2,000 MPU5 MANET radios via NATO's procurement agency NSPA. It took two to three weeks from order to contract.",
+   "source": "Nordic Defence Sector",
+   "url": "https://nordicdefencesector.com/en/article/fmv-signs-contract-for-2000-communication-systems-for-the-navy",
+   "added": "2026-12-19"
+  },
+  {
+   "pri": 2,
+   "region": "Sweden",
+   "date": "2026-12-18",
+   "title": "Brazil orders 16 more Gripen E from Saab for SEK 22.6 bn",
+   "summary": "The supplementary contract takes Brazil's Gripen order to 52 aircraft, with deliveries running to 2036.",
+   "source": "Nordic Defence Sector",
+   "url": "https://nordicdefencesector.com/en/article/saab-sells-16-additional-gripen-to-brazil",
+   "added": "2026-12-19"
+  },
+  {
+   "pri": 2,
+   "region": "Sweden",
+   "date": "2026-12-18",
+   "title": "Ovzon wins SEK 296 m in satcom orders from a European NATO customer",
+   "summary": "The orders include Ovzon's largest terminal order so far, SEK 177 m for mobile satellite terminals delivered in 2027, plus a service extension on the Ovzon 3 satellite.",
+   "source": "Nordic Defence Sector",
+   "url": "https://nordicdefencesector.com/en/article/ovzon-receives-orders-worth-sek-296-million",
+   "added": "2026-12-19"
   },
   {
    "pri": 2,
@@ -191,54 +241,14 @@
    "added": "2026-12-18"
   },
   {
-   "pri": 2,
-   "region": "Denmark",
-   "date": "2026-12-17",
-   "title": "Danish Industry Foundation gives DKK 80 m to defence supplier projects",
-   "summary": "Eleven projects share DKK 80 m. They aim to bring more companies, including small suppliers, into the defence sector and shorten the road from prototype to contract.",
-   "source": "NordicDefenceWatch",
-   "url": "https://nordicdefencewatch.com/news/financials/article19935763.ece",
-   "added": "2026-12-18"
-  },
-  {
-   "pri": 2,
-   "region": "Sweden",
-   "date": "2026-12-17",
-   "title": "Swedish institute launches a mobile drone test lab for industry",
-   "summary": "A Swedish research institute will roll out a mobile test laboratory for drones from January 2027. It is meant to help defence makers test autonomous systems faster.",
-   "source": "NordicDefenceWatch",
-   "url": "https://nordicdefencewatch.com/news/drones/article19936596.ece",
-   "added": "2026-12-18"
-  },
-  {
-   "pri": 2,
-   "region": "Finland",
-   "date": "2026-12-17",
-   "title": "Finnish intelligence warns of Russian hacking of officials' Signal accounts",
-   "summary": "Finland's security service SUPO says Russian services are trying to take over Signal accounts of government staff working on foreign and security policy. Private sector targets of interest to foreign intelligence have also been hit.",
-   "source": "Forsvarets forum",
-   "url": "https://www.forsvaretsforum.no/finland-hacking-hybride-angrep/ser-okning-i-russisk-etterretningsvirksomhet/539423",
-   "added": "2026-12-18"
-  },
-  {
-   "pri": 2,
-   "region": "Sweden",
-   "date": "2026-12-17",
-   "title": "Defensor buys majority of electronic warfare firm Novator",
-   "summary": "Swedish Defensor will take a majority stake in Novator, an electronic warfare specialist, through a directed share issue paid with cash. It is building a Nordic defence group.",
-   "source": "NordicDefenceWatch",
-   "url": "https://nordicdefencewatch.com/news/financials/article19935740.ece",
-   "added": "2026-12-18"
-  },
-  {
-   "pri": 2,
-   "region": "Denmark",
-   "date": "2026-12-16",
-   "title": "Ukrainian drone maker Skyfall to set up production in Denmark",
-   "summary": "Nordic Defence Watch reports that Ukraine's Skyfall will start making drones in Denmark. Details are behind a paywall. It adds to a run of Ukrainian drone makers moving production into NATO countries.",
-   "source": "Nordic Defence Watch",
-   "url": "https://nordicdefencewatch.com/news/drones/article19930701.ece",
-   "added": "2026-12-16"
+   "pri": 3,
+   "region": "Ukraine",
+   "date": "2026-12-19",
+   "title": "Ukrainian drones reportedly hit near Russia's Rostvertol helicopter plant",
+   "summary": "Residents of Rostov-on-Don reported explosions and smoke near the Rostvertol aviation plant during an overnight drone attack. Ukraine's military had not commented.",
+   "source": "Kyiv Independent",
+   "url": "https://kyivindependent.com/smoke-seen-near-aviation-plant-in-russias-rostov-oblast-amid-ukrainian-attack/",
+   "added": "2026-12-19"
   },
   {
    "pri": 3,
@@ -249,6 +259,36 @@
    "source": "Kyiv Independent",
    "url": "https://kyivindependent.com/explosions-heard-near-crimean-bridge-as-ukraine-reportedly-targets-key-crossing-again/",
    "added": "2026-12-18"
+  },
+  {
+   "pri": 3,
+   "region": "Ukraine",
+   "date": "2026-12-18",
+   "title": "Zelensky asks to extend the holiday ceasefires beyond 8 January",
+   "summary": "Russia has agreed to pause fighting and long-range strikes on 24–25 December, 31 December–1 January and 5–7 January. Kyiv wants the pause extended so the war does not resume. Moscow has not said yes.",
+   "source": "Kyiv Independent",
+   "url": "https://kyivindependent.com/ukraine-proposes-extending-holiday-ceasefires-with-russia-to-prevent-war-from-resuming-zelensky-says/",
+   "added": "2026-12-19"
+  },
+  {
+   "pri": 3,
+   "region": "Ukraine",
+   "date": "2026-12-18",
+   "title": "Sweden pledges SEK 715 m more military aid, mostly for Gripen ammunition",
+   "summary": "Most of the money goes to the Czech ammunition initiative to buy Gripen C/D munitions, and SEK 80 m to NATO's NSATU trust fund.",
+   "source": "Kyiv Independent",
+   "url": "https://kyivindependent.com/sweden-pledges-additional-68-million-in-military-aid-to-ukraine/",
+   "added": "2026-12-19"
+  },
+  {
+   "pri": 3,
+   "region": "Ukraine",
+   "date": "2026-12-18",
+   "title": "Putin raises the size of Russia's army for the fifth time in 2026",
+   "summary": "A decree sets authorised strength at 2,443,830 personnel, including 1,552,700 service members, as Russia keeps recruiting by contract rather than mobilisation.",
+   "source": "Kyiv Independent",
+   "url": "https://kyivindependent.com/putin-increases-size-of-russian-army-for-5th-time-in-2026/",
+   "added": "2026-12-19"
   },
   {
    "pri": 3,
@@ -281,44 +321,25 @@
    "added": "2026-12-18"
   },
   {
-   "pri": 3,
-   "region": "Ukraine",
-   "date": "2026-12-16",
-   "title": "Freyja anti-ballistic missile project to launch in 2027, Norway included",
-   "summary": "Zelensky says Ukraine and its partners will launch Freyja in 2027. It pairs a Ukrainian interceptor and launcher with European radar and guidance, as an alternative to Patriot. The coalition has 13 countries, Norway among them, and 12 companies including Fire Point, Safran, Thales and Saab. A coordination office will be set up in Denmark.",
+   "pri": 4,
+   "region": "Europe",
+   "date": "2026-12-18",
+   "title": "Drones strike three ships off Romania's Black Sea coast",
+   "summary": "Three ships were hit by drones in two incidents, one about 13 km from Sulina, causing a fire. Romania called it an irresponsible escalation of Russia's war.",
    "source": "Kyiv Independent",
-   "url": "https://kyivindependent.com/ukrainian-european-air-defense-initiative-freyja-to-launch-in-2027-zelensky-says/",
-   "added": "2026-12-17"
+   "url": "https://kyivindependent.com/drones-strike-3-ships-off-romanias-black-sea-coast/",
+   "added": "2026-12-19",
+   "breaking": true
   },
   {
-   "pri": 3,
-   "region": "Ukraine",
-   "date": "2026-12-16",
-   "title": "Daytime Russian strikes on Kharkiv kill at least four",
-   "summary": "Russian missiles and drones hit five districts of Kharkiv during the day on 16 December. At least four people were killed and 28 injured. Missiles hit an industrial area and badly damaged a factory.",
-   "source": "Kyiv Independent",
-   "url": "https://kyivindependent.com/russia-launches-daytime-missile-drone-attacks-on-kharkiv-killing-at-least-2-injuring-over-20/",
-   "added": "2026-12-17"
-  },
-  {
-   "pri": 3,
-   "region": "Ukraine",
-   "date": "2026-12-16",
-   "title": "Ukraine brings home 1,002 POWs in two days",
-   "summary": "Ukraine got 502 prisoners of war back on 16 December, the second day of the largest swap of the war, for 1,002 in total. US envoys Witkoff and Kushner were at the border. Zelensky says more phases will follow.",
-   "source": "Kyiv Independent",
-   "url": "https://kyivindependent.com/ukraine-war-latest-ukraine-returns-1002-pows-over-2-days-in-the-biggest-prisoner-exchange-of-russias-war/",
-   "added": "2026-12-17"
-  },
-  {
-   "pri": 3,
-   "region": "Ukraine",
-   "date": "2026-12-16",
-   "title": "Gunpowder plant in Russia's Perm reportedly hit",
-   "summary": "Five people were injured in an overnight attack on Perm, regional authorities said. Monitoring channels reported a fire at the Perm Gunpowder Plant, part of Russia's defence industry. Ukraine has not claimed the attack, and the damage is not verified.",
-   "source": "Kyiv Independent",
-   "url": "https://kyivindependent.com/5-injured-in-attack-on-russias-perm-gunpowder-factory-reportedly-on-fire/",
-   "added": "2026-12-16"
+   "pri": 4,
+   "region": "Europe",
+   "date": "2026-12-18",
+   "title": "EU gives EUR 100 m to a 50-member consortium for a hypersonic interceptor",
+   "summary": "The MBDA-led HYDIS2 group, with partners and SMEs from 17 countries, won EDF money to design and demonstrate a European interceptor by 2030.",
+   "source": "Defence Industry Europe",
+   "url": "https://defence-industry.eu/mbda-says-hydis2-europes-largest-counter-hypersonic-consortium-wins-e100-million-eu-grant/",
+   "added": "2026-12-19"
   },
   {
    "pri": 4,
@@ -353,6 +374,16 @@
   {
    "pri": 4,
    "region": "Europe",
+   "date": "2026-12-17",
+   "title": "EU and Ukraine sign a defence industrial partnership on counter-drone production",
+   "summary": "The MoU aims to scale up production of battle-tested systems that stop drones and missiles. The EU also paid Ukraine about EUR 3 bn in budget support the same day.",
+   "source": "Defence Industry Europe",
+   "url": "https://defence-industry.eu/eu-and-ukraine-sign-defence-industrial-partnership-to-scale-up-production-of-battle-proven-counter-drone-systems/",
+   "added": "2026-12-19"
+  },
+  {
+   "pri": 4,
+   "region": "Europe",
    "date": "2026-12-16",
    "title": "EU pays out EUR 2.1 bn in SAFE defence loans to three countries",
    "summary": "Romania, Lithuania and Latvia have received more than EUR 2.1 bn in SAFE defence loans. Romania got almost EUR 995 m, Lithuania EUR 876.5 m and Latvia EUR 232.4 m. The money funds joint buys of key capabilities.",
@@ -369,39 +400,22 @@
    "source": "Kyiv Independent",
    "url": "https://kyivindependent.com/european-leaders-agree-to-open-ukraines-final-accession-clusters-by-end-of-year-eu-council-says/",
    "added": "2026-12-17"
-  },
-  {
-   "pri": 4,
-   "region": "Europe",
-   "date": "2026-12-16",
-   "title": "Diehl's RAAVEN strike drone flies 550 km in tests",
-   "summary": "Diehl Defence says its RAAVEN strike effector flew more than 550 km in November tests in gusts of up to 160 km/h. It went from concept to first flight in nine months and is meant to fly in swarms. Pilot production is planned for 2027.",
-   "source": "Defence Industry Europe",
-   "url": "https://defence-industry.eu/diehl-defence-says-raaven-swarm-effector-flew-over-550-km-in-160-km-h-gusts-pilot-production-due-in-2027/",
-   "added": "2026-12-17"
-  },
-  {
-   "pri": 4,
-   "region": "Europe",
-   "date": "2026-12-16",
-   "title": "Rheinmetall wins Skyranger 35 order from an unnamed customer",
-   "summary": "Rheinmetall has an order worth a high double-digit million euro sum for Skyranger 35 air defence systems from an unnamed international customer. Deliveries start at the end of 2027. Six European countries already buy the Skyranger.",
-   "source": "Defence Industry Europe",
-   "url": "https://defence-industry.eu/rheinmetall-says-international-customer-orders-skyranger-35-air-defence-systems-deliveries-from-late-2027/",
-   "added": "2026-12-17"
-  },
-  {
-   "pri": 4,
-   "region": "Europe",
-   "date": "2026-12-16",
-   "title": "EU adopts a EUR 1 bn European Defence Fund work programme for 2027",
-   "summary": "The Commission adopted the 2027 EDF work programme, with EUR 723.4 m for capability development and EUR 299.8 m for research across 29 areas. EUR 55 m goes to a prototype naval mine countermeasures system using autonomous vessels. Radio technology for Arctic conditions is also included.",
-   "source": "Nordic Defence Sector",
-   "url": "https://nordicdefencesector.com/en/article/over-one-billion-euros-for-the-eu-defence-fund-in-2027",
-   "added": "2026-12-18"
   }
  ],
  "press": [
+  {
+   "id": "fors-noble-25-years",
+   "org": "Forsvaret",
+   "date": "2026-12-18",
+   "type": "Aktuelt",
+   "titleNo": "25 år med innovasjon: Forsvarets egen «Petter Smart»-avdeling",
+   "title": "25 years of innovation: the Armed Forces' own battle lab",
+   "summary": "NOBLE (Norwegian Battle Lab & Experimentation) marked 25 years on 17 December. It led the development of small drones (MUAS) that are now standard in the manoeuvre battalions and built digital tools for coordinating air support. At exercise PAx-SIX in Hawaii in November it delivered an AI tool that translated and processed technical logs on closed networks. It now works on AI agents for staff work and on exercise Heimdall in February 2027, an arena for testing uncrewed and autonomous systems in Arctic conditions. Leaders say the Armed Forces must test, learn and adopt solutions much faster, in close cooperation with research, industry and allies.",
+   "startup": "NOBLE is the Armed Forces' door for trying new tech with real users. Inference: drone, autonomy and AI startups should ask to join Heimdall or other NOBLE trials to get operational feedback early.",
+   "tldr": "Forsvaret's battle lab wants industry; aim for the Heimdall autonomy trials in February.",
+   "url": "https://www.forsvaret.no/aktuelt-og-presse/aktuelt/noble",
+   "added": "2026-12-19"
+  },
   {
    "id": "fd-production-capacity-grants",
    "org": "FD",
@@ -544,19 +558,6 @@
    "tldr": "Forsvaret will buy and borrow more tech skills from civilian companies.",
    "url": "https://www.regjeringen.no/no/aktuelt/ny-strategi-for-teknologikompetanse-i-forsvarssektoren/id3196062/",
    "added": "2026-12-09"
-  },
-  {
-   "id": "fma-standard-vessels-financial",
-   "org": "FMA",
-   "date": "2026-12-07",
-   "type": "Nyhet",
-   "titleNo": "Standardiserte fartøy og FMAs krav til økonomisk kapasitet",
-   "title": "Standardised vessels and FMA's financial capacity requirements",
-   "summary": "FMA explains how it has tried to let as many Norwegian shipbuilders as possible compete for the standardised ocean-going vessels. The buy is split into two contracts: up to 14 navy vessels and up to 10 coast guard vessels. Equity, turnover and liquidity requirements are set lower than FMA normally deems necessary, and the ministry approved the deviation. Suppliers can rely on other companies or form consortia, and ownership will transfer gradually to FMA during construction under a contract based on SHIP25. The qualification phase is under way; contract terms come in the competition phase.",
-   "startup": "Big FMA programmes are being shaped to let consortia and smaller players in. Inference: subsystem and tech suppliers should team with the yards that prequalify now.",
-   "tldr": "FMA is easing financial hurdles so more Norwegian yards can bid.",
-   "url": "https://www.fma.no/aktuelt-og-media/2026/standardiserte-fartoy-og-fmas-krav-til-okonomisk-kapasitet",
-   "added": "2026-12-08"
   }
  ],
  "toolkit": [
@@ -1471,6 +1472,18 @@
    "tldr": "Software and integration firms can qualify to bid on defence-sector ICT consulting jobs.",
    "url": "https://www.doffin.no/notices/2025-111102",
    "added": "2026-12-16"
+  },
+  {
+   "id": "nsm-cyber-preparedness-council",
+   "title": "Project management and consulting for a national cyber preparedness council",
+   "buyer": "Nasjonal sikkerhetsmyndighet (NSM)",
+   "value": "NOK 4 m",
+   "published": "2026-12-18",
+   "deadline": "2027-01-14",
+   "kind": "Competition",
+   "tldr": "Cyber firms with incident-response and public-sector project skills can help NSM build an industry cyber reserve.",
+   "url": "https://www.doffin.no/notices/2026-119610",
+   "added": "2026-12-19"
   }
  ],
  "rounds": [
