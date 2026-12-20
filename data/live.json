@@ -1,10 +1,10 @@
 {
- "updatedAt": "2026-12-19T09:20:51+01:00",
+ "updatedAt": "2026-12-20T08:25:21+01:00",
  "situation": [
   {
    "region": "Norway",
    "level": "elevated",
-   "text": "A new state grant scheme for defence production capacity opens on 1 January, and Norwegian firms Ritek and CHSnor won CV90 production work. Forsvaret will set common rules for vehicles on military areas after rental cars recorded soldiers and gate codes. Its battle lab NOBLE is preparing Arctic trials of uncrewed systems in February.",
+   "text": "A new state grant scheme for defence production capacity opens on 1 January, and Norwegian firms Ritek and CHSnor won CV90 production work. Forsvarets forum reports that expired framework agreements have left units short of basics and led to bans on using some vehicles. Forsvaret will also set common rules for vehicles on military areas after rental cars recorded soldiers and gate codes.",
    "sources": [
     {
      "label": "Forsvarsdepartementet",
@@ -12,38 +12,42 @@
     },
     {
      "label": "Forsvarets forum",
-     "url": "https://www.forsvaretsforum.no/forsvaret-heimevernet-sikkerhet/varsler-nye-regler-for-biler-pa-militaere-omrader/539522"
+     "url": "https://www.forsvaretsforum.no/anskaffelser-forsvaret-forsvarets-verksteder/vitner-om-total-svikt/536509"
     },
     {
-     "label": "Forsvaret",
-     "url": "https://www.forsvaret.no/aktuelt-og-presse/aktuelt/noble"
+     "label": "Forsvarets forum",
+     "url": "https://www.forsvaretsforum.no/forsvaret-heimevernet-sikkerhet/varsler-nye-regler-for-biler-pa-militaere-omrader/539522"
     }
    ]
   },
   {
    "region": "The Nordics",
    "level": "elevated",
-   "text": "Denmark drops its plan to buy tanks and will buy more drones and counter-drone systems instead, and adds about DKK 8 bn of SAMP/T air defence. Sweden bought about 2,000 mesh radios through NSPA in under three weeks and pledged SEK 715 m more for Ukraine. Finnish intelligence warns of Russian attempts to hijack officials' Signal accounts.",
+   "text": "Denmark drops its plan to buy tanks and will buy more drones and counter-drone systems instead, plus about DKK 8 bn of SAMP/T air defence. Finland chose Israeli ATMOS guns for coastal artillery, saying no European offer met the requirements. Its defence ministry asks the next government for long-term funding and 2,000 more staff.",
    "sources": [
     {
      "label": "Forsvarets forum",
      "url": "https://www.forsvaretsforum.no/anskaffelser-danmark-droner/velger-flere-droner-fremfor-stridsvogner/537847"
     },
     {
-     "label": "Nordic Defence Sector",
-     "url": "https://nordicdefencesector.com/en/article/denmark-buys-more-air-defence-and-begins-missile-cooperation-with-france"
+     "label": "Defence Industry Europe",
+     "url": "https://defence-industry.eu/finlands-defence-ministry-says-israeli-atmos-was-only-system-to-meet-navys-coastal-artillery-needs/"
     },
     {
-     "label": "Nordic Defence Sector",
-     "url": "https://nordicdefencesector.com/en/article/fmv-signs-contract-for-2000-communication-systems-for-the-navy"
+     "label": "Defence Industry Europe",
+     "url": "https://defence-industry.eu/finlands-defence-ministry-urges-domestic-arms-buying-2000-more-staff-in-first-policy-outlook/"
     }
    ]
   },
   {
    "region": "Ukraine",
    "level": "war",
-   "text": "Fighting continues, with Ukrainian drone strikes on Russian military industry, most recently near the Rostvertol helicopter plant on 19 December. Russia has agreed to short holiday pauses from 24 December to 7 January, and Kyiv is asking to extend them. Putin raised the army's authorised size again on 18 December.",
+   "text": "Fighting continues, with Ukrainian drone strikes on Russian industry, including near the Rostvertol helicopter plant, and on the Crimean Bridge. Ukraine's drone forces chief says a six-month campaign has cut traffic on the land bridge to Crimea by 89%. Russia has agreed to short holiday pauses from 24 December to 7 January, and Kyiv wants them extended.",
    "sources": [
+    {
+     "label": "Kyiv Independent",
+     "url": "https://kyivindependent.com/exclusive-drone-chief-magyar-unveils-operation-griffins-claws-kyivs-master-plan-to-cut-off-crimea/"
+    },
     {
      "label": "Kyiv Independent",
      "url": "https://kyivindependent.com/smoke-seen-near-aviation-plant-in-russias-rostov-oblast-amid-ukrainian-attack/"
@@ -51,29 +55,25 @@
     {
      "label": "Kyiv Independent",
      "url": "https://kyivindependent.com/ukraine-proposes-extending-holiday-ceasefires-with-russia-to-prevent-war-from-resuming-zelensky-says/"
-    },
-    {
-     "label": "Kyiv Independent",
-     "url": "https://kyivindependent.com/putin-increases-size-of-russian-army-for-5th-time-in-2026/"
     }
    ]
   },
   {
    "region": "Europe",
    "level": "elevated",
-   "text": "Drones struck three ships off Romania's Black Sea coast on 18 December, and Romania blamed Russia's war. The EU and Ukraine signed a defence industrial partnership to scale up counter-drone production, and the EU gave EUR 100 m to a European hypersonic interceptor project. The EU's 22nd sanctions package now also bans glycerin exports to Russia.",
+   "text": "Romanian F-16s shot down a drone over the Black Sea on 19 December, a day after Russian drones hit three ships off Romania's coast. US intelligence reportedly blames Russia's GRU for the deadly blasts at a Serbian explosives plant, and a fire hit a Safran plant in France. Germany is buying 50% of KNDS ahead of a possible listing.",
    "sources": [
     {
      "label": "Kyiv Independent",
-     "url": "https://kyivindependent.com/drones-strike-3-ships-off-romanias-black-sea-coast/"
+     "url": "https://kyivindependent.com/romanian-f-16-pilots-shoot-down-drone-over-black-sea/"
+    },
+    {
+     "label": "Kyiv Independent",
+     "url": "https://kyivindependent.com/us-intelligence-believes-russian-spies-behind-massive-blasts-at-serbian-defense-plant-sources-tell-nyt/"
     },
     {
      "label": "Defence Industry Europe",
-     "url": "https://defence-industry.eu/eu-and-ukraine-sign-defence-industrial-partnership-to-scale-up-production-of-battle-proven-counter-drone-systems/"
-    },
-    {
-     "label": "Defence Industry Europe",
-     "url": "https://defence-industry.eu/mbda-says-hydis2-europes-largest-counter-hypersonic-consortium-wins-e100-million-eu-grant/"
+     "url": "https://defence-industry.eu/germany-takes-50-stake-in-land-defence-group-knds-becoming-equal-owner-with-france-ahead-of-possible-ipo/"
     }
    ]
   }
@@ -117,8 +117,7 @@
    "summary": "A new grant scheme for more production capacity in Norwegian defence industry starts on 1 January 2027. FMA will run it. Grants start at NOK 30 m per project, cover up to 50% of costs and suit projects of up to three years. In 2027 NOK 515 m is set aside for rocket motors, military explosives and the new scheme. Grants can also fund Norway's share of EU EDIP projects.",
    "source": "Forsvarsdepartementet",
    "url": "https://www.regjeringen.no/no/aktuelt/ny-tilskuddsordning-for-okt-produksjonskapasitet-i-norsk-forsvarsindustri/id3197643/",
-   "added": "2026-12-17",
-   "breaking": true
+   "added": "2026-12-17"
   },
   {
    "pri": 1,
@@ -253,6 +252,16 @@
   {
    "pri": 3,
    "region": "Ukraine",
+   "date": "2026-12-19",
+   "title": "Drone chief names Operation Griffin's Claws, the campaign to cut off Crimea",
+   "summary": "Robert Brovdi, commander of Ukraine's Unmanned Systems Forces, says the campaign has run for six months with the aim to demilitarise Crimea. Traffic on the land bridge to the peninsula has fallen by 89%, and his forces have disabled hundreds of Russian tankers and cargo ships in the Azov and Black Seas.",
+   "source": "Kyiv Independent",
+   "url": "https://kyivindependent.com/exclusive-drone-chief-magyar-unveils-operation-griffins-claws-kyivs-master-plan-to-cut-off-crimea/",
+   "added": "2026-12-20"
+  },
+  {
+   "pri": 3,
+   "region": "Ukraine",
    "date": "2026-12-18",
    "title": "Ukraine strikes the Crimean Bridge again",
    "summary": "Ukrainian forces targeted the Crimean Bridge overnight on 18 December, weeks after a strike collapsed a section. The occupation head confirmed a hit and traffic was suspended.",
@@ -311,14 +320,45 @@
    "added": "2026-12-18"
   },
   {
-   "pri": 3,
-   "region": "Ukraine",
-   "date": "2026-12-17",
-   "title": "Russia overspends its 2026 military budget by 54%",
-   "summary": "Reuters calculates from Russian defence ministry figures that Moscow spent about USD 223 bn on the military in 2026, against USD 145 bn budgeted. That is about 8% of GDP.",
+   "pri": 4,
+   "region": "Europe",
+   "date": "2026-12-19",
+   "title": "Romanian F-16s shoot down a drone over the Black Sea",
+   "summary": "Romanian F-16s shot down a drone that entered Romanian airspace over the Black Sea on 19 December. President Nicusor Dan said the drones that hit three commercial ships the day before were Russian drones sent from Crimea.",
    "source": "Kyiv Independent",
-   "url": "https://kyivindependent.com/russia-overspends-on-military-by-54-in-2026-reuters-reports/",
-   "added": "2026-12-18"
+   "url": "https://kyivindependent.com/romanian-f-16-pilots-shoot-down-drone-over-black-sea/",
+   "added": "2026-12-20",
+   "breaking": true
+  },
+  {
+   "pri": 4,
+   "region": "Europe",
+   "date": "2026-12-19",
+   "title": "US intelligence blames Russia's GRU for the Serbian explosives plant blasts",
+   "summary": "The New York Times reports that US officials believe the GRU caused the 12 December explosions at Serbia's Prva Iskra plant, which killed at least 14 people. Serbia has not named a cause. A separate fire hit a Safran aircraft parts plant in Molsheim, France, on 19 December; its cause is under investigation.",
+   "source": "Kyiv Independent",
+   "url": "https://kyivindependent.com/us-intelligence-believes-russian-spies-behind-massive-blasts-at-serbian-defense-plant-sources-tell-nyt/",
+   "added": "2026-12-20"
+  },
+  {
+   "pri": 4,
+   "region": "Europe",
+   "date": "2026-12-19",
+   "title": "Germany buys 50% of KNDS, clearing the way for a possible IPO",
+   "summary": "Germany will buy Wegmann's 50% stake in the Franco-German land systems group through KfW, becoming an equal owner with France. The price was not disclosed. Both governments say they prefer a stock market listing, subject to market conditions.",
+   "source": "Defence Industry Europe",
+   "url": "https://defence-industry.eu/germany-takes-50-stake-in-land-defence-group-knds-becoming-equal-owner-with-france-ahead-of-possible-ipo/",
+   "added": "2026-12-20"
+  },
+  {
+   "pri": 4,
+   "region": "Europe",
+   "date": "2026-12-19",
+   "title": "Belarusian smuggling balloon hits a parked airliner at Kaunas airport",
+   "summary": "A balloon carrying cigarettes struck a parked Ryanair plane at Kaunas, 107 km from the Belarus border, without causing damage. Lithuania calls the balloons a hybrid attack. Vilnius airport can track balloons but Kaunas cannot, mainly because of cost.",
+   "source": "Kyiv Independent",
+   "url": "https://kyivindependent.com/belarus-smuggler-balloon-hits-ryanair-plane-in-lithuania-airport/",
+   "added": "2026-12-20"
   },
   {
    "pri": 4,
@@ -360,46 +400,6 @@
    "source": "Defence Industry Europe",
    "url": "https://defence-industry.eu/airbus-wins-bundeswehr-contract-for-two-infrared-satellites-to-detect-ballistic-missiles-from-space/",
    "added": "2026-12-18"
-  },
-  {
-   "pri": 4,
-   "region": "Europe",
-   "date": "2026-12-17",
-   "title": "Germany orders more mobile Patriot units and EUR 1 bn of shells",
-   "summary": "Raytheon won a USD 1.9 bn contract for truck-mounted Patriot fire units for Germany, designed with lessons from Ukraine. Rheinmetall separately got a 155 mm ammunition order worth more than EUR 1 bn, for delivery by 2029.",
-   "source": "Defence Industry Europe",
-   "url": "https://defence-industry.eu/raytheon-wins-1-9-billion-deal-for-more-mobile-truck-mounted-patriot-air-defense-units-for-germany/",
-   "added": "2026-12-18"
-  },
-  {
-   "pri": 4,
-   "region": "Europe",
-   "date": "2026-12-17",
-   "title": "EU and Ukraine sign a defence industrial partnership on counter-drone production",
-   "summary": "The MoU aims to scale up production of battle-tested systems that stop drones and missiles. The EU also paid Ukraine about EUR 3 bn in budget support the same day.",
-   "source": "Defence Industry Europe",
-   "url": "https://defence-industry.eu/eu-and-ukraine-sign-defence-industrial-partnership-to-scale-up-production-of-battle-proven-counter-drone-systems/",
-   "added": "2026-12-19"
-  },
-  {
-   "pri": 4,
-   "region": "Europe",
-   "date": "2026-12-16",
-   "title": "EU pays out EUR 2.1 bn in SAFE defence loans to three countries",
-   "summary": "Romania, Lithuania and Latvia have received more than EUR 2.1 bn in SAFE defence loans. Romania got almost EUR 995 m, Lithuania EUR 876.5 m and Latvia EUR 232.4 m. The money funds joint buys of key capabilities.",
-   "source": "Defence Industry Europe",
-   "url": "https://defence-industry.eu/eu-releases-over-e2-1-billion-in-safe-defence-loans-to-latvia-lithuania-and-romania/",
-   "added": "2026-12-17"
-  },
-  {
-   "pri": 4,
-   "region": "Europe",
-   "date": "2026-12-16",
-   "title": "EU leaders back opening Ukraine's last accession clusters this year",
-   "summary": "European leaders meeting in Brussels on 16 December supported opening the final two accession clusters for Ukraine and Moldova by the end of 2026. Hungary and Slovakia are the last holdouts. Zelensky attended.",
-   "source": "Kyiv Independent",
-   "url": "https://kyivindependent.com/european-leaders-agree-to-open-ukraines-final-accession-clusters-by-end-of-year-eu-council-says/",
-   "added": "2026-12-17"
   }
  ],
  "press": [
@@ -454,6 +454,19 @@
    "tldr": "Proven, Nordic-bought drones get ordered in weeks; get Ukraine-tested first.",
    "url": "https://www.forsvaret.no/aktuelt-og-presse/aktuelt/nordisk-samarbeid-sikrer-rask-levering-droner",
    "added": "2026-12-17"
+  },
+  {
+   "id": "fma-medical-kit",
+   "org": "FMA",
+   "date": "2026-12-16",
+   "type": "Aktuelt",
+   "titleNo": "Forsvaret får nytt sanitetsmateriell",
+   "title": "The Armed Forces get new medical equipment",
+   "summary": "FMA has bought new field medical equipment for about NOK 200 m together with the Armed Forces' medical community. It replaces worn and outdated kit and fills gaps, with a special boost for the Home Guard across the country. The kit ranges from soldiers' vest pouches to medic bags, rescue gear, sleds and stretchers, modules for prolonged field care and mobile aid stations, and kits for mass-casualty events. Most of it is already delivered and being rolled out. FMA chose equipment soldiers already know and can use.",
+   "startup": "Inference: this buy favoured proven, familiar kit, so new medtech will struggle to enter through large re-equipment orders. Field-care and casualty-tracking startups should aim at trials and training use first.",
+   "tldr": "NOK 200 m of familiar medical kit; newcomers should start with trials.",
+   "url": "https://www.fma.no/aktuelt-og-media/2026/forsvaret-far-nytt-sanitetsmateriell",
+   "added": "2026-12-20"
   },
   {
    "id": "fma-kewatec-training-vessels",
@@ -544,19 +557,6 @@
    "startup": "Andøya is becoming a national test range for space launch and missiles. Inference: space, sensor and missile-test startups should follow the concept study and plan for test campaigns there.",
    "tldr": "Andøya is being built out as a national space and missile test site.",
    "url": "https://www.regjeringen.no/no/aktuelt/planarbeidet-for-andoya-spaceport-gjennomfores-som-statlig-reguleringsplan/id3196228/",
-   "added": "2026-12-09"
-  },
-  {
-   "id": "fd-tech-competence-strategy",
-   "org": "FD",
-   "date": "2026-12-08",
-   "type": "Nyhet",
-   "titleNo": "Ny strategi for teknologikompetanse i forsvarssektoren",
-   "title": "New strategy for technology skills in the defence sector",
-   "summary": "The defence and education ministries have launched a strategy for special skills needs in the defence sector, with 18 measures. The goal is for the Armed Forces to get the most capability out of new technology. The measures cover building skills, buying them outside the defence sector, borrowing or sharing them across sectors, and bridging today's skills to future needs. Civilian universities and industry are expected to play a bigger role.",
-   "startup": "The ministry openly says it must buy and borrow tech skills from civilian companies. Inference: startups can offer people and know-how, not only products, through partnerships with Forsvaret.",
-   "tldr": "Forsvaret will buy and borrow more tech skills from civilian companies.",
-   "url": "https://www.regjeringen.no/no/aktuelt/ny-strategi-for-teknologikompetanse-i-forsvarssektoren/id3196062/",
    "added": "2026-12-09"
   }
  ],
