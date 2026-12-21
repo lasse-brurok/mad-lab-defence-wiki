@@ -1,67 +1,67 @@
 {
- "updatedAt": "2026-12-20T08:25:21+01:00",
+ "updatedAt": "2026-12-21T08:18:32+01:00",
  "situation": [
   {
    "region": "Norway",
    "level": "elevated",
-   "text": "A new state grant scheme for defence production capacity opens on 1 January, and Norwegian firms Ritek and CHSnor won CV90 production work. Forsvarets forum reports that expired framework agreements have left units short of basics and led to bans on using some vehicles. Forsvaret will also set common rules for vehicles on military areas after rental cars recorded soldiers and gate codes.",
+   "text": "Forsvaret is checking sensor data after a Russian FSB Border Guard helicopter may have crossed into Norwegian airspace in Finnmark on 19 December. BAE Systems says Norwegian suppliers will get more work supporting the new CV90 fleet, after Ritek and CHSnor won production work. A new state grant scheme for defence production capacity opens on 1 January.",
    "sources": [
+    {
+     "label": "The Barents Observer",
+     "url": "https://www.thebarentsobserver.com/security/norway-investigates-suspected-airspace-violation/464118"
+    },
+    {
+     "label": "NordicDefenceWatch",
+     "url": "https://nordicdefencewatch.com/news/production/article19942534.ece"
+    },
     {
      "label": "Forsvarsdepartementet",
      "url": "https://www.regjeringen.no/no/aktuelt/ny-tilskuddsordning-for-okt-produksjonskapasitet-i-norsk-forsvarsindustri/id3197643/"
-    },
-    {
-     "label": "Forsvarets forum",
-     "url": "https://www.forsvaretsforum.no/anskaffelser-forsvaret-forsvarets-verksteder/vitner-om-total-svikt/536509"
-    },
-    {
-     "label": "Forsvarets forum",
-     "url": "https://www.forsvaretsforum.no/forsvaret-heimevernet-sikkerhet/varsler-nye-regler-for-biler-pa-militaere-omrader/539522"
     }
    ]
   },
   {
    "region": "The Nordics",
    "level": "elevated",
-   "text": "Denmark drops its plan to buy tanks and will buy more drones and counter-drone systems instead, plus about DKK 8 bn of SAMP/T air defence. Finland chose Israeli ATMOS guns for coastal artillery, saying no European offer met the requirements. Its defence ministry asks the next government for long-term funding and 2,000 more staff.",
+   "text": "Denmark drops its tank plan in favour of drones and counter-drone systems, and its procurement agency is now seeking Danish drone makers as strategic partners, with a tender possibly in February. Denmark is also buying more SAMP/T air defence, and MBDA will build Aster 30 missiles there. Finland chose Israeli ATMOS guns for coastal artillery.",
    "sources": [
     {
      "label": "Forsvarets forum",
      "url": "https://www.forsvaretsforum.no/anskaffelser-danmark-droner/velger-flere-droner-fremfor-stridsvogner/537847"
     },
     {
-     "label": "Defence Industry Europe",
-     "url": "https://defence-industry.eu/finlands-defence-ministry-says-israeli-atmos-was-only-system-to-meet-navys-coastal-artillery-needs/"
+     "label": "NordicDefenceWatch",
+     "url": "https://nordicdefencewatch.com/news/drones/article19939945.ece"
     },
     {
-     "label": "Defence Industry Europe",
-     "url": "https://defence-industry.eu/finlands-defence-ministry-urges-domestic-arms-buying-2000-more-staff-in-first-policy-outlook/"
+     "label": "NordicDefenceWatch",
+     "url": "https://nordicdefencewatch.com/news/policy/article19939608.ece"
     }
    ]
   },
   {
    "region": "Ukraine",
    "level": "war",
-   "text": "Fighting continues, with Ukrainian drone strikes on Russian industry, including near the Rostvertol helicopter plant, and on the Crimean Bridge. Ukraine's drone forces chief says a six-month campaign has cut traffic on the land bridge to Crimea by 89%. Russia has agreed to short holiday pauses from 24 December to 7 January, and Kyiv wants them extended.",
+   "text": "Ukraine says it destroyed the rail section of the Crimean Bridge on 20 December, using FP-5 Flamingo missiles among other weapons, and traffic is suspended. Drone strikes continued on southern Russia, while Russian strikes hit Zaporizhzhia and energy sites. Germany delivered another IRIS-T system, but the US Senate failed to pass the defence bill, stalling US aid ahead of the planned 24 December to 7 January holiday pauses.",
    "sources": [
     {
      "label": "Kyiv Independent",
-     "url": "https://kyivindependent.com/exclusive-drone-chief-magyar-unveils-operation-griffins-claws-kyivs-master-plan-to-cut-off-crimea/"
+     "url": "https://kyivindependent.com/explosions-reported-near-crimean-bridge-amid-suspected-renewed-attack/"
     },
     {
      "label": "Kyiv Independent",
-     "url": "https://kyivindependent.com/smoke-seen-near-aviation-plant-in-russias-rostov-oblast-amid-ukrainian-attack/"
+     "url": "https://kyivindependent.com/additional-german-iris-t-air-defense-system-arrive-in-ukraine-zelensky-says/"
     },
     {
      "label": "Kyiv Independent",
-     "url": "https://kyivindependent.com/ukraine-proposes-extending-holiday-ceasefires-with-russia-to-prevent-war-from-resuming-zelensky-says/"
+     "url": "https://kyivindependent.com/u-s-senate-fails-to-pass-national-defense-bill-stalling-ukraine-funding/"
     }
    ]
   },
   {
    "region": "Europe",
    "level": "elevated",
-   "text": "Romanian F-16s shot down a drone over the Black Sea on 19 December, a day after Russian drones hit three ships off Romania's coast. US intelligence reportedly blames Russia's GRU for the deadly blasts at a Serbian explosives plant, and a fire hit a Safran plant in France. Germany is buying 50% of KNDS ahead of a possible listing.",
+   "text": "Romanian F-16s shot down a drone over the Black Sea on 19 December, a day after Russian drones hit three ships off Romania's coast. US intelligence reportedly blames Russia's GRU for the deadly blasts at a Serbian explosives plant, and a fire hit a Safran plant in France. Industry keeps localising: Germany is buying 50% of KNDS and Babcock will build Patria 6x6 vehicles in the UK.",
    "sources": [
     {
      "label": "Kyiv Independent",
@@ -73,12 +73,22 @@
     },
     {
      "label": "Defence Industry Europe",
-     "url": "https://defence-industry.eu/germany-takes-50-stake-in-land-defence-group-knds-becoming-equal-owner-with-france-ahead-of-possible-ipo/"
+     "url": "https://defence-industry.eu/britains-babcock-says-it-plans-to-build-patria-6x6-armoured-vehicles-at-devonport-royal-dockyard/"
     }
    ]
   }
  ],
  "news": [
+  {
+   "pri": 1,
+   "region": "Norway",
+   "date": "2026-12-19",
+   "title": "Forsvaret checks a suspected Russian helicopter airspace violation in Finnmark",
+   "summary": "An FSB Border Guard helicopter operated close to the Norwegian border on 19 December, and a member of the public reported that it may have crossed into Norwegian airspace. Joint Headquarters is checking the report against data from its border sensors and will raise it with Russia if confirmed.",
+   "source": "The Barents Observer",
+   "url": "https://www.thebarentsobserver.com/security/norway-investigates-suspected-airspace-violation/464118",
+   "added": "2026-12-21"
+  },
   {
    "pri": 1,
    "region": "Norway",
@@ -112,6 +122,17 @@
   {
    "pri": 1,
    "region": "Norway",
+   "date": "2026-12-18",
+   "title": "BAE Systems wants Norwegian suppliers for CV90 fleet support",
+   "summary": "BAE Systems Hägglunds has started work on a support solution for the more than 400 new CV90s ordered by five countries. It says more suppliers in the buying countries, including Norway, will get contracts.",
+   "source": "NordicDefenceWatch",
+   "url": "https://nordicdefencewatch.com/news/production/article19942534.ece",
+   "added": "2026-12-21",
+   "approx": true
+  },
+  {
+   "pri": 1,
+   "region": "Norway",
    "date": "2026-12-17",
    "title": "New state grants for defence firms that expand production",
    "summary": "A new grant scheme for more production capacity in Norwegian defence industry starts on 1 January 2027. FMA will run it. Grants start at NOK 30 m per project, cover up to 50% of costs and suit projects of up to three years. In 2027 NOK 515 m is set aside for rocket motors, military explosives and the new scheme. Grants can also fund Norway's share of EU EDIP projects.",
@@ -138,26 +159,6 @@
    "source": "Forsvarets forum",
    "url": "https://www.forsvaretsforum.no/cv90-materiell-norge/har-inngatt-kontrakt-for-cv90-produksjon/539407",
    "added": "2026-12-18"
-  },
-  {
-   "pri": 1,
-   "region": "Norway",
-   "date": "2026-12-16",
-   "title": "FMA signs NOK 2.4 bn JSM missile deal for Denmark",
-   "summary": "FMA has signed a contract with Kongsberg for Joint Strike Missiles on Denmark's behalf, worth about NOK 2.4 bn. Denmark is the seventh nation to buy JSM and the second, after Germany, to buy it through FMA. FMA says it can now help more allies buy the missile.",
-   "source": "Forsvarsmateriell",
-   "url": "https://www.fma.no/aktuelt-og-media/2026/forsvarsmateriell-kjoper-jsm-missiler-for-danmark",
-   "added": "2026-12-17"
-  },
-  {
-   "pri": 1,
-   "region": "Norway",
-   "date": "2026-12-16",
-   "title": "Army gets 24 Danish recon drones 82 days after the order",
-   "summary": "The Army has taken delivery of 24 RQ-35 Heidrun reconnaissance drones from Danish Sky-Watch. The order was given on 18 September and the drones arrived at Rena on 9 December, through joint buying with Denmark and Sweden in NORDEFCO. The minister says a new national drone programme starts in 2027.",
-   "source": "Forsvaret",
-   "url": "https://www.forsvaret.no/aktuelt-og-presse/aktuelt/nordisk-samarbeid-sikrer-rask-levering-droner",
-   "added": "2026-12-17"
   },
   {
    "pri": 2,
@@ -222,12 +223,13 @@
   {
    "pri": 2,
    "region": "Denmark",
-   "date": "2026-12-17",
-   "title": "Denmark plans DKK 4.9 bn Ukraine package focused on air defence",
-   "summary": "Denmark's government has consulted parliament on a new military aid package for Ukraine worth about DKK 4.9 bn. It aims to help Ukraine shoot down Russian jet-powered drones. It also includes Ukrainian-made drones, surveillance and satellite communications kit, and training facilities in Ukraine.",
-   "source": "Nordic Defence Sector",
-   "url": "https://nordicdefencesector.com/en/article/denmark-strengthens-ukraines-air-defence",
-   "added": "2026-12-17"
+   "date": "2026-12-18",
+   "title": "Denmark seeks Danish makers of ISR and attack drones as strategic partners",
+   "summary": "Denmark's defence procurement agency is looking for strategic partners, at first Danish companies, to build up domestic drone production for surveillance and attack drones. A formal tender could follow in February.",
+   "source": "NordicDefenceWatch",
+   "url": "https://nordicdefencewatch.com/news/drones/article19939945.ece",
+   "added": "2026-12-21",
+   "approx": true
   },
   {
    "pri": 2,
@@ -238,6 +240,47 @@
    "source": "NordicDefenceWatch",
    "url": "https://nordicdefencewatch.com/news/policy/article19936164.ece",
    "added": "2026-12-18"
+  },
+  {
+   "pri": 3,
+   "region": "Ukraine",
+   "date": "2026-12-21",
+   "title": "Drone attacks hit southern Russia, including an industrial zone in Stavropol",
+   "summary": "Drones targeted an industrial zone in Nevinnomyssk in Stavropol Krai overnight on 21 December, with attacks also reported in North Ossetia and Krasnodar Krai. Russia's defence ministry claimed 164 Ukrainian drones were shot down.",
+   "source": "Kyiv Independent",
+   "url": "https://kyivindependent.com/drone-attacks-reported-across-southern-russia-krasnodar-advises-children-to-stay-home-from-school/",
+   "added": "2026-12-21"
+  },
+  {
+   "pri": 3,
+   "region": "Ukraine",
+   "date": "2026-12-20",
+   "title": "Ukraine says it destroyed the Crimean Bridge rail line",
+   "summary": "Ukraine's General Staff says it hit the railway section of the Crimean Bridge more than 20 times overnight on 20 December, including with FP-5 Flamingo missiles aimed at the arch. Traffic is suspended. The road section was destroyed just over a month ago.",
+   "source": "Kyiv Independent",
+   "url": "https://kyivindependent.com/explosions-reported-near-crimean-bridge-amid-suspected-renewed-attack/",
+   "added": "2026-12-21",
+   "breaking": true
+  },
+  {
+   "pri": 3,
+   "region": "Ukraine",
+   "date": "2026-12-20",
+   "title": "Germany delivers another IRIS-T air defence system to Ukraine",
+   "summary": "Zelensky announced the delivery on 20 December. Ukraine still faces a severe shortage of air defence as Russia keeps striking energy infrastructure.",
+   "source": "Kyiv Independent",
+   "url": "https://kyivindependent.com/additional-german-iris-t-air-defense-system-arrive-in-ukraine-zelensky-says/",
+   "added": "2026-12-21"
+  },
+  {
+   "pri": 3,
+   "region": "Ukraine",
+   "date": "2026-12-20",
+   "title": "US Senate fails to pass the defence bill, stalling Ukraine aid",
+   "summary": "The USD 1.15 trn National Defense Authorization Act got 56 votes, short of the 60 needed. It is the first time in 65 years the annual bill has failed, and it holds up a major military aid package for Ukraine.",
+   "source": "Kyiv Independent",
+   "url": "https://kyivindependent.com/u-s-senate-fails-to-pass-national-defense-bill-stalling-ukraine-funding/",
+   "added": "2026-12-21"
   },
   {
    "pri": 3,
@@ -263,16 +306,6 @@
    "pri": 3,
    "region": "Ukraine",
    "date": "2026-12-18",
-   "title": "Ukraine strikes the Crimean Bridge again",
-   "summary": "Ukrainian forces targeted the Crimean Bridge overnight on 18 December, weeks after a strike collapsed a section. The occupation head confirmed a hit and traffic was suspended.",
-   "source": "Kyiv Independent",
-   "url": "https://kyivindependent.com/explosions-heard-near-crimean-bridge-as-ukraine-reportedly-targets-key-crossing-again/",
-   "added": "2026-12-18"
-  },
-  {
-   "pri": 3,
-   "region": "Ukraine",
-   "date": "2026-12-18",
    "title": "Zelensky asks to extend the holiday ceasefires beyond 8 January",
    "summary": "Russia has agreed to pause fighting and long-range strikes on 24–25 December, 31 December–1 January and 5–7 January. Kyiv wants the pause extended so the war does not resume. Moscow has not said yes.",
    "source": "Kyiv Independent",
@@ -290,34 +323,14 @@
    "added": "2026-12-19"
   },
   {
-   "pri": 3,
-   "region": "Ukraine",
-   "date": "2026-12-18",
-   "title": "Putin raises the size of Russia's army for the fifth time in 2026",
-   "summary": "A decree sets authorised strength at 2,443,830 personnel, including 1,552,700 service members, as Russia keeps recruiting by contract rather than mobilisation.",
-   "source": "Kyiv Independent",
-   "url": "https://kyivindependent.com/putin-increases-size-of-russian-army-for-5th-time-in-2026/",
-   "added": "2026-12-19"
-  },
-  {
-   "pri": 3,
-   "region": "Ukraine",
-   "date": "2026-12-17",
-   "title": "Ukrainian drones hit Ryazan overnight",
-   "summary": "Ukraine launched a large drone attack on Ryazan, about 180 km southeast of Moscow, overnight on 17 December. The governor reported a fire at an industrial site and five injured. OSINT reports suggest a power substation was hit.",
-   "source": "Kyiv Independent",
-   "url": "https://kyivindependent.com/fires-burn-in-ryazan-after-ukrainian-forces-launch-drone-strikes/",
-   "added": "2026-12-17"
-  },
-  {
-   "pri": 3,
-   "region": "Ukraine",
-   "date": "2026-12-17",
-   "title": "Strike on Russian plant disrupts order for 250 Iskander missiles",
-   "summary": "Ukraine's General Staff says a 1 December strike on the Morozov plant in Leningrad Oblast halted output for about four months. It disrupted an order for 250 Iskander ballistic missiles and all planned Yars missiles.",
-   "source": "Kyiv Independent",
-   "url": "https://kyivindependent.com/ukrainian-strike-disrupts-russian-defense-order-for-250-iskander-missiles-all-yars-missiles-general-staff-says/",
-   "added": "2026-12-18"
+   "pri": 4,
+   "region": "Europe",
+   "date": "2026-12-20",
+   "title": "EU maritime agency buys satellite imagery to find non-reporting ships",
+   "summary": "EMSA signed a EUR 28 m deal with EUSI as prime contractor and Airbus for imagery from up to 15 optical sensors. It will be used to spot ships and wakes, including vessels that switch off their transponders, and oil spills.",
+   "source": "Defence Industry Europe",
+   "url": "https://defence-industry.eu/europes-maritime-agency-turns-to-airbus-and-eusi-to-detect-non-reporting-ships-from-space-in-e28-million-deal/",
+   "added": "2026-12-21"
   },
   {
    "pri": 4,
@@ -363,13 +376,22 @@
   {
    "pri": 4,
    "region": "Europe",
+   "date": "2026-12-19",
+   "title": "Babcock plans to build Patria 6x6 vehicles in the UK",
+   "summary": "Babcock will convert existing facilities at Devonport to build, integrate and test the Patria 6x6 for the British Army. It says a UK supply chain with many smaller firms will support production. Patria has orders for nearly 2,000 of the vehicles.",
+   "source": "Defence Industry Europe",
+   "url": "https://defence-industry.eu/britains-babcock-says-it-plans-to-build-patria-6x6-armoured-vehicles-at-devonport-royal-dockyard/",
+   "added": "2026-12-21"
+  },
+  {
+   "pri": 4,
+   "region": "Europe",
    "date": "2026-12-18",
    "title": "Drones strike three ships off Romania's Black Sea coast",
    "summary": "Three ships were hit by drones in two incidents, one about 13 km from Sulina, causing a fire. Romania called it an irresponsible escalation of Russia's war.",
    "source": "Kyiv Independent",
    "url": "https://kyivindependent.com/drones-strike-3-ships-off-romanias-black-sea-coast/",
-   "added": "2026-12-19",
-   "breaking": true
+   "added": "2026-12-19"
   },
   {
    "pri": 4,
@@ -380,26 +402,6 @@
    "source": "Defence Industry Europe",
    "url": "https://defence-industry.eu/mbda-says-hydis2-europes-largest-counter-hypersonic-consortium-wins-e100-million-eu-grant/",
    "added": "2026-12-19"
-  },
-  {
-   "pri": 4,
-   "region": "Europe",
-   "date": "2026-12-17",
-   "title": "Elbit wins USD 4.9 bn German missile deal and will produce in Germany",
-   "summary": "Elbit Systems will supply precision surface-to-surface missiles to the Bundeswehr and help set up missile production in Germany with Diehl Defence. It is the largest deal in Elbit's history.",
-   "source": "Defence Industry Europe",
-   "url": "https://defence-industry.eu/israels-elbit-systems-wins-largest-deal-in-its-history-with-4-9-billion-missile-contracts-from-germany/",
-   "added": "2026-12-18"
-  },
-  {
-   "pri": 4,
-   "region": "Europe",
-   "date": "2026-12-17",
-   "title": "Germany orders two missile early-warning satellites from Airbus",
-   "summary": "The Bundeswehr ordered two geostationary infrared satellites to detect ballistic missile launches. Airbus is prime and OHB subcontractor, with first capability expected in the early 2030s.",
-   "source": "Defence Industry Europe",
-   "url": "https://defence-industry.eu/airbus-wins-bundeswehr-contract-for-two-infrared-satellites-to-detect-ballistic-missiles-from-space/",
-   "added": "2026-12-18"
   }
  ],
  "press": [
@@ -817,19 +819,6 @@
   }
  ],
  "calendar": [
-  {
-   "id": "nordic-defense-summit-2026",
-   "title": "Nordic Defense Summit 2026",
-   "start": "2026-11-04",
-   "end": "2026-11-05",
-   "approx": false,
-   "city": "Oslo and Horten",
-   "country": "Norway",
-   "kind": "Conference + live demo",
-   "org": "Nordic Defense Summit",
-   "tldr": "Matchmaking and a live field demo with Nordic startups and Ukraine's Iron Cluster.",
-   "url": "https://nordicdefensesummit.no/"
-  },
   {
    "id": "nordefco-oslo",
    "title": "Nordic defence ministers' meeting",
