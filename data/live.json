@@ -1,18 +1,18 @@
 {
- "updatedAt": "2026-12-22T08:21:49+01:00",
+ "updatedAt": "2026-12-23T08:19:57+01:00",
  "situation": [
   {
    "region": "Norway",
    "level": "elevated",
-   "text": "Forsvaret found that the Russian FSB helicopter seen near the Finnmark border last week did not enter Norwegian airspace. The first of eleven new air surveillance radars is in place at Vågsøy and should be handed to Forsvaret in 2027. PST still expects Russian sabotage attempts in Norway, with the defence industry and its suppliers as the most likely targets.",
+   "text": "Norway is now the only NATO country bordering Russia that is still bound by the landmine ban, the defence research institute FFI points out in a new report. The government has proposed a law to keep control of defence technology that matters most to Forsvaret. PST still expects Russian sabotage attempts in Norway, with the defence industry and its suppliers as the most likely targets.",
    "sources": [
     {
-     "label": "The Barents Observer",
-     "url": "https://www.thebarentsobserver.com/security/fsb-helicopter-near-norwegian-border-no-violation-found/464164"
+     "label": "FFI",
+     "url": "https://www.ffi.no/aktuelt/nyheter/norge-star-alene-om-mineforbud-langs-grensen-til-russland"
     },
     {
-     "label": "Forsvarsmateriell",
-     "url": "https://www.fma.no/aktuelt-og-media/2026/forste-nye-luftradar-installert-pa-vagsoy-et-viktig-loft-for-norges-forsvarsevne"
+     "label": "Forsvarsdepartementet",
+     "url": "https://www.regjeringen.no/no/aktuelt/regjeringen-foreslar-ny-lov-om-beskyttelse-av-norsk-forsvarsteknologi/id3195780/"
     },
     {
      "label": "PST",
@@ -23,62 +23,73 @@
   {
    "region": "The Nordics",
    "level": "elevated",
-   "text": "Denmark is building up its first army brigade and has ordered Arthur D artillery-locating radars from Saab for SEK 700 m. Patria will assemble turrets and deliver complete CV90 vehicles from December 2028. Finland, Denmark and Norway are in an EU-backed group buying bottom mines for the Baltic Sea and the North Sea.",
+   "text": "From 1 March 2027 Finland's military intelligence may disrupt IT systems abroad that seriously threaten the country. Estonia tightens its rules for drones and for aircraft near the border from 1 January. Lithuania has joined the Finnish-led Patria 6x6 programme and plans to buy 936 vehicles.",
    "sources": [
     {
      "label": "Nordic Defence Sector",
-     "url": "https://nordicdefencesector.com/en/article/denmark-buys-arthur-d-from-saab-for-700-million"
+     "url": "https://nordicdefencesector.com/en/article/finlands-military-allowed-to-disrupt-it-systems-abroad"
+    },
+    {
+     "label": "Resilience Media",
+     "url": "https://resiliencemedia.co/estonia-clamps-down-on-drones-and-other-airspace-activity-to-counteract-grey-zone-threats/"
     },
     {
      "label": "Nordic Defence Sector",
-     "url": "https://nordicdefencesector.com/en/article/patria-to-fit-turrets-and-deliver-cv90"
-    },
-    {
-     "label": "Nordic Defence Sector",
-     "url": "https://nordicdefencesector.com/en/article/eu-supports-joint-procurement-of-robots-and-naval-mines"
+     "url": "https://nordicdefencesector.com/en/article/lithuania-becomes-the-ninth-country-in-cavs"
     }
    ]
   },
   {
    "region": "Ukraine",
    "level": "war",
-   "text": "Russian attacks killed seven people and injured 71 over the past day, and Zaporizhzhia is under heavy fire. Kyiv is sending more air defence and interceptor drone teams there. Ukraine says it retook another 100 square km in Donetsk and Luhansk oblasts, and Zelensky approved new long-range strikes. A first holiday pause that Russia has agreed to is due on 24–25 December.",
+   "text": "A Russian missile attack on Kyiv on 22 December killed at least two people, injured 18 and cut power, heating and water. Attacks on Zaporizhzhia the same night killed seven. Ukraine says it made its first successful strike with its own ballistic missile, the FP-7. A holiday pause that Russia has agreed to is due on 24–25 December.",
    "sources": [
     {
      "label": "Kyiv Independent",
-     "url": "https://kyivindependent.com/russian-attacks-kill-7-injure-71-across-ukraine-over-past-day-as-russian-forces-launch-6-missile-strikes-on-zaporizhzhia-oblast"
+     "url": "https://kyivindependent.com/fires-blackouts-reported-across-kyiv-as-russia-strikes-ahead-of-christmas-truce/"
     },
     {
      "label": "Kyiv Independent",
-     "url": "https://kyivindependent.com/ukraine-retakes-another-100-square-kilometers-in-donbas-eliminates-over-5-000-russian-troops-in-operation-vivaldi-military-says/"
+     "url": "https://kyivindependent.com/6-killed-9-injured-in-zaporizhzhia-as-city-faces-mounting-russian-attacks/"
     },
     {
      "label": "Kyiv Independent",
-     "url": "https://kyivindependent.com/ukraine-proposes-extending-holiday-ceasefires-with-russia-to-prevent-war-from-resuming-zelensky-says/"
+     "url": "https://kyivindependent.com/ukraine-successfully-uses-domestically-produced-ballistic-missile-against-russia-for-1st-time-zelensky-says/"
     }
    ]
   },
   {
    "region": "Europe",
    "level": "elevated",
-   "text": "Poland says it stopped a plot ordered by Russia's GRU to burn a Gdansk warehouse holding tyres for Ukraine's army. The EU gave its first EUR 61.2 m in joint procurement grants, for missiles, torpedoes and naval mines. Switzerland raised its IRIS-T SLM order from five to seven fire units, citing worsening security.",
+   "text": "German police arrested two Latvians suspected of planning to burn a factory that makes drone parts used in Ukraine. The New York Times reports that Western officials suspect Russia's GRU used drones to set off the deadly blast at a Serbian explosives plant; Serbia has not named a cause. The EU sent Ukraine its last defence payment for 2026, EUR 8.37 bn.",
    "sources": [
     {
      "label": "Kyiv Independent",
-     "url": "https://kyivindependent.com/poland-foils-russian-plot-to-set-fire-to-tires-destined-for-ukrainian-military-vehicles/"
+     "url": "https://kyivindependent.com/germany-arrests-2-latvian-nationals-on-suspicion-of-planning-arson-attack-on-defense-company/"
+    },
+    {
+     "label": "Kyiv Independent",
+     "url": "https://kyivindependent.com/russia-suspected-of-directing-drones-at-serbian-defense-plant-ahead-of-deadly-blast-nyt-reports/"
     },
     {
      "label": "Defence Industry Europe",
-     "url": "https://defence-industry.eu/eu-awards-first-e61-2-million-in-joint-procurement-grants-expecting-at-least-e11-22-billion-in-weapons-purchases/"
-    },
-    {
-     "label": "Militarnyi",
-     "url": "https://militarnyi.com/en/news/switzerland-to-add-two-additional-iris-t-slm-air-defense-systems/"
+     "url": "https://defence-industry.eu/eu-pays-ukraine-e8-37-billion-to-help-fund-drones-ammunition-and-air-and-missile-defence-systems/"
     }
    ]
   }
  ],
  "news": [
+  {
+   "pri": 1,
+   "region": "Norway",
+   "date": "2026-12-22",
+   "title": "Drones cannot fully replace landmines, and some may be banned like them, FFI says",
+   "summary": "A new FFI report finds no full military substitute for anti-personnel mines, not even today's drones. It also notes the Red Cross view that a fully autonomous attack drone triggered by its victim counts as an anti-personnel mine. A drone whose operator picks the target does not.",
+   "source": "FFI",
+   "url": "https://www.ffi.no/aktuelt/nyheter/norge-star-alene-om-mineforbud-langs-grensen-til-russland",
+   "added": "2026-12-23",
+   "approx": true
+  },
   {
    "pri": 1,
    "region": "Norway",
@@ -123,41 +134,72 @@
    "pri": 1,
    "region": "Norway",
    "date": "2026-12-21",
-   "title": "Russian helicopter did not cross into Norway, Forsvaret concludes",
-   "summary": "Joint Headquarters reviewed its sensor data and found that the FSB helicopter was only operating close to the border in Finnmark. A member of the public had reported a possible violation.",
-   "source": "The Barents Observer",
-   "url": "https://www.thebarentsobserver.com/security/fsb-helicopter-near-norwegian-border-no-violation-found/464164",
-   "added": "2026-12-22"
-  },
-  {
-   "pri": 1,
-   "region": "Norway",
-   "date": "2026-12-17",
-   "title": "NATO tests networked air, sea and ground drones near Tromsø",
-   "summary": "A two-week trial at Olavsvern ran 885 operations to see if uncrewed systems from different suppliers can share data and hand over missions in the Arctic. Norway's Maritime Robotics and Finland's Kelluu took part. A larger demonstration is planned for 2027.",
-   "source": "High North News",
-   "url": "https://en.highnorthnews.com/politics/nato-tests-uncrewed-systems-in-northern-norway-to-improve-arctic-surveillance/1127969",
-   "added": "2026-12-22"
-  },
-  {
-   "pri": 1,
-   "region": "Norway",
-   "date": "2026-12-17",
-   "title": "New state grants for defence firms that expand production",
-   "summary": "A new grant scheme for more production capacity in Norwegian defence industry starts on 1 January 2027. FMA will run it. Grants start at NOK 30 m per project, cover up to 50% of costs and suit projects of up to three years. In 2027 NOK 515 m is set aside for rocket motors, military explosives and the new scheme. Grants can also fund Norway's share of EU EDIP projects.",
-   "source": "Forsvarsdepartementet",
-   "url": "https://www.regjeringen.no/no/aktuelt/ny-tilskuddsordning-for-okt-produksjonskapasitet-i-norsk-forsvarsindustri/id3197643/",
-   "added": "2026-12-17"
-  },
-  {
-   "pri": 1,
-   "region": "Norway",
-   "date": "2026-12-17",
-   "title": "Ritek and CHSnor win CV90 production work worth about NOK 1 bn each",
-   "summary": "BAE Systems Hägglunds has signed contracts with the Norwegian firms Ritek and CHSnor for the joint Nordic-Dutch-Lithuanian CV90 buy. CHSnor will build turrets and finish complete vehicles, and Ritek will assemble part of the hulls. Each contract is worth around NOK 1 bn.",
+   "title": "Government wants more control over key Norwegian defence technology",
+   "summary": "A bill presented on 4 December would let the state set conditions for how designated defence technology is used, shared or exported. It covers technology that matters greatly to Forsvaret's operations and replaces a law from 1956.",
    "source": "Forsvarets forum",
-   "url": "https://www.forsvaretsforum.no/cv90-materiell-norge/har-inngatt-kontrakt-for-cv90-produksjon/539407",
-   "added": "2026-12-18"
+   "url": "https://www.forsvaretsforum.no/forsvaret-forsvarsministeren-norge/vil-beskytte-norsk-forsvarsteknologi/539246",
+   "added": "2026-12-23"
+  },
+  {
+   "pri": 1,
+   "region": "Norway",
+   "date": "2026-12-21",
+   "title": "Kongsberg sonar picked for Canada's uncrewed mine-hunting boats",
+   "summary": "Kongsberg will supply its HISAS2020 towed sonar for a 12-metre uncrewed vessel from Dominion Dynamics. Canada gave the company a first contract of CAD 17 m for a mine countermeasures system for its navy.",
+   "source": "Kongsberg",
+   "url": "https://www.kongsberg.com/news/news-archive/2026/kongsberg-selected-to-supply-advanced-sonar-technology-for-canadian-naval-mine-countermeasures-program/",
+   "added": "2026-12-23",
+   "approx": true
+  },
+  {
+   "pri": 1,
+   "region": "Norway",
+   "date": "2026-12-17",
+   "title": "Buying 10% of a Norwegian defence firm may need advance approval",
+   "summary": "The government has proposed a law on screening foreign investments. Investors would have to notify stakes of 10%, 50% or two thirds in companies with defence or dual-use products, and normally wait for a decision. The consultation runs until 16 March 2027.",
+   "source": "Nordic Defence Sector",
+   "url": "https://nordicdefencesector.com/en/article/norway-wants-to-tighten-investment-screening",
+   "added": "2026-12-23"
+  },
+  {
+   "pri": 2,
+   "region": "Nordics",
+   "date": "2026-12-22",
+   "title": "Lithuania joins the Patria 6x6 programme and plans to buy 936 vehicles",
+   "summary": "Lithuania is the ninth country in the Finnish-led CAVS programme, which also includes Norway. Patria wants to build the vehicles in Lithuania with local industry. A contract is expected in 2027.",
+   "source": "Nordic Defence Sector",
+   "url": "https://nordicdefencesector.com/en/article/lithuania-becomes-the-ninth-country-in-cavs",
+   "added": "2026-12-23"
+  },
+  {
+   "pri": 2,
+   "region": "Finland",
+   "date": "2026-12-22",
+   "title": "Finland makes defence exports simpler from April",
+   "summary": "A new general export licence from 1 April 2027 will cover trade fairs, maintenance and repairs, and can also cover equipment sent abroad for evaluation. Companies must register first, and it applies only to countries the government lists.",
+   "source": "Nordic Defence Sector",
+   "url": "https://nordicdefencesector.com/en/article/finland-simplifies-export-of-defence-materiel",
+   "added": "2026-12-23"
+  },
+  {
+   "pri": 2,
+   "region": "Finland",
+   "date": "2026-12-22",
+   "title": "Finland orders EUR 10.2 m of software-defined radios from Bittium",
+   "summary": "The Tough SDR radios for soldiers and vehicles will gradually replace analogue field radios. Finland also ordered more work on the software that manages the devices, updates and encryption keys.",
+   "source": "Nordic Defence Sector",
+   "url": "https://nordicdefencesector.com/en/article/finland-orders-more-radios-from-bittium",
+   "added": "2026-12-23"
+  },
+  {
+   "pri": 2,
+   "region": "Finland",
+   "date": "2026-12-22",
+   "title": "Forcit secures full funding for new Finnish TNT plant",
+   "summary": "Production should start by the end of 2028, and the plant aims to double Europe's current TNT output. The final cost is expected to be clearly above the first estimate of EUR 200 m.",
+   "source": "NordicDefenceWatch",
+   "url": "https://nordicdefencewatch.com/news/financials/article19949974.ece",
+   "added": "2026-12-23"
   },
   {
    "pri": 2,
@@ -181,26 +223,6 @@
   },
   {
    "pri": 2,
-   "region": "Denmark",
-   "date": "2026-12-21",
-   "title": "Denmark orders Arthur D artillery-locating radars from Saab",
-   "summary": "The SEK 700 m order includes system support and options for more radars, with deliveries from 2028. The radars will go to the Danish artillery regiment.",
-   "source": "Nordic Defence Sector",
-   "url": "https://nordicdefencesector.com/en/article/denmark-buys-arthur-d-from-saab-for-700-million",
-   "added": "2026-12-22"
-  },
-  {
-   "pri": 2,
-   "region": "Finland",
-   "date": "2026-12-21",
-   "title": "Patria will assemble CV90 turrets and deliver complete vehicles",
-   "summary": "Patria and BAE Systems signed a production deal under the five-country CV90 buy. Patria will supply Finland and international customers, with deliveries from December 2028. The value was not disclosed.",
-   "source": "Nordic Defence Sector",
-   "url": "https://nordicdefencesector.com/en/article/patria-to-fit-turrets-and-deliver-cv90",
-   "added": "2026-12-22"
-  },
-  {
-   "pri": 2,
    "region": "Sweden",
    "date": "2026-12-21",
    "title": "Sweden joins export control pact with France, Germany, Spain and the UK",
@@ -208,26 +230,6 @@
    "source": "Nordic Defence Sector",
    "url": "https://nordicdefencesector.com/en/article/sweden-joins-agreement-on-export-controls",
    "added": "2026-12-22"
-  },
-  {
-   "pri": 2,
-   "region": "Denmark",
-   "date": "2026-12-19",
-   "title": "Denmark drops tank plans and buys more drones and counter-drone systems instead",
-   "summary": "Citing lessons from Ukraine, the Danish Armed Forces will no longer buy main battle tanks. The Army and Navy will get more drones and counter-drone capacity on land, at sea and in the air.",
-   "source": "Forsvarets forum",
-   "url": "https://www.forsvaretsforum.no/anskaffelser-danmark-droner/velger-flere-droner-fremfor-stridsvogner/537847",
-   "added": "2026-12-19"
-  },
-  {
-   "pri": 2,
-   "region": "Sweden",
-   "date": "2026-12-18",
-   "title": "FMV buys about 2,000 MPU5 mesh radios for the Navy in under three weeks",
-   "summary": "FMV signed a SEK 400 m deal for close to 2,000 MPU5 MANET radios via NATO's procurement agency NSPA. It took two to three weeks from order to contract.",
-   "source": "Nordic Defence Sector",
-   "url": "https://nordicdefencesector.com/en/article/fmv-signs-contract-for-2000-communication-systems-for-the-navy",
-   "added": "2026-12-19"
   },
   {
    "pri": 2,
@@ -243,22 +245,42 @@
   {
    "pri": 3,
    "region": "Ukraine",
-   "date": "2026-12-21",
-   "title": "Zaporizhzhia gets more air defence and interceptor drone teams",
-   "summary": "Zelensky announced the move as Russian attacks on the city grow. Regional authorities said attacks on 21 December killed two people and injured at least 25. The city's edge is about 20 km from the front, within range of FPV drones and glide bombs.",
+   "date": "2026-12-22",
+   "title": "Russian missile attack on Kyiv kills two before the Christmas pause",
+   "summary": "At least 18 people were injured. Homes and infrastructure were hit, and parts of the city lost power, heating and water. A US-brokered pause is due on 24–25 December.",
    "source": "Kyiv Independent",
-   "url": "https://kyivindependent.com/zelensky-pledges-to-bolster-air-defenses-in-zaporizhzhia-amid-intensifying-russian-strikes/",
-   "added": "2026-12-22"
+   "url": "https://kyivindependent.com/fires-blackouts-reported-across-kyiv-as-russia-strikes-ahead-of-christmas-truce/",
+   "added": "2026-12-23"
   },
   {
    "pri": 3,
    "region": "Ukraine",
-   "date": "2026-12-21",
-   "title": "Ukraine says it retook another 100 square km in Donetsk and Luhansk oblasts",
-   "summary": "The commander of the 3rd Army Corps says Operation Vivaldi has now retaken about 400 square km in total and is coming to an end. The figures come from Ukraine's military.",
+   "date": "2026-12-22",
+   "title": "Ukraine uses its own ballistic missile successfully for the first time",
+   "summary": "Zelensky says the FP-7 hit a Russian military target. Its maker, Fire Point, says the strike hit a command post and a drone unit's site in occupied Kherson Oblast.",
    "source": "Kyiv Independent",
-   "url": "https://kyivindependent.com/ukraine-retakes-another-100-square-kilometers-in-donbas-eliminates-over-5-000-russian-troops-in-operation-vivaldi-military-says/",
-   "added": "2026-12-22"
+   "url": "https://kyivindependent.com/ukraine-successfully-uses-domestically-produced-ballistic-missile-against-russia-for-1st-time-zelensky-says/",
+   "added": "2026-12-23"
+  },
+  {
+   "pri": 3,
+   "region": "Ukraine",
+   "date": "2026-12-22",
+   "title": "Ukraine contracted 2.3 times more drones in 2026 than in 2025",
+   "summary": "The Defence Procurement Agency bought five times as many interceptor drones and 3.3 times as many fibre-optic FPV drones. Orders for ground robots and electronic warfare systems tripled.",
+   "source": "Ministry of Defence of Ukraine",
+   "url": "https://mod.gov.ua/en/news/ukraine-drone-procurement-doubled-2026",
+   "added": "2026-12-23"
+  },
+  {
+   "pri": 3,
+   "region": "Ukraine",
+   "date": "2026-12-22",
+   "title": "EU pays Ukraine the last EUR 8.37 bn in defence money for 2026",
+   "summary": "The money will pay for drones, ammunition and air defence, and most of it will go to Ukrainian manufacturers. The EU also relaxed a rule so Kyiv can buy Ukrainian-made drones that cost more than the normal limits.",
+   "source": "Defence Industry Europe",
+   "url": "https://defence-industry.eu/eu-pays-ukraine-e8-37-billion-to-help-fund-drones-ammunition-and-air-and-missile-defence-systems/",
+   "added": "2026-12-23"
   },
   {
    "pri": 3,
@@ -273,32 +295,11 @@
   {
    "pri": 3,
    "region": "Ukraine",
-   "date": "2026-12-21",
-   "title": "Fire Point built Crimean Bridge mock-ups to test its FP-2 drone warhead",
-   "summary": "The Ukrainian company says it rebuilt full-scale parts of the bridge from Russian design documents and tested a shaped-charge cutting warhead on them.",
-   "source": "Militarnyi",
-   "url": "https://militarnyi.com/en/news/fire-point-recreated-full-scale-structures-of-crimean-bridge-to-test-fp-2-warhead/",
-   "added": "2026-12-22"
-  },
-  {
-   "pri": 3,
-   "region": "Ukraine",
    "date": "2026-12-20",
    "title": "Ukraine says it destroyed the Crimean Bridge rail line",
    "summary": "Ukraine's General Staff says it hit the railway section of the Crimean Bridge more than 20 times overnight on 20 December, including with FP-5 Flamingo missiles aimed at the arch. Traffic is suspended. The road section was destroyed just over a month ago.",
    "source": "Kyiv Independent",
    "url": "https://kyivindependent.com/explosions-reported-near-crimean-bridge-amid-suspected-renewed-attack/",
-   "added": "2026-12-21",
-   "breaking": true
-  },
-  {
-   "pri": 3,
-   "region": "Ukraine",
-   "date": "2026-12-20",
-   "title": "Germany delivers another IRIS-T air defence system to Ukraine",
-   "summary": "Zelensky announced the delivery on 20 December. Ukraine still faces a severe shortage of air defence as Russia keeps striking energy infrastructure.",
-   "source": "Kyiv Independent",
-   "url": "https://kyivindependent.com/additional-german-iris-t-air-defense-system-arrive-in-ukraine-zelensky-says/",
    "added": "2026-12-21"
   },
   {
@@ -324,6 +325,56 @@
   {
    "pri": 4,
    "region": "Europe",
+   "date": "2026-12-22",
+   "title": "Germany stops a planned arson attack on a drone parts factory",
+   "summary": "Two Latvian nationals were arrested in Baden-Württemberg. Police say they had hidden ingredients for Molotov cocktails near the plant. Its parts are used in drones made in Ukraine.",
+   "source": "Kyiv Independent",
+   "url": "https://kyivindependent.com/germany-arrests-2-latvian-nationals-on-suspicion-of-planning-arson-attack-on-defense-company/",
+   "added": "2026-12-23"
+  },
+  {
+   "pri": 4,
+   "region": "Europe",
+   "date": "2026-12-22",
+   "title": "Officials suspect Russia used drones in the Serbian explosives plant blast",
+   "summary": "The New York Times reports that Western officials suspect Russia's GRU. The 12 December blast at Prva Iskra killed at least 20 people and injured nearly 1,800. Serbia has not named a cause, and Russia denies involvement.",
+   "source": "Kyiv Independent",
+   "url": "https://kyivindependent.com/russia-suspected-of-directing-drones-at-serbian-defense-plant-ahead-of-deadly-blast-nyt-reports/",
+   "added": "2026-12-23"
+  },
+  {
+   "pri": 4,
+   "region": "Europe",
+   "date": "2026-12-22",
+   "title": "Poland orders 2,000 small interceptor drones for about USD 10 m",
+   "summary": "REAKTO Drone Services will deliver the K-Crusher in 2027. It weighs under a kilo, finds its target with AI and destroys drones by ramming them. That is about USD 5,000 per drone on average.",
+   "source": "Militarnyi",
+   "url": "https://militarnyi.com/en/news/poland-ordered-2000-k-crusher-interceptor-drones-as-part-of-the-maly-lowik-system/",
+   "added": "2026-12-23"
+  },
+  {
+   "pri": 4,
+   "region": "Europe",
+   "date": "2026-12-22",
+   "title": "Switzerland buys Skyranger guns to protect power plants and air bases",
+   "summary": "The order covers eight units, each with four truck-mounted 35 mm cannons and a command post from Rheinmetall. The value is in the mid-hundreds of millions of Swiss francs. Switzerland is also adding two IRIS-T SLM units.",
+   "source": "Defense News",
+   "url": "https://www.defensenews.com/global/europe/2026/12/22/switzerland-buys-skyranger-air-defense-cannons-more-iris-t-slm-units/",
+   "added": "2026-12-23"
+  },
+  {
+   "pri": 4,
+   "region": "Europe",
+   "date": "2026-12-22",
+   "title": "Quantum Systems valued at USD 11 bn as it raises more money",
+   "summary": "The Munich drone maker has closed the first part of an extension to its July round, when it was valued at about USD 8 bn. It did not say how much it raised or from whom. The final close is expected in early 2027.",
+   "source": "The Next Web",
+   "url": "https://thenextweb.com/news/quantum-systems-valuation-11bn-series-d-extension",
+   "added": "2026-12-23"
+  },
+  {
+   "pri": 4,
+   "region": "Europe",
    "date": "2026-12-21",
    "title": "EU gives first EUR 61.2 m in grants for joint weapons buying",
    "summary": "Five projects under the EDIP programme cover IRIS-T SLM and Piorun missiles, MU90 torpedoes, bottom mines and AKERON anti-tank missiles. The Commission expects at least EUR 11.22 bn in purchases. A second EUR 150 m call for joint buying by countries is open until 16 February 2027.",
@@ -340,57 +391,6 @@
    "source": "Kyiv Independent",
    "url": "https://kyivindependent.com/poland-foils-russian-plot-to-set-fire-to-tires-destined-for-ukrainian-military-vehicles/",
    "added": "2026-12-22"
-  },
-  {
-   "pri": 4,
-   "region": "Europe",
-   "date": "2026-12-21",
-   "title": "Switzerland adds two IRIS-T SLM air defence units",
-   "summary": "Switzerland now has seven fire units on order from Diehl Defence, up from five. Its parliament approved CHF 1 bn for the extra buy. The new units should be operational from 2030.",
-   "source": "Militarnyi",
-   "url": "https://militarnyi.com/en/news/switzerland-to-add-two-additional-iris-t-slm-air-defense-systems/",
-   "added": "2026-12-22"
-  },
-  {
-   "pri": 4,
-   "region": "Europe",
-   "date": "2026-12-19",
-   "title": "Romanian F-16s shoot down a drone over the Black Sea",
-   "summary": "Romanian F-16s shot down a drone that entered Romanian airspace over the Black Sea on 19 December. President Nicusor Dan said the drones that hit three commercial ships the day before were Russian drones sent from Crimea.",
-   "source": "Kyiv Independent",
-   "url": "https://kyivindependent.com/romanian-f-16-pilots-shoot-down-drone-over-black-sea/",
-   "added": "2026-12-20"
-  },
-  {
-   "pri": 4,
-   "region": "Europe",
-   "date": "2026-12-19",
-   "title": "US intelligence blames Russia's GRU for the Serbian explosives plant blasts",
-   "summary": "The New York Times reports that US officials believe the GRU caused the 12 December explosions at Serbia's Prva Iskra plant, which killed at least 14 people. Serbia has not named a cause. A separate fire hit a Safran aircraft parts plant in Molsheim, France, on 19 December; its cause is under investigation.",
-   "source": "Kyiv Independent",
-   "url": "https://kyivindependent.com/us-intelligence-believes-russian-spies-behind-massive-blasts-at-serbian-defense-plant-sources-tell-nyt/",
-   "added": "2026-12-20"
-  },
-  {
-   "pri": 4,
-   "region": "Europe",
-   "date": "2026-12-19",
-   "title": "Germany buys 50% of KNDS, clearing the way for a possible IPO",
-   "summary": "Germany will buy Wegmann's 50% stake in the Franco-German land systems group through KfW, becoming an equal owner with France. The price was not disclosed. Both governments say they prefer a stock market listing, subject to market conditions.",
-   "source": "Defence Industry Europe",
-   "url": "https://defence-industry.eu/germany-takes-50-stake-in-land-defence-group-knds-becoming-equal-owner-with-france-ahead-of-possible-ipo/",
-   "added": "2026-12-20"
-  },
-  {
-   "pri": 4,
-   "region": "Europe",
-   "date": "2026-12-17",
-   "title": "Australia's EOS to buy Munich drone-autonomy startup ATS for EUR 50 m",
-   "summary": "ATS was founded in 2024, has about 80 staff and builds AI and autonomy software for counter-drone and surveillance systems. The deal should close in the first half of 2027.",
-   "source": "Addleshaw Goddard",
-   "url": "https://www.addleshawgoddard.com/en/news/2026/ag-advises-electro-optic-systems-50-million-acquisition-german-defence-technology-company-ats/",
-   "added": "2026-12-22",
-   "approx": true
   },
   {
    "pri": 4,
@@ -416,6 +416,19 @@
    "tldr": "Norway's big radars are bought; aim for the gaps around them.",
    "url": "https://www.fma.no/aktuelt-og-media/2026/forste-nye-luftradar-installert-pa-vagsoy-et-viktig-loft-for-norges-forsvarsevne",
    "added": "2026-12-22"
+  },
+  {
+   "id": "fd-defence-municipalities",
+   "org": "FD",
+   "date": "2026-12-21",
+   "type": "Pressemelding",
+   "titleNo": "Regjeringen styrker seks kommuner i Nord-Norge med ny ordning for forsvarskommuner",
+   "title": "Six northern municipalities join a new scheme for defence municipalities",
+   "summary": "The government invites Sør-Varanger, Porsanger, Målselv, Bardu, Evenes and Andøy into a new scheme for defence municipalities. Each gets NOK 1.5 m a year to work more closely with the defence sector. Forsvaret will grow a lot in the coming years, especially in Northern Norway. The municipalities need to provide housing, services and jobs for families who move there. The two ministries will also study national measures for municipalities that support the defence build-up.",
+   "startup": "The grants are small and go to municipalities, not companies. Inference: the list shows where Forsvaret is growing, which helps when you look for test sites, local partners or a base near users.",
+   "tldr": "These six places are where Forsvaret grows in the north.",
+   "url": "https://www.regjeringen.no/no/aktuelt/regjeringen-styrker-seks-kommuner-i-nord-norge-med-ny-ordning-for-kommuner/id3198300/",
+   "added": "2026-12-23"
   },
   {
    "id": "fors-noble-25-years",
@@ -483,19 +496,6 @@
    "added": "2026-12-17"
   },
   {
-   "id": "fma-medical-kit",
-   "org": "FMA",
-   "date": "2026-12-16",
-   "type": "Aktuelt",
-   "titleNo": "Forsvaret får nytt sanitetsmateriell",
-   "title": "The Armed Forces get new medical equipment",
-   "summary": "FMA has bought new field medical equipment for about NOK 200 m together with the Armed Forces' medical community. It replaces worn and outdated kit and fills gaps, with a special boost for the Home Guard across the country. The kit ranges from soldiers' vest pouches to medic bags, rescue gear, sleds and stretchers, modules for prolonged field care and mobile aid stations, and kits for mass-casualty events. Most of it is already delivered and being rolled out. FMA chose equipment soldiers already know and can use.",
-   "startup": "Inference: this buy favoured proven, familiar kit, so new medtech will struggle to enter through large re-equipment orders. Field-care and casualty-tracking startups should aim at trials and training use first.",
-   "tldr": "NOK 200 m of familiar medical kit; newcomers should start with trials.",
-   "url": "https://www.fma.no/aktuelt-og-media/2026/forsvaret-far-nytt-sanitetsmateriell",
-   "added": "2026-12-20"
-  },
-  {
    "id": "fma-kewatec-training-vessels",
    "org": "FMA",
    "date": "2026-12-14",
@@ -507,19 +507,6 @@
    "tldr": "Small navy buys go abroad; Norwegian value comes as subsupplier.",
    "url": "https://www.fma.no/aktuelt-og-media/2026/forsvarsmateriell-tildeler-kontrakt-om-sjoforsvarets-nye-skolefartoy",
    "added": "2026-12-15"
-  },
-  {
-   "id": "fors-air-force-2026",
-   "org": "Forsvaret",
-   "date": "2026-12-11",
-   "type": "Aktuelt",
-   "titleNo": "Status: Et luftforsvar i utvikling",
-   "title": "Status: an Air Force in development",
-   "summary": "The head of the Air Force, Major General Øivind Gunnerud, sums up 2026. The P-8 Poseidon maritime patrol aircraft have reached full operational capability, and their new facilities at Evenes are ready. NASAMS IV is delivered, air defence at Ørland has been modernised, and both Evenes and Ørland have received counter-drone defences. Sensors in Kirkenes will detect drones in the border area. Gunnerud says many of the assumptions behind the long-term plan have already changed a lot. He says endurance is too low today, so the Air Force must prioritise hard and fill its stocks.",
-   "startup": "Air base protection and drone detection in the north are now in use, not just planned. Inference: sensor and counter-drone startups that work in Arctic conditions have a clear user to talk to in the Air Force.",
-   "tldr": "Drone detection in the north is live; endurance is the next gap.",
-   "url": "https://www.forsvaret.no/soldater-og-ansatte/ansatt/status/status-67",
-   "added": "2026-12-14"
   },
   {
    "id": "fma-standard-vessels-pq-closed",
@@ -559,6 +546,19 @@
    "tldr": "Andøya is being built out as a national space and missile test site.",
    "url": "https://www.regjeringen.no/no/aktuelt/planarbeidet-for-andoya-spaceport-gjennomfores-som-statlig-reguleringsplan/id3196228/",
    "added": "2026-12-09"
+  },
+  {
+   "id": "fd-defence-technology-act",
+   "org": "FD",
+   "date": "2026-12-04",
+   "type": "Nyhet",
+   "titleNo": "Regjeringen foreslår ny lov om beskyttelse av norsk forsvarsteknologi",
+   "title": "Government proposes a new act to protect Norwegian defence technology",
+   "summary": "The government has sent parliament a bill to protect Norwegian defence technology. It replaces the act on inventions of importance to defence. Technology that is essential to Forsvaret's operational capability can be designated as worthy of protection. The state can then set conditions, for example on sharing the technology. Export conditions would apply alongside any export licence. The defence minister says the law should not create unnecessary obstacles to exports or development.",
+   "startup": "If your technology is designated, the state could limit how you share or export it. Inference: raise this early with investors and foreign partners, and follow the bill in parliament.",
+   "tldr": "The state may set terms for sharing and exporting key defence technology.",
+   "url": "https://www.regjeringen.no/no/aktuelt/regjeringen-foreslar-ny-lov-om-beskyttelse-av-norsk-forsvarsteknologi/id3195780/",
+   "added": "2026-12-23"
   }
  ],
  "toolkit": [
@@ -967,6 +967,20 @@
    "added": "2026-12-14"
   },
   {
+   "id": "fsi-eu-info-day-2027",
+   "title": "Info day on the EU's defence industry programmes",
+   "start": "2027-01-28",
+   "end": "2027-01-28",
+   "approx": false,
+   "city": "Oslo",
+   "country": "Norway",
+   "kind": "Info day",
+   "org": "FSi with the Ministry of Defence",
+   "tldr": "Learn about the 2027 EDF calls and how to join European projects, twelve days before the calls open.",
+   "url": "https://www.fsi.no/nyhetsartikler/nye-muligheter-/",
+   "added": "2026-12-23"
+  },
+  {
    "id": "secd-day-2027",
    "title": "SecD-Day Conference & Exhibition",
    "start": "2027-02-02",
@@ -992,6 +1006,20 @@
    "tldr": "Naval tech with a new seabed track on protecting cables and offshore assets; fits maritime and sensor startups.",
    "url": "https://nordicdefencesector.com/events/navy-tech-seabed-defence-2027",
    "added": "2026-11-26"
+  },
+  {
+   "id": "european-defence-days-2027",
+   "title": "European Defence Days 2027",
+   "start": "2027-02-09",
+   "end": "2027-02-11",
+   "approx": false,
+   "city": "Brussels (and online)",
+   "country": "Belgium",
+   "kind": "Conference",
+   "org": "European Commission",
+   "tldr": "EDF and AGILE info day plus pitching and matchmaking. Apply to pitch by 18 January.",
+   "url": "https://nordicdefencesector.com/events/european-defence-days-2027",
+   "added": "2026-12-23"
   },
   {
    "id": "msc-2027",
@@ -1215,7 +1243,7 @@
    "deadline": null,
    "amount": "About EUR 1 bn in total; research up to 100% of direct costs",
    "who": "Consortia of companies and research groups; open research call for SMEs",
-   "tldr": "Opens in February, bids due 28 September 2027. Join a consortium now; Innovasjon Norge gives free advice.",
+   "tldr": "Opens 9 February, bids due 28 September 2027. Find a consortium now; FSi holds an Oslo info day on 28 January.",
    "url": "https://www.ffg.at/europa/edf/calls/2027",
    "added": "2026-12-22"
   },
@@ -1242,6 +1270,18 @@
    "tldr": "Hands-on testing with soldiers in Italy and Ukraine. Apply by 8 January, the date on the organiser's site.",
    "url": "https://bravetecheu-deftechforges.eu/",
    "added": "2026-12-06"
+  },
+  {
+   "id": "ncc-no-open-source",
+   "title": "NCC-NO: secure open source and robust software supply chains",
+   "funder": "Forskningsrådet and NCC-NO",
+   "status": "open",
+   "deadline": "2027-03-12",
+   "amount": "NOK 400,000–1 m per project, NOK 10 m in total",
+   "who": "Companies, public bodies and research groups; projects of 2–6 months",
+   "tldr": "Small, quick grants for software supply chain security. Useful for cyber and software startups; apply by 12 March.",
+   "url": "https://www.forskningsradet.no/utlysninger/2026/ncc-no-sikker-apen-kildekode-robuste-programvarekjeder/",
+   "added": "2026-12-23"
   },
   {
    "id": "brave1-usi",
@@ -1288,17 +1328,6 @@
    "who": "Norwegian defence and security tech companies",
    "tldr": "Rolling intake for getting into the US defence market.",
    "url": "https://www.innovasjonnorge.no/tjeneste/forsvars-og-sikkerhetsteknologi-i-usa"
-  },
-  {
-   "id": "nif",
-   "title": "NATO Innovation Fund",
-   "funder": "NATO Innovation Fund",
-   "status": "rolling",
-   "deadline": null,
-   "amount": "Venture capital (equity)",
-   "who": "Deep-tech startups in NATO countries",
-   "tldr": "A EUR 1 bn NATO-backed VC fund. Pitch any time.",
-   "url": "https://www.nif.fund/"
   },
   {
    "id": "fr-pes",
@@ -1427,18 +1456,6 @@
    "added": "2026-11-14"
   },
   {
-   "id": "fb-visitor-system",
-   "title": "Visitor registration system for Forsvarsbygg",
-   "buyer": "Forsvarsbygg",
-   "value": "NOK 10 m",
-   "published": "2026-11-20",
-   "deadline": "2026-12-23",
-   "kind": "Competition",
-   "tldr": "Self-service digital reception and visitor control, open to other defence agencies. Fits security software firms.",
-   "url": "https://www.doffin.no/notices/2026-118042",
-   "added": "2026-11-22"
-  },
-  {
    "id": "fb-it-equipment",
    "title": "IT equipment for Forsvarsbygg (network, servers, fibre, PCs)",
    "buyer": "Forsvarsbygg",
@@ -1513,6 +1530,32 @@
    "url": "https://www.eu-startups.com/2026/06/six-robotics-lands-e12-million-to-advance-unmanned-systems-software-with-norwegian-defence-partners/"
   },
   {
+   "company": "Maritime Robotics",
+   "country": "Norway",
+   "region": "Norway",
+   "what": "Uncrewed surface vessels for civil and defence users",
+   "round": "Growth",
+   "amount": "EUR 28 m",
+   "usdM": 32,
+   "date": "2026-06",
+   "investors": "MS+Partners (lead); Omnes Capital joined in September with an undisclosed sum",
+   "url": "https://www.bairdmaritime.com/unmanned/unmanned-survey/omnes-capital-maritime-robotics-expansion",
+   "added": "2026-12-23"
+  },
+  {
+   "company": "Zeabuz",
+   "country": "Norway",
+   "region": "Norway",
+   "what": "Autonomy for vessels, civil and defence",
+   "round": "Venture",
+   "amount": "NOK 40 m",
+   "usdM": 4,
+   "date": "2026-04",
+   "investors": "Grieg Kapital (lead), Eitzen, Barclay Holding, existing shareholders",
+   "url": "https://oceanautonomy.no/en-us/oacnews/zeabuz-as-secures-nok-40-million-in-a-funding-round-led-by-grieg-kapital-to-support-rapid-international-deployment-and-scaling",
+   "added": "2026-12-23"
+  },
+  {
    "company": "ICEYE",
    "country": "Finland",
    "region": "Nordics",
@@ -1581,8 +1624,8 @@
    "amount": "USD 1.2 bn",
    "usdM": 1200,
    "date": "2026-07",
-   "investors": "Not stated",
-   "url": "https://www.trendingtopics.eu/european-defense-tech-funding-record-2026/"
+   "investors": "Blackstone, Noteus, Airbus and Advent (co-leads); an extension at a USD 11 bn valuation had its first close in December, amount not disclosed",
+   "url": "https://thenextweb.com/news/quantum-systems-valuation-11bn-series-d-extension"
   },
   {
    "company": "TEKEVER",
@@ -2474,7 +2517,7 @@
    "region": "Europe",
    "segment": "Drones",
    "type": "Scale-up",
-   "what": "Reconnaissance drones used widely in Ukraine; also builds TerMIT ground robots in Germany with TENCORE.",
+   "what": "Reconnaissance drones used widely in Ukraine, plus AI mission software and TerMIT ground robots with TENCORE; valued at USD 11 bn in December 2026.",
    "url": "https://quantum-systems.com/"
   },
   {
@@ -2582,7 +2625,7 @@
    "region": "Europe",
    "segment": "Missiles & munitions",
    "type": "Scale-up",
-   "what": "FP-1 long-range strike drones.",
+   "what": "FP-1 long-range strike drones, Flamingo cruise missiles and the FP-7 ballistic missile, first used successfully in December 2026.",
    "url": "https://en.wikipedia.org/wiki/Fire_Point_FP-1"
   },
   {
@@ -3239,7 +3282,7 @@
    "region": "Nordics",
    "segment": "Missiles & munitions",
    "type": "Scale-up",
-   "what": "Finnish explosives maker with a containerised Wildfire plant for filling munitions near the front.",
+   "what": "Finnish explosives maker building a TNT plant due to start by end-2028; also has a containerised plant for filling munitions near the front.",
    "url": "https://nordicdefencewatch.com/news/production/article19886993.ece",
    "added": "2026-12-02"
   },
