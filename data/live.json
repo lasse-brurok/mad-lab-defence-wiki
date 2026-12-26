@@ -1,63 +1,63 @@
 {
- "updatedAt": "2026-12-25T16:36:30+01:00",
+ "updatedAt": "2026-12-26T09:28:49+01:00",
  "situation": [
   {
    "region": "Norway",
    "level": "elevated",
-   "text": "PST still expects Russian sabotage attempts in Norway, with the defence industry and its suppliers as the most likely targets. The first of eleven new long-range air surveillance radars is installed at Vågsøy, and at least two are expected in Finnmark. The Air Force confirms that missing framework agreements can help put aircraft and other equipment out of use.",
+   "text": "PST still expects Russian sabotage attempts in Norway, with the defence industry and its suppliers as the most likely targets. Forsvaret says its long-term build-up went to plan in 2026, with new artillery and air defence units in Finnmark. Six new Seahawk helicopters are delayed to 2027.",
    "sources": [
     {
      "label": "PST",
      "url": "https://www.pst.no/sabotasjetrusselen-i-norge-er-skjerpet/"
     },
     {
-     "label": "The Barents Observer",
-     "url": "https://www.thebarentsobserver.com/security/norway-opens-new-nato-eyes-in-the-north/464283"
-    },
-    {
      "label": "Forsvarets forum",
-     "url": "https://www.forsvaretsforum.no/fly-luftforsvar-luftforsvaret/bruksforbud-pa-fly-avtalemangel-har-skylda/537456"
+     "url": "https://www.forsvaretsforum.no/finnmarksbrigaden-heimevernet-krigsskolen/sammenligner-epler-og-paerer-i-forsvarssektoren/539724"
     }
    ]
   },
   {
    "region": "The Nordics",
    "level": "elevated",
-   "text": "The object Finnish fighters shot down on 23 December was very likely a Russian Kh-101 cruise missile carrying explosives, President Stubb said on Christmas Day. He sees no reason so far to believe it was aimed at Finland, and says there is no direct military threat. Finland has summoned the Russian ambassador and the investigation continues.",
+   "text": "Russia warned Finland just before a missile, very likely a Kh-101 carrying explosives, crossed the border on 23 December and was shot down. It was flying towards an area with ammunition depots, but Finland sees no reason so far to believe it was the target. In Sweden, a man is in custody, suspected of preparing sabotage near the Bofors defence industry site.",
    "sources": [
     {
-     "label": "Yle",
-     "url": "https://yle.fi/a/74-20264001"
+     "label": "Forsvarets forum",
+     "url": "https://www.forsvaretsforum.no/finland-kryssermissil-russland/russland-advarte-finland-om-missil/540375"
     },
     {
-     "label": "Kyiv Independent",
-     "url": "https://kyivindependent.com/object-shot-down-in-finnish-airspace-highly-likely-russian-kh-101-cruise-missile-stubb-says/"
+     "label": "Militarnyi",
+     "url": "https://militarnyi.com/en/news/russian-kh-101-shot-down-over-finland-was-heading-toward-ammunition-depots/"
+    },
+    {
+     "label": "The Defense Post",
+     "url": "https://thedefensepost.com/2026/12/25/sweden-sabotage-suspect-targeted-archer-howitzer-maker-report/"
     }
    ]
   },
   {
    "region": "Ukraine",
    "level": "war",
-   "text": "The 48-hour Christmas truce is being broken, and Ukraine and Russia blame each other. Ukraine's General Staff counted 101 Russian assaults and more than 4,000 attack drones in the past day, and officials report two people killed and ten injured. Two more pauses are planned, around New Year and 6–8 January.",
+   "text": "Russia hit Kyiv with ballistic missiles about an hour after the 48-hour Christmas truce ended late on 25 December. One person was killed and 13 injured, and water supplies were cut in parts of the city. Ukraine counted 7,383 Russian violations during the truce, while Russia also accuses Ukraine of breaking it. Two more short truces are planned, around New Year and Orthodox Christmas.",
    "sources": [
     {
-     "label": "Kyiv Independent",
-     "url": "https://kyivindependent.com/russia-launches-101-attacks-on-ukrainian-forces-despite-christmas-ceasefire-general-staff-says/"
+     "label": "Ukrinform",
+     "url": "https://www.ukrinform.net/rubric-ato/4199047-one-killed-13-injured-in-russian-attack-on-kyiv.html"
     },
     {
      "label": "Kyiv Independent",
-     "url": "https://kyivindependent.com/russian-attacks-kill-2-injure-10-across-ukraine-despite-ceasefire-strike-kherson-apartment-building-on-christmas-eve/"
+     "url": "https://kyivindependent.com/russia-launches-ballistic-missile-at-kyiv-shortly-after-christmas-ceasefire-ends/"
     },
     {
-     "label": "NPR",
-     "url": "https://www.npr.org/2026/12/24/nx-s1-6091208/russia-and-ukraine-accuse-each-other-of-violating-christmas-ceasefire"
+     "label": "Ukrinform",
+     "url": "https://www.ukrinform.net/rubric-ato/4199027-russia-breaches-48hour-ceasefire-more-than-7300-times-ukraines-general-staff-says.html"
     }
    ]
   },
   {
    "region": "Europe",
    "level": "elevated",
-   "text": "Belgium has raised the threat level at some defence industry sites after a warning of possible arson and drone attacks on Christmas Eve. Authorities have not said who is behind the threat. Satellite navigation is also under pressure: 77% of aircraft over Lithuania and 73% over Estonia had GPS problems on 18–23 December.",
+   "text": "Belgium has raised the threat level at some defence industry sites after a warning of arson and drone attacks. Countries on the eastern flank are building up drone detection: Poland is extending radar cover along 1,200 km of border, and Latvia plans a joint counter-drone centre in the coming months.",
    "sources": [
     {
      "label": "The Defense Post",
@@ -65,12 +65,26 @@
     },
     {
      "label": "Militarnyi",
-     "url": "https://militarnyi.com/en/news/in-december-up-to-77-of-aircraft-had-gps-problems-over-the-baltic-states-aerowiki/"
+     "url": "https://militarnyi.com/en/news/poland-to-deploy-drone-detection-system-along-borders-with-russia-belarus-and-ukraine/"
+    },
+    {
+     "label": "Ukrinform",
+     "url": "https://www.ukrinform.net/rubric-defense/4198950-latvia-plans-to-expand-drone-capabilities-across-army-units.html"
     }
    ]
   }
  ],
  "news": [
+  {
+   "pri": 1,
+   "region": "Norway",
+   "date": "2026-12-26",
+   "title": "Forsvaret says its long-term plan is on schedule, but new helicopters slip to 2027",
+   "summary": "The colonel who tracks the plan says 2026 went as planned. The Finnmark Brigade gained an artillery battalion, an air defence battery and a signals company. Six Seahawk helicopters due in 2026 are delayed. FMA's schedule changes now reach the Defence Staff automatically instead of by email.",
+   "source": "Forsvarets forum",
+   "url": "https://www.forsvaretsforum.no/finnmarksbrigaden-heimevernet-krigsskolen/sammenligner-epler-og-paerer-i-forsvarssektoren/539724",
+   "added": "2026-12-26"
+  },
   {
    "pri": 1,
    "region": "Norway",
@@ -143,15 +157,14 @@
    "added": "2026-12-23"
   },
   {
-   "pri": 1,
-   "region": "Norway",
-   "date": "2026-12-21",
-   "title": "Kongsberg sonar picked for Canada's uncrewed mine-hunting boats",
-   "summary": "Kongsberg will supply its HISAS2020 towed sonar for a 12-metre uncrewed vessel from Dominion Dynamics. Canada gave the company a first contract of CAD 17 m for a mine countermeasures system for its navy.",
-   "source": "Kongsberg",
-   "url": "https://www.kongsberg.com/news/news-archive/2026/kongsberg-selected-to-supply-advanced-sonar-technology-for-canadian-naval-mine-countermeasures-program/",
-   "added": "2026-12-23",
-   "approx": true
+   "pri": 2,
+   "region": "Finland",
+   "date": "2026-12-26",
+   "title": "Russia warned Finland just before the missile crossed the border",
+   "summary": "The Finnish Defence Forces confirm that Russia notified them about the missile right before it entered Finnish airspace on 23 December. Finland summoned the Russian ambassador on Friday. The investigation continues.",
+   "source": "Forsvarets forum",
+   "url": "https://www.forsvaretsforum.no/finland-kryssermissil-russland/russland-advarte-finland-om-missil/540375",
+   "added": "2026-12-26"
   },
   {
    "pri": 2,
@@ -173,6 +186,16 @@
    "source": "Forsvarets forum",
    "url": "https://www.forsvaretsforum.no/danmark-droner-luftvern/danmarks-nye-kjoretoy-kan-avskjaere-droner/539058",
    "added": "2026-12-25"
+  },
+  {
+   "pri": 2,
+   "region": "Sweden",
+   "date": "2026-12-25",
+   "title": "Sabotage suspect held near Sweden's Bofors defence industry site",
+   "summary": "The Security Service arrested the man on 22 December, and a court remanded him in custody the next day. Aftonbladet reports that the target was BAE Systems Bofors, which makes the Archer howitzer. The authorities have not confirmed the target.",
+   "source": "The Defense Post",
+   "url": "https://thedefensepost.com/2026/12/25/sweden-sabotage-suspect-targeted-archer-howitzer-maker-report/",
+   "added": "2026-12-26"
   },
   {
    "pri": 2,
@@ -215,34 +238,25 @@
    "added": "2026-12-23"
   },
   {
-   "pri": 2,
-   "region": "Finland",
-   "date": "2026-12-22",
-   "title": "Finland orders EUR 10.2 m of software-defined radios from Bittium",
-   "summary": "The Tough SDR radios for soldiers and vehicles will gradually replace analogue field radios. Finland also ordered more work on the software that manages the devices, updates and encryption keys.",
-   "source": "Nordic Defence Sector",
-   "url": "https://nordicdefencesector.com/en/article/finland-orders-more-radios-from-bittium",
-   "added": "2026-12-23"
-  },
-  {
-   "pri": 2,
-   "region": "Denmark",
-   "date": "2026-12-21",
-   "title": "TechBBQ links Danish defence startups with reservists",
-   "summary": "The EUR 375,000 project brings reservists in as mentors, sparring partners and investors for Danish defence and dual-use startups. The Danish Industry Foundation pays for it.",
-   "source": "Tech.eu",
-   "url": "https://tech.eu/2026/12/21/techbbq-launches-eur375000-initiative-linking-danish-defence-startups-with-reservists/",
-   "added": "2026-12-22"
+   "pri": 3,
+   "region": "Ukraine",
+   "date": "2026-12-26",
+   "title": "Russia strikes Kyiv about an hour after the Christmas truce ends",
+   "summary": "Ballistic missiles hit the capital overnight. One person was killed and 13 injured, and water supplies were cut in parts of the city. Ukraine's General Staff counted 7,383 Russian violations during the 48-hour truce, most of them drone strikes.",
+   "source": "Ukrinform",
+   "url": "https://www.ukrinform.net/rubric-ato/4199047-one-killed-13-injured-in-russian-attack-on-kyiv.html",
+   "added": "2026-12-26",
+   "breaking": true
   },
   {
    "pri": 3,
    "region": "Ukraine",
    "date": "2026-12-25",
-   "title": "Fighting goes on despite the Christmas truce",
-   "summary": "Ukraine's General Staff counted 101 Russian assaults and 4,033 attack drones in a day. Russia also accuses Ukraine of breaking the truce. The US-brokered plan has two more 48-hour pauses, around New Year and 6–8 January.",
-   "source": "Kyiv Independent",
-   "url": "https://kyivindependent.com/russia-launches-101-attacks-on-ukrainian-forces-despite-christmas-ceasefire-general-staff-says/",
-   "added": "2026-12-25"
+   "title": "Ukraine's General Cherry reaches the final of a US counter-drone contest",
+   "summary": "It is the only Ukrainian company among 15 finalists for a mobile counter-drone kit. All finalists get a cash prize and will show their systems to US soldiers in Morocco in February 2027.",
+   "source": "Militarnyi",
+   "url": "https://militarnyi.com/en/news/general-cherry-makes-it-to-the-finals-of-a-us-drone-countermeasures-program/",
+   "added": "2026-12-26"
   },
   {
    "pri": 3,
@@ -288,16 +302,6 @@
    "pri": 3,
    "region": "Ukraine",
    "date": "2026-12-22",
-   "title": "Ukraine uses its own ballistic missile successfully for the first time",
-   "summary": "Zelensky says the FP-7 hit a Russian military target. Its maker, Fire Point, says the strike hit a command post and a drone unit's site in occupied Kherson Oblast.",
-   "source": "Kyiv Independent",
-   "url": "https://kyivindependent.com/ukraine-successfully-uses-domestically-produced-ballistic-missile-against-russia-for-1st-time-zelensky-says/",
-   "added": "2026-12-23"
-  },
-  {
-   "pri": 3,
-   "region": "Ukraine",
-   "date": "2026-12-22",
    "title": "Ukraine contracted 2.3 times more drones in 2026 than in 2025",
    "summary": "The Defence Procurement Agency bought five times as many interceptor drones and 3.3 times as many fibre-optic FPV drones. Orders for ground robots and electronic warfare systems tripled.",
    "source": "Ministry of Defence of Ukraine",
@@ -313,6 +317,26 @@
    "source": "Defence Industry Europe",
    "url": "https://defence-industry.eu/eu-pays-ukraine-e8-37-billion-to-help-fund-drones-ammunition-and-air-and-missile-defence-systems/",
    "added": "2026-12-23"
+  },
+  {
+   "pri": 4,
+   "region": "Europe",
+   "date": "2026-12-26",
+   "title": "Latvia to set up a joint counter-drone centre",
+   "summary": "The centre should open in the coming months and detect all drones over Latvia. The Air Force will lead it, with police, security services and the defence industry taking part. The defence minister also wants more autonomous systems in army units, with local manufacturers involved.",
+   "source": "Ukrinform",
+   "url": "https://www.ukrinform.net/rubric-defense/4198950-latvia-plans-to-expand-drone-capabilities-across-army-units.html",
+   "added": "2026-12-26"
+  },
+  {
+   "pri": 4,
+   "region": "Europe",
+   "date": "2026-12-26",
+   "title": "STARK shows counter-drone software that picks the cheapest way to stop each drone",
+   "summary": "The German company's Minerva software links sensors and weapons from different makers, and other suppliers can plug in. STARK first announced the system on 11 December.",
+   "source": "Defence Industry Europe",
+   "url": "https://defence-industry.eu/germanys-stark-unveils-ai-counter-drone-system-that-matches-each-threat-with-the-cheapest-way-to-stop-it/",
+   "added": "2026-12-26"
   },
   {
    "pri": 4,
@@ -337,16 +361,6 @@
   {
    "pri": 4,
    "region": "Europe",
-   "date": "2026-12-25",
-   "title": "EU's first joint arms-buying scheme led to about EUR 11 bn in purchases",
-   "summary": "A Commission review says EDIRPA used about EUR 300 m in grants to support joint buying by 18 member states. The money went to national procurement agencies, not to companies.",
-   "source": "Defence Industry Europe",
-   "url": "https://defence-industry.eu/eus-first-joint-arms-buying-scheme-generated-e11-billion-of-procurement-from-18-countries-brussels-review-says/",
-   "added": "2026-12-25"
-  },
-  {
-   "pri": 4,
-   "region": "Europe",
    "date": "2026-12-24",
    "title": "UK makes 155 more defence sites no-drone zones",
    "summary": "Flying a drone into a zone without permission becomes an offence under the National Security Act. Staff may destroy the drone if needed. Industry sites are on the list, and more sites are planned next year.",
@@ -357,32 +371,22 @@
   {
    "pri": 4,
    "region": "Europe",
+   "date": "2026-12-24",
+   "title": "Poland spends PLN 200 m on drone detection along its eastern border",
+   "summary": "Radars at 26 border guard towers will cover about 1,200 km of border with Russia, Belarus and Ukraine. The system should work by the end of 2027 and focuses on small, low-flying drones and balloons.",
+   "source": "Militarnyi",
+   "url": "https://militarnyi.com/en/news/poland-to-deploy-drone-detection-system-along-borders-with-russia-belarus-and-ukraine/",
+   "added": "2026-12-26"
+  },
+  {
+   "pri": 4,
+   "region": "Europe",
    "date": "2026-12-23",
    "title": "Poland buys its first ground robots from ARX Robotics",
    "summary": "The German scale-up will deliver several dozen GEREON ground robots by the end of 2026, with training included. The price was not disclosed.",
    "source": "Resilience Media",
    "url": "https://resiliencemedia.co/arx-robotics-secures-ugv-procurement-contract-in-poland/",
    "added": "2026-12-24"
-  },
-  {
-   "pri": 4,
-   "region": "Europe",
-   "date": "2026-12-22",
-   "title": "Germany stops a planned arson attack on a drone parts factory",
-   "summary": "Two Latvian nationals were arrested in Baden-Württemberg. Police say they had hidden ingredients for Molotov cocktails near the plant. Its parts are used in drones made in Ukraine.",
-   "source": "Kyiv Independent",
-   "url": "https://kyivindependent.com/germany-arrests-2-latvian-nationals-on-suspicion-of-planning-arson-attack-on-defense-company/",
-   "added": "2026-12-23"
-  },
-  {
-   "pri": 4,
-   "region": "Europe",
-   "date": "2026-12-22",
-   "title": "Officials suspect Russia used drones in the Serbian explosives plant blast",
-   "summary": "The New York Times reports that Western officials suspect Russia's GRU. The 12 December blast at Prva Iskra killed at least 20 people and injured nearly 1,800. Serbia has not named a cause, and Russia denies involvement.",
-   "source": "Kyiv Independent",
-   "url": "https://kyivindependent.com/russia-suspected-of-directing-drones-at-serbian-defense-plant-ahead-of-deadly-blast-nyt-reports/",
-   "added": "2026-12-23"
   },
   {
    "pri": 4,
